@@ -1,0 +1,32 @@
+name: Set up Site to Seasons
+description: The conda environment and Blender LTS
+inputs:
+  blender:
+    description: install Blender too
+    default: "true"
+runs:
+  using: composite
+  steps:
+    - uses: mamba-org/setup-micromamba@v2
+      with:
+        environment-file: environment.yml
+        cache-environment: true
+        init-shell: bash
+    - name: Put the environment on PATH
+      shell: bash
+      run: |
+        dirname "$(micromamba run -n s2s which python)" >> "$GITHUB_PATH"
+        micromamba run -n s2s python -c 'import os; [print(f"{k}={os.environ[k]}") for k in ("PROJ_DATA", "GDAL_DATA") if k in os.environ]' >> "$GITHUB_ENV"
+    - name: Install Blender
+      if: inputs.blender == 'true'
+      shell: bash
+      run: |
+        sudo apt-get update -qq
+        sudo apt-get install -y -qq libxi6 libxkbcommon0 libsm6 libgl1 libegl1 libxxf86vm1 libxfixes3 libxrender1 libice6
+        base="https://download.blender.org/release/Blender${BLENDER_VERSION%.*}"
+        file="blender-$BLENDER_VERSION-linux-x64.tar.xz"
+        cd "$RUNNER_TEMP"
+        curl -sSfLO "$base/$file"
+        curl -sSfL "$base/blender-$BLENDER_VERSION.sha256" | grep "$file" | sha256sum -c -
+        tar xf "$file"
+        echo "S2S_BLENDER=$RUNNER_TEMP/${file%.tar.xz}/blender" >> "$GITHUB_ENV"

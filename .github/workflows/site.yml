@@ -1,0 +1,129 @@
+# Build the example Seattle sites and save the website to the gh-pages branch.
+# Runs when this file changes, or by hand from the Actions tab.
+name: Build the example site
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/site.yml]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: example-site
+  cancel-in-progress: true
+
+env:
+  BLENDER_VERSION: 4.2.23
+  S2S_SAND3D_CACHE: ${{ github.workspace }}/.cache/s2s
+
+jobs:
+  plants:
+    name: Plant models
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+      - name: Fetch and bake the Sand3D models
+        run: |
+          python -m s2s.sand3d fetch
+          python -m s2s.sand3d bake --blender "$S2S_BLENDER"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: plants
+          path: .cache/s2s/s2s-sand3d/baked
+          include-hidden-files: true
+          retention-days: 7
+
+  render:
+    name: ${{ matrix.site.name }}
+    needs: plants
+    if: ${{ !cancelled() }}   # without the models the built-in plants are used
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      matrix:
+        site:
+          - {id: spheres, name: Amazon Spheres, address: 2111 7th Ave}
+          - {id: denny, name: Denny Park, address: 100 Dexter Ave N}
+          - {id: gasworks, name: Gas Works Park, address: 2101 N Northlake Way}
+          - {id: kerry, name: Kerry Park, address: 211 W Highland Dr}
+          - {id: waterfall, name: Waterfall Garden Park, address: 219 2nd Ave S}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: plants
+          path: .cache/s2s/s2s-sand3d/baked
+      - name: Build the site
+        env:
+          ADDRESS: ${{ matrix.site.address }}
+        run: |
+          python -m s2s.batch run --only "$ADDRESS" --samples 32 --percent 75
+          test -n "$(find output/sites/seattle -name viewer.json)"
+      - name: 3D view
+        continue-on-error: true
+        run: |
+          pin=$(basename "$(dirname "$(find output/sites/seattle -name viewer.json | head -1)")")
+          python -m s2s.export3d --site "seattle/$pin"
+      - name: Keep the index of this site
+        run: mkdir -p output/sites/parts && cp output/sites/index.json "output/sites/parts/${{ matrix.site.id }}.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: site-${{ matrix.site.id }}
+          retention-days: 7
+          path: |
+            output/sites/parts
+            output/sites/seattle
+            !output/sites/seattle/*/prepare
+            !output/sites/seattle/*/shade
+            !output/sites/seattle/*/render/depth_*
+            !output/sites/seattle/**/*.tif
+
+  website:
+    name: Website
+    needs: render
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write   # to save the website to gh-pages
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/setup
+        with:
+          blender: "false"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: site-*
+          merge-multiple: true
+          path: output/sites
+      - name: Join the sites and build the pages
+        run: |
+          python - <<'PY'
+          import json, pathlib
+          root = pathlib.Path("output/sites")
+          rows = [r for p in sorted((root / "parts").glob("*.json")) for r in json.loads(p.read_text())["sites"]]
+          rows.sort(key=lambda r: -((r.get("parcelSun") or {}).get("medianGrowing") or 0))
+          (root / "index.json").write_text(json.dumps({"sites": rows}))
+          print(len(rows), "sites")
+          PY
+          python -m s2s.publish --city seattle --out _site
+      - name: Save to the gh-pages branch
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          cd _site
+          git init -q -b gh-pages
+          git add -A
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "Build the example site"
+          git push -q --force "https://x-access-token:$TOKEN@github.com/$GITHUB_REPOSITORY.git" gh-pages
