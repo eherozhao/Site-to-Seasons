@@ -66,7 +66,15 @@ jobs:
           ADDRESS: ${{ matrix.site.address }}
         run: |
           python -m s2s.batch run --only "$ADDRESS" --samples 32 --percent 75
-          test -n "$(find output/sites/seattle -name viewer.json)"
+          python - <<'PY'
+          import json, os, sys
+          sites = json.load(open("build/batch/state.json"))["sites"]
+          e = next((v for k, v in sites.items() if os.environ["ADDRESS"].lower() in k.lower()), {})
+          note = f"{e.get('status')}: {e.get('reason') or 'ok'} (parcel {e.get('area_m2')} m2, plantable {e.get('plantable_m2')} m2)"
+          ok = e.get("status") in ("succeeded", "no_garden")
+          print(f"::{'notice' if ok else 'error'} title={os.environ['ADDRESS']}::{note}")
+          sys.exit(not ok)
+          PY
       - name: 3D view
         continue-on-error: true
         run: |
