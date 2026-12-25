@@ -1,7 +1,8 @@
 # Site to Seasons
 
 **[See the live site](https://eherozhao.github.io/Site-to-Seasons/)**: five
-Seattle sites with sun maps, planting plans, seasonal renders and 3D views.
+Seattle sites with sun maps, planting plans, seasonal renders and 3D views. The
+renders there are plain Blender, without the optional SDXL step.
 
 Site to Seasons turns a street address into a planting plan. It finds the
 parcel, builds its terrain from public LiDAR, works out how much sun every half
@@ -30,10 +31,11 @@ keys.
 | Summarize | Monthly and annual sun-hours maps (`s2s.summarize`) | 1 |
 | Render | Colour and depth, four seasons at three ages (`s2s.render_task`) | 12 |
 | Stylize (optional) | SDXL makes each render more realistic; ControlNet holds it to the render's depth and edges (`s2s.stylize`) | 12 |
+| 3D view (optional) | The Blender scene as an interactive model on the site's page (`s2s.export3d`) | |
 
 Each step is a separate command that reads and writes files, so any of them can
-be run by hand or moved to a job scheduler. `s2s.pipeline` runs them in order on
-one machine.
+be run by hand or moved to a job scheduler. `s2s.pipeline` runs them from Terrain
+to Stylize, in order, on one machine.
 
 The neighbourhood is part of the scene. City footprints are extruded to the
 height the LiDAR measured, and street trees are found as peaks in the canopy
@@ -46,7 +48,7 @@ PDAL comes from conda-forge:
 ```
 micromamba create -y -p ~/.local/envs/s2s -f environment.yml
 export PATH=~/.local/envs/s2s/bin:$PATH
-python scripts/fetch_data.py        # one-time download of the example site into data/raw/
+python scripts/fetch_data.py        # one-time download of two sites into data/raw/
 python -m pytest                    # no network, no Blender
 ```
 
@@ -69,8 +71,8 @@ Without Blender, `--no-render` still makes the sun maps and the planting plan.
 The defaults are quick, small renders. For finished images use
 `--samples 64 --percent 100`.
 
-For any other address, look it up first (this is the only step that uses the
-network):
+For any other address, look it up first, which downloads its parcel, LiDAR,
+building footprints and streets:
 
 ```
 python -m s2s.lookup --address "219 2nd Ave S, Seattle"      # also --city austin, --city vancouver
@@ -120,7 +122,7 @@ python -m s2s.serve                 # the ranking, with an address bar: http://1
 An interrupted run picks up where it stopped. `s2s.serve` adds a box for typing
 new addresses: the plan appears in about a minute, and the renders follow.
 
-Both servers listen on 127.0.0.1 only.
+`s2s.viewer --serve` and `s2s.serve` listen on 127.0.0.1 only.
 
 ### Put the results on a website
 
@@ -132,6 +134,12 @@ This makes a small static copy of the finished sites for GitHub Pages or any web
 host. It includes only the sites in `batch/sites.txt`, turns the renders into
 JPEGs, and leaves out the address bar, which needs `s2s.serve`.
 
+The live site is built on GitHub Actions by `.github/workflows/site.yml`: five
+Seattle sites at 32 samples and 75% size, with the Sand3D plants and the 3D
+views, saved to the `gh-pages` branch. It runs when that file changes or by hand
+from the Actions tab, and takes about 30 minutes. Other changes, page text
+included, show on the live site after the next run.
+
 ## Optional 3D plant models
 
 By default plants are procedural, with five generated tree models. For more
@@ -140,17 +148,26 @@ dataset (822 MB, CC BY 4.0):
 
 ```
 python -m s2s.sand3d fetch
-python -m s2s.sand3d bake           # uses Blender
+python -m s2s.sand3d bake --blender "${S2S_BLENDER:-blender}"
 ```
 
-`python -m s2s.export3d --site seattle/<parcel>` adds an interactive 3D tab to a
-site's page.
+Later runs use them automatically.
+
+## Optional 3D view
+
+```
+python -m s2s.export3d --site seattle/<parcel>      # or --all; uses Blender
+```
+
+This adds an interactive 3D tab to the page of a site that `s2s.batch` has
+built.
 
 ## Change the design
 
 * `plants/categories.yaml`: plant sizes, growth curves and seasonal colours.
 * `plants/styles/*.yaml`: planting styles. Seattle and Vancouver use a Pacific
-  Northwest woodland garden, Austin a dry Texas garden.
+  Northwest woodland garden, Austin a dry Texas garden. No city uses
+  `meadow`; it is there to try.
 * `plans/demo.geojson`: a finished example plan. Pass your own with `--plan`.
 
 ## Limits
@@ -158,7 +175,8 @@ site's page.
 * Three cities only. `s2s/sources.py` has one entry per city; a new one needs a
   geocoder, a parcel layer and LiDAR.
 * The scene shows the year the data was surveyed, not today's street. Seattle's
-  LiDAR is from 2021 and Austin's from 2017.
+  LiDAR is from 2021, Austin's from 2017 and Vancouver's from 2025 where
+  available.
 * The planting plan is a starting point, not professional landscape advice.
 
 ## Data and credits
