@@ -504,7 +504,8 @@ def _flyover(sites: list[dict], sites_dir: Path | None = None) -> str:
 <script type="application/json" id="flyover-data">{blob}</script>"""
 
 
-def page(index: dict, pages: list[dict] | None = None, sites_dir: Path | None = None) -> str:
+def page(index: dict, pages: list[dict] | None = None, sites_dir: Path | None = None,
+         address_bar: bool = True) -> str:
     """The ranking page. ``pages`` (s2s.pages) adds the nav bar and
     the \"What's here\" strip."""
     from s2s import pages as sub
@@ -548,7 +549,7 @@ with the neighbours' trees and buildings. Full sun is 6 h or more, part sun 3 to
 </div>
 <div class="top-actions">{"" if pages else _THEME_BUTTON}</div>
 </header>
-{_live()}
+{_live() if address_bar else ""}
 {_flyover(sites, sites_dir)}
 <div class="filters" role="group" aria-label="Filter by city">{"".join(buttons)}</div>
 <table>
@@ -558,7 +559,7 @@ with the neighbours' trees and buildings. Full sun is 6 h or more, part sun 3 to
 </tbody>
 </table>
 {drop_html}
-<script>{_address_js()}</script>
+{f"<script>{_address_js()}</script>" if address_bar else ""}
 <script>{SCRIPT}</script>
 <script src="{DECK_JS}"></script>
 <script src="demo_lib.js"></script>
@@ -568,7 +569,7 @@ with the neighbours' trees and buildings. Full sun is 6 h or more, part sun 3 to
 """
 
 
-def write_page(index: dict, out_dir: str | Path) -> Path:
+def write_page(index: dict, out_dir: str | Path, address_bar: bool = True, frame_ext: str = "png") -> Path:
     """index.html, with the shared theme, the fly-over's scripts and the vendored deck.gl beside it."""
     import shutil
 
@@ -587,8 +588,8 @@ def write_page(index: dict, out_dir: str | Path) -> Path:
     for rel in (DECK_JS, "vendor/deck.gl-LICENSE"):
         shutil.copyfile(viewer_dir / rel, out_dir / rel)
     nav = sub.load(out_dir)
-    out.write_text(page(index, nav, sites_dir=out_dir))
-    home.write(out_dir, index, nav)  # index.html is the Home page
+    out.write_text(page(index, nav, sites_dir=out_dir, address_bar=address_bar))
+    home.write(out_dir, index, nav, frame_ext)  # index.html is the Home page
     return out
 
 

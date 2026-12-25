@@ -27,22 +27,22 @@ def site_count(index: dict) -> int:
     return len(index.get("sites") or []) if n is None else n
 
 
-def hero_frames(sites_dir: Path, index: dict) -> tuple[str, list[tuple[str, str, str]]]:
+def hero_frames(sites_dir: Path, index: dict, ext: str = "png") -> tuple[str, list[tuple[str, str, str]]]:
     """(title, [(src, season label, date)]) for the first site with all four year-10 renders."""
     dirs = [HERO_SITE] + [s.get("dir") for s in index.get("sites") or [] if s.get("dir")]
     titles = {s.get("dir"): s.get("title") for s in index.get("sites") or []}
     for d in dirs:
-        frames = [(f"{d}/render/render_{k}_y10.png", label, date) for k, label, date in SEASONS]
+        frames = [(f"{d}/render/render_{k}_y10.{ext}", label, date) for k, label, date in SEASONS]
         if all((sites_dir / f).is_file() for f, _, _ in frames):
             return titles.get(d) or "", frames
     return "", []
 
 
-def page(index: dict, nav: list[dict], sites_dir: Path) -> str:
+def page(index: dict, nav: list[dict], sites_dir: Path, ext: str = "png") -> str:
     from s2s import pages
 
     t = index.get("totals") or {}
-    title, frames = hero_frames(sites_dir, index)
+    title, frames = hero_frames(sites_dir, index, ext)
     hrefs = {p["key"]: p["href"] for p in nav}
     n = len(frames) or 1
     cycle = SECONDS * n
@@ -104,8 +104,8 @@ body.home {{ margin: 0; min-height: 100vh; display: flex; flex-direction: column
 """
 
 
-def write(sites_dir: str | Path, index: dict, nav: list[dict]) -> Path:
+def write(sites_dir: str | Path, index: dict, nav: list[dict], ext: str = "png") -> Path:
     sites_dir = Path(sites_dir)
     out = sites_dir / "index.html"
-    out.write_text(page(index, nav, sites_dir))
+    out.write_text(page(index, nav, sites_dir, ext))
     return out

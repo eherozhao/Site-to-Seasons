@@ -114,6 +114,16 @@ new addresses: the plan appears in about a minute, and the renders follow.
 
 Both servers listen on 127.0.0.1 only.
 
+### Put the results on a website
+
+```
+python -m s2s.publish --city seattle --zip     # writes _site/ and _site.zip
+```
+
+This makes a small static copy of the finished sites for GitHub Pages or any web
+host. It includes only the sites in `batch/sites.txt`, turns the renders into
+JPEGs, and leaves out the address bar, which needs `s2s.serve`.
+
 ## Optional 3D plant models
 
 By default plants are procedural, with five generated tree models. For more
