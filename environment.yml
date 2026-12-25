@@ -1,0 +1,18 @@
+# Geospatial toolchain for Site to Seasons (PDAL needs conda-forge).
+#   micromamba create -y -p ~/.local/envs/s2s -f environment.yml
+#   ~/.local/envs/s2s/bin/python -m pytest
+name: s2s
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pdal=2.10
+  - python-pdal=3.5
+  - rasterio=1.5
+  - shapely=2.2
+  - pyproj
+  - numpy
+  - pyyaml
+  - pytest
+  - scikit-image
+  - pillow

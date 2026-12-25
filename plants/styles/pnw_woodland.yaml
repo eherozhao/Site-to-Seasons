@@ -1,0 +1,87 @@
+# Planting style 'pnw_woodland', read by s2s/styles.py (see plants/styles/README.md for the keys).
+version: 1
+name: pnw_woodland
+title: "A Pacific Northwest woodland garden"
+description: "The Seattle default, also used for Vancouver: conifers and vine maple over ferns, salal, sedges and blossom shrubs; a flagstone path in gravel, cedar benches and mossy boulders; dappled light and a light haze."
+cities: ["seattle", "vancouver"]
+bright_h: 4.5  # part sun at or above this is the brighter 'sun' tier
+canopy_shadow_check: true  # canopy trees must not shade the sunniest beds that need sun
+palette:
+  sword_fern: {category: "perennial", habit: "fern", spacing_m: 0.5, species: {shade: "Polystichum munitum (sword fern)"}, zones: ["shade", "part_sun"], role: "evergreen sword fern, the backbone of the shaded ground"}
+  deer_fern: {category: "perennial", habit: "deer_fern", spacing_m: 0.4, species: {shade: "Blechnum spicant (deer fern)"}, zones: ["shade", "part_sun"], role: "low deer fern for the moist, shaded edge"}
+  sedge: {category: "perennial", habit: "sedge", spacing_m: 0.3, species: {shade: "Carex obnupta (slough sedge)", part: "Carex tumulicola (foothill sedge)", sun: "Carex tumulicola (foothill sedge)"}, zones: ["shade", "part_sun"], role: "an evergreen sedge matrix in place of meadow grass"}
+  salal: {category: "small_shrub", habit: "salal", spacing_m: 0.5, species: {shade: "Gaultheria shallon (salal)"}, zones: ["shade", "part_sun"], role: "salal, a glossy evergreen cover that thrives in shade"}
+  oxalis: {category: "groundcover", habit: "oxalis", spacing_m: 0.3, species: {shade: "Oxalis oregana (redwood sorrel)"}, zones: ["shade"], role: "a bright carpet of Oregon oxalis for deep shade"}
+  ginger: {category: "groundcover", habit: "wild_ginger", spacing_m: 0.3, species: {shade: "Asarum caudatum (wild ginger)"}, zones: ["shade"], role: "a dark carpet of wild ginger under the ferns"}
+  huckleberry: {category: "large_shrub", habit: "huckleberry", spacing_m: 1.1, species: {shade: "Vaccinium ovatum (evergreen huckleberry)"}, zones: ["shade", "part_sun"], role: "evergreen huckleberry as a shade-tolerant screen"}
+  oregon_grape: {category: "small_shrub", habit: "oregon_grape", spacing_m: 0.6, species: {shade: "Mahonia nervosa (low Oregon grape)", part: "Mahonia aquifolium (tall Oregon grape)", sun: "Mahonia aquifolium (tall Oregon grape)"}, zones: ["shade", "part_sun", "full_sun"], role: "Oregon grape: yellow spring flowers, blue fall berries"}
+  rhododendron: {category: "large_shrub", habit: "rhododendron", spacing_m: 1.2, species: {part: "Rhododendron macrophyllum (Pacific rhododendron)"}, zones: ["part_sun"], role: "Pacific rhododendron, pink blossom in spring, needs part sun to flower"}
+  currant: {category: "large_shrub", habit: "currant", spacing_m: 1.2, species: {part: "Ribes sanguineum (red-flowering currant)"}, zones: ["part_sun", "full_sun"], role: "red-flowering currant, the first blossom of spring, on the brighter ground"}
+  # Full-sun ground (6 h or more), common on open residential lots in
+  # Seattle and Vancouver: Pacific Northwest natives of dry, sunny prairie.
+  fescue: {category: "perennial", habit: "low_grass", spacing_m: 0.3, species: {full: "Festuca roemeri (Roemer's fescue)", sun: "Festuca roemeri (Roemer's fescue)"}, zones: ["part_sun", "full_sun"], role: "a fine native bunchgrass for the sunny edge"}
+  oregon_sunshine: {category: "perennial", habit: "flower_gold", spacing_m: 0.36, species: {full: "Eriophyllum lanatum (Oregon sunshine)"}, zones: ["part_sun", "full_sun"], role: "silver leaves and gold daisies on the sunniest ground"}
+  camas: {category: "perennial", habit: "flower_violet", spacing_m: 0.36, species: {full: "Camassia quamash (common camas)"}, zones: ["part_sun", "full_sun"], role: "a blue drift of camas, the prairie's spring bloom"}
+  kinnikinnick: {category: "groundcover", habit: "kinnikinnick", spacing_m: 0.4, species: {full: "Arctostaphylos uva-ursi (kinnikinnick)"}, zones: ["part_sun", "full_sun"], role: "an evergreen mat that takes full sun and dry soil"}
+pick:
+  shade_edge: ["oxalis", "ginger", "deer_fern", "deer_fern"]
+  shade: ["sword_fern", "sword_fern", "salal", "oxalis", "ginger", "huckleberry"]
+  part_edge: ["sedge", "sedge", "deer_fern", "oregon_grape"]
+  part: ["sedge", "deer_fern", "oregon_grape", "salal", "rhododendron", "rhododendron"]
+  sun_edge: ["sedge", "sedge", "oregon_grape"]
+  sun: ["currant", "currant", "rhododendron", "sedge", "oregon_grape"]
+  full_edge: ["fescue", "kinnikinnick", "oregon_sunshine"]
+  full: ["currant", "currant", "fescue", "oregon_sunshine", "camas", "oregon_grape", "kinnikinnick"]
+  canopy: ["sword_fern", "salal", "huckleberry", "oregon_grape", "deer_fern"]
+fallback: ["sedge", "oregon_grape", "currant", "sword_fern", "oxalis"]
+canopy:
+  trees: [{habit: "conifer", species: "Pseudotsuga menziesii (Douglas fir)"}, {habit: "conifer", species: "Thuja plicata (western red cedar)"}]
+  zones: ["shade", "part_sun"]
+  role: "a dark evergreen backdrop that also screens the towers"
+understory:
+  trees: [{habit: null, species: "Acer circinatum (vine maple)"}]
+  zones: ["shade", "part_sun"]
+  role: "a multi-stem vine maple, fall colour over the ferns"
+hardscape:
+  path: {surface: "flagstone", width_m: 1.2, name: "Flagstone path", reason: "Flagstones set in gravel, winding from the visitor's feet through the woodland"}
+  bench: {material: "cedar", reason: "A bench beside the path"}
+  boulder: {sizes_m: [0.7, 0.9, 1.1], rock: "mossy_boulder", reason: "A mossy boulder at the edge of the path"}  # A Sand3D rock
+habits:
+  # Style habits added to the shared categories (plants/categories.yaml).
+  groundcover:
+    kinnikinnick:
+      label: Kinnikinnick
+      looks:
+        spring: {color: "#4f6f3c", accent: "#efd9dc", foliage: 1, height_factor: 1}  # urn flowers
+        summer: {color: "#47683a", foliage: 1, height_factor: 1}
+        fall: {color: "#4a6639", accent: "#b8352f", foliage: 1, height_factor: 1}  # red berries
+        winter: {color: "#5a5a38", accent: "#a8342e", foliage: 1, height_factor: 1}
+look:
+  sky: "#d6e2ea"
+  sky_horizon: "#e3eaec"
+  sky_zenith: "#a7c1d6"
+  sky_full_at: 0.4
+  sun_energy: 4.2
+  sun_angle_deg: 1.2
+  fill_strength: 0.85
+  haze: "#dbe4e6"
+  mist_start_m: 22.0
+  mist_depth_m: 260.0
+  mist_max: 0.42
+  saturation: 1.1
+  value: 1.0
+  glow: 0.1
+  bed_ground: ["#3a4528", "#4a4f2e"]
+  towers: [["#b9c2c8", "#adb7be"], ["#c4ccd1", "#bac3c9"]]
+  timber: ["#a88a68", "#c2a580"]
+  bench: ["#4a4744", "#5a5652"]
+  cedar: ["#6e5848", "#86705c"]
+  flagstone: ["#8c8a80", "#a9a596"]
+  gravel: ["#8d8576", "#a39b8a"]
+  bark: ["#5e5248", "#77695c"]
+  rock: ["#5f605c", "#74746d"]  # The Sand3D boulder as dark basalt-grey stone
+  rock_moss: {colors: ["#4d6a2c", "#6b8436"], above: 0.55}  # moss on its upward faces
+  railing: "#3c3d3d"
+  walls: ["#d2cdc3", "#b9b3a9"]  # The neighbours, painted siding and concrete
+  roofs: ["#5f5d5c", "#78726b"]
+  lawn: ["#5b7447", "#66804f"]

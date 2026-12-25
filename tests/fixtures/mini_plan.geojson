@@ -1,0 +1,553 @@
+{
+ "type": "FeatureCollection",
+ "name": "mini_plan",
+ "seed": 7,
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "EPSG:2926"
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "viewpoint",
+    "name": "persp",
+    "eye_height_m": 1.6,
+    "target_height_m": 1.2,
+    "lens_mm": 35
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      1268937.662,
+      228336.562
+     ],
+     [
+      1268967.19,
+      228366.09
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "planting",
+    "category": "canopy_tree"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1268970.47,
+     228369.37
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "planting",
+    "category": "understory_tree"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1268957.347,
+     228371.011
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "planting",
+    "category": "large_shrub",
+    "spacing_m": 2.5
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       1268967.19,
+       228349.685
+      ],
+      [
+       1268978.673,
+       228349.685
+      ],
+      [
+       1268978.673,
+       228359.528
+      ],
+      [
+       1268967.19,
+       228359.528
+      ],
+      [
+       1268967.19,
+       228349.685
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "planting",
+    "category": "small_shrub",
+    "spacing_m": 1.2
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       1268950.785,
+       228349.685
+      ],
+      [
+       1268963.909,
+       228349.685
+      ],
+      [
+       1268963.909,
+       228356.247
+      ],
+      [
+       1268950.785,
+       228356.247
+      ],
+      [
+       1268950.785,
+       228349.685
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "planting",
+    "category": "perennial",
+    "spacing_m": 0.7
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       1268950.785,
+       228359.528
+      ],
+      [
+       1268963.909,
+       228359.528
+      ],
+      [
+       1268963.909,
+       228366.09
+      ],
+      [
+       1268950.785,
+       228366.09
+      ],
+      [
+       1268950.785,
+       228359.528
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "planting",
+    "category": "groundcover",
+    "spacing_m": 0.6
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       1268965.549,
+       228361.168
+      ],
+      [
+       1268978.673,
+       228361.168
+      ],
+      [
+       1268978.673,
+       228377.572
+      ],
+      [
+       1268965.549,
+       228377.572
+      ],
+      [
+       1268965.549,
+       228361.168
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "planting",
+    "category": "perennial",
+    "habit": "fern",
+    "spacing_m": 0.6
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       1268934.0,
+       228375.0
+      ],
+      [
+       1268942.0,
+       228375.0
+      ],
+      [
+       1268942.0,
+       228383.0
+      ],
+      [
+       1268934.0,
+       228383.0
+      ],
+      [
+       1268934.0,
+       228375.0
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "planting",
+    "category": "perennial",
+    "habit": "flower_gold",
+    "spacing_m": 0.5
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       1268943.0,
+       228375.0
+      ],
+      [
+       1268949.0,
+       228375.0
+      ],
+      [
+       1268949.0,
+       228383.0
+      ],
+      [
+       1268943.0,
+       228383.0
+      ],
+      [
+       1268943.0,
+       228375.0
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "planting",
+    "category": "perennial",
+    "habit": "tall_grass",
+    "spacing_m": 0.6
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       1268934.0,
+       228385.0
+      ],
+      [
+       1268949.0,
+       228385.0
+      ],
+      [
+       1268949.0,
+       228390.0
+      ],
+      [
+       1268934.0,
+       228390.0
+      ],
+      [
+       1268934.0,
+       228385.0
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "hardscape",
+    "element": "path",
+    "width_m": 1.2
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      1268939.3,
+      228338.2
+     ],
+     [
+      1268944.0,
+      228344.0
+     ],
+     [
+      1268947.0,
+      228352.0
+     ],
+     [
+      1268946.0,
+      228362.0
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "hardscape",
+    "element": "steps",
+    "width_m": 1.4,
+    "height_m": 0.3,
+    "count": 2
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      1268946.0,
+      228362.0
+     ],
+     [
+      1268946.0,
+      228366.0
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "hardscape",
+    "element": "deck",
+    "height_m": 0.3
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       1268943.0,
+       228366.0
+      ],
+      [
+       1268949.0,
+       228366.0
+      ],
+      [
+       1268949.0,
+       228372.0
+      ],
+      [
+       1268943.0,
+       228372.0
+      ],
+      [
+       1268943.0,
+       228366.0
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "hardscape",
+    "element": "railing",
+    "height_m": 1.0
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      1268943.3,
+      228371.7
+     ],
+     [
+      1268948.7,
+      228371.7
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "hardscape",
+    "element": "bench",
+    "width_m": 0.5,
+    "height_m": 0.45
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      1268936.0,
+      228345.0
+     ],
+     [
+      1268938.5,
+      228350.0
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "hardscape",
+    "element": "path",
+    "width_m": 1.2,
+    "surface": "flagstone"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      1268975.0,
+      228338.0
+     ],
+     [
+      1268982.0,
+      228344.0
+     ],
+     [
+      1268988.0,
+      228346.0
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "hardscape",
+    "element": "boulder",
+    "size_m": 0.9
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1268990.0,
+     228340.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "hardscape",
+    "element": "bench",
+    "width_m": 0.5,
+    "height_m": 0.45,
+    "material": "cedar"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      1268980.0,
+      228380.0
+     ],
+     [
+      1268985.0,
+      228382.0
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "planting",
+    "category": "canopy_tree",
+    "habit": "conifer"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1268990.0,
+     228390.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "planting",
+    "category": "large_shrub",
+    "habit": "rhododendron",
+    "spacing_m": 1.2
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       1268980.0,
+       228386.0
+      ],
+      [
+       1268988.0,
+       228386.0
+      ],
+      [
+       1268988.0,
+       228392.0
+      ],
+      [
+       1268980.0,
+       228386.0
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

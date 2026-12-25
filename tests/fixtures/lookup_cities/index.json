@@ -1,0 +1,55 @@
+{
+ "austin_geocode.json": {
+  "url": "https://maps.austintexas.gov/arcgis/rest/services/Geocode/COA_Locator/GeocodeServer/findAddressCandidates",
+  "params": {
+   "SingleLine": "1600 E 6th St, Austin",
+   "outFields": "Match_addr,Addr_type,City,Postal",
+   "maxLocations": 5,
+   "outSR": 2277,
+   "f": "json"
+  }
+ },
+ "austin_parcels.json": {
+  "url": "https://services.arcgis.com/0L95CJ0VTaxqcmED/ArcGIS/rest/services/EXTERNAL_tcad_parcel/FeatureServer/0/query",
+  "params": {
+   "geometry": "3119580.7203562856,10069131.105123578",
+   "geometryType": "esriGeometryPoint",
+   "inSR": 2277,
+   "spatialRel": "esriSpatialRelIntersects",
+   "outFields": "PROP_ID,PID_10,SITUS",
+   "returnGeometry": "true",
+   "outSR": 2277,
+   "f": "geojson"
+  }
+ },
+ "vancouver_geocode.json": {
+  "url": "https://geocoder.api.gov.bc.ca/addresses.json",
+  "params": {
+   "addressString": "2290 W 4th Ave, Vancouver",
+   "maxResults": 5,
+   "outputSRS": 26910,
+   "echo": "false",
+   "localityName": "Vancouver",
+   "provinceCode": "BC"
+  }
+ },
+ "vancouver_parcels.json": {
+  "url": "https://opendata.vancouver.ca/api/explore/v2.1/catalog/datasets/property-parcel-polygons/records",
+  "params": {
+   "where": "intersects(geom, geom'POINT(-123.1571348 49.2679310)')",
+   "limit": 10
+  }
+ },
+ "vancouver_lidarbc.json": {
+  "url": "https://services6.arcgis.com/ubm4tcTYICKBpist/arcgis/rest/services/LiDAR_BC_S3_Public/FeatureServer/4/query",
+  "params": {
+   "geometry": "488255.724,5456928.583,488884.224,5457580.734",
+   "geometryType": "esriGeometryEnvelope",
+   "inSR": "26910",
+   "spatialRel": "esriSpatialRelIntersects",
+   "outFields": "filename,maptile,year,s3Url,projection",
+   "returnGeometry": "false",
+   "f": "json"
+  }
+ }
+}

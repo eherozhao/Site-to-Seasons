@@ -1,0 +1,366 @@
+{
+ "type": "FeatureCollection",
+ "queryAddress": "2290 W 4th Ave, Vancouver",
+ "encoding": "ascii",
+ "searchTimestamp": "2026-12-02T23:30:22",
+ "executionTime": 5.16,
+ "version": "4.5.4",
+ "baseDataDate": "2026-11-06T18:01:20Z",
+ "crs": {
+  "type": "EPSG",
+  "properties": {
+   "code": 26910
+  }
+ },
+ "interpolation": "adaptive",
+ "echo": "false",
+ "locationDescriptor": "any",
+ "setBack": 0,
+ "minScore": 0,
+ "maxResults": 5,
+ "disclaimer": "https://www2.gov.bc.ca/gov/content?id=79F93E018712422FBC8E674A67A70535",
+ "privacyStatement": "https://www2.gov.bc.ca/gov/content?id=9E890E16955E4FF4BF3B0E07B4722932",
+ "copyrightNotice": "Copyright \u00a9 2024 Province of British Columbia",
+ "copyrightLicense": "https://www2.gov.bc.ca/gov/content?id=A519A56BC2BF44E4A008B33FCF527F61",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "crs": {
+     "type": "EPSG",
+     "properties": {
+      "code": 26910
+     }
+    },
+    "coordinates": [
+     488568.544,
+     5457252.976
+    ]
+   },
+   "properties": {
+    "fullAddress": "2290 W 4th Ave, Vancouver, BC",
+    "score": 99,
+    "matchPrecision": "CIVIC_NUMBER",
+    "precisionPoints": 100,
+    "faults": [
+     {
+      "value": "",
+      "element": "PROVINCE",
+      "fault": "missing",
+      "penalty": 1
+     }
+    ],
+    "siteName": "",
+    "unitDesignator": "",
+    "unitNumber": "",
+    "unitNumberSuffix": "",
+    "civicNumber": 2290,
+    "civicNumberSuffix": "",
+    "streetName": "4th",
+    "streetType": "Ave",
+    "isStreetTypePrefix": "false",
+    "streetDirection": "W",
+    "isStreetDirectionPrefix": "true",
+    "streetQualifier": "",
+    "localityName": "Vancouver",
+    "streetAddress": "2290 W 4th Ave",
+    "localityType": "City",
+    "electoralArea": "",
+    "provinceCode": "BC",
+    "locationPositionalAccuracy": "high",
+    "locationDescriptor": "parcelPoint",
+    "siteID": "d70d296a-79b0-44e9-b792-4c6320d53d2b",
+    "blockID": 103733,
+    "fullSiteDescriptor": "",
+    "accessNotes": "\"",
+    "siteStatus": "active",
+    "siteRetireDate": "9999-12-31",
+    "changeDate": "2026-11-06",
+    "isOfficial": "true"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "crs": {
+     "type": "EPSG",
+     "properties": {
+      "code": 26910
+     }
+    },
+    "coordinates": [
+     495748.263,
+     5457081.879
+    ]
+   },
+   "properties": {
+    "fullAddress": "2290 E 4th Ave, Vancouver, BC",
+    "score": 97,
+    "matchPrecision": "CIVIC_NUMBER",
+    "precisionPoints": 100,
+    "faults": [
+     {
+      "value": "W",
+      "element": "STREET_DIRECTION",
+      "fault": "notMatched",
+      "penalty": 2
+     },
+     {
+      "value": "",
+      "element": "PROVINCE",
+      "fault": "missing",
+      "penalty": 1
+     }
+    ],
+    "siteName": "",
+    "unitDesignator": "",
+    "unitNumber": "",
+    "unitNumberSuffix": "",
+    "civicNumber": 2290,
+    "civicNumberSuffix": "",
+    "streetName": "4th",
+    "streetType": "Ave",
+    "isStreetTypePrefix": "false",
+    "streetDirection": "E",
+    "isStreetDirectionPrefix": "true",
+    "streetQualifier": "",
+    "localityName": "Vancouver",
+    "streetAddress": "2290 E 4th Ave",
+    "localityType": "City",
+    "electoralArea": "",
+    "provinceCode": "BC",
+    "locationPositionalAccuracy": "high",
+    "locationDescriptor": "parcelPoint",
+    "siteID": "362aea29-8df7-4b75-b25f-c19f5b14a0bc",
+    "blockID": 108339,
+    "fullSiteDescriptor": "",
+    "accessNotes": "\"",
+    "siteStatus": "active",
+    "siteRetireDate": "9999-12-31",
+    "changeDate": "2026-11-06",
+    "isOfficial": "true"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "crs": {
+     "type": "EPSG",
+     "properties": {
+      "code": 26910
+     }
+    },
+    "coordinates": [
+     488569.554,
+     5457276.889
+    ]
+   },
+   "properties": {
+    "fullAddress": "2290 W 4th Ave, Vancouver, BC",
+    "score": 95,
+    "matchPrecision": "BLOCK",
+    "precisionPoints": 99,
+    "faults": [
+     {
+      "value": "",
+      "element": "STREET_DIRECTION",
+      "fault": "missing",
+      "penalty": 2
+     },
+     {
+      "value": "",
+      "element": "STREET_DIRECTION",
+      "fault": "notSuffix",
+      "penalty": 0
+     },
+     {
+      "value": "W",
+      "element": "CIVIC_NUMBER_SUFFIX",
+      "fault": "notMatched",
+      "penalty": 1
+     },
+     {
+      "value": "",
+      "element": "PROVINCE",
+      "fault": "missing",
+      "penalty": 1
+     }
+    ],
+    "siteName": "",
+    "unitDesignator": "",
+    "unitNumber": "",
+    "unitNumberSuffix": "",
+    "civicNumber": 2290,
+    "civicNumberSuffix": "",
+    "streetName": "4th",
+    "streetType": "Ave",
+    "isStreetTypePrefix": "false",
+    "streetDirection": "W",
+    "isStreetDirectionPrefix": "true",
+    "streetQualifier": "",
+    "localityName": "Vancouver",
+    "streetAddress": "2290 W 4th Ave",
+    "localityType": "City",
+    "electoralArea": "",
+    "provinceCode": "BC",
+    "locationPositionalAccuracy": "low",
+    "locationDescriptor": "accessPoint",
+    "siteID": "",
+    "blockID": 103733,
+    "fullSiteDescriptor": "",
+    "accessNotes": "",
+    "siteStatus": "",
+    "siteRetireDate": "",
+    "changeDate": "",
+    "isOfficial": "true"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "crs": {
+     "type": "EPSG",
+     "properties": {
+      "code": 26910
+     }
+    },
+    "coordinates": [
+     495747.454,
+     5457109.702
+    ]
+   },
+   "properties": {
+    "fullAddress": "2290 E 4th Ave, Vancouver, BC",
+    "score": 95,
+    "matchPrecision": "BLOCK",
+    "precisionPoints": 99,
+    "faults": [
+     {
+      "value": "",
+      "element": "STREET_DIRECTION",
+      "fault": "missing",
+      "penalty": 2
+     },
+     {
+      "value": "",
+      "element": "STREET_DIRECTION",
+      "fault": "notSuffix",
+      "penalty": 0
+     },
+     {
+      "value": "W",
+      "element": "CIVIC_NUMBER_SUFFIX",
+      "fault": "notMatched",
+      "penalty": 1
+     },
+     {
+      "value": "",
+      "element": "PROVINCE",
+      "fault": "missing",
+      "penalty": 1
+     }
+    ],
+    "siteName": "",
+    "unitDesignator": "",
+    "unitNumber": "",
+    "unitNumberSuffix": "",
+    "civicNumber": 2290,
+    "civicNumberSuffix": "",
+    "streetName": "4th",
+    "streetType": "Ave",
+    "isStreetTypePrefix": "false",
+    "streetDirection": "E",
+    "isStreetDirectionPrefix": "true",
+    "streetQualifier": "",
+    "localityName": "Vancouver",
+    "streetAddress": "2290 E 4th Ave",
+    "localityType": "City",
+    "electoralArea": "",
+    "provinceCode": "BC",
+    "locationPositionalAccuracy": "low",
+    "locationDescriptor": "accessPoint",
+    "siteID": "",
+    "blockID": 108339,
+    "fullSiteDescriptor": "",
+    "accessNotes": "",
+    "siteStatus": "",
+    "siteRetireDate": "",
+    "changeDate": "",
+    "isOfficial": "true"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "crs": {
+     "type": "EPSG",
+     "properties": {
+      "code": 26910
+     }
+    },
+    "coordinates": [
+     481565.465,
+     5456593.191
+    ]
+   },
+   "properties": {
+    "fullAddress": "2290 West Mall, Vancouver, BC",
+    "score": 89,
+    "matchPrecision": "BLOCK",
+    "precisionPoints": 99,
+    "faults": [
+     {
+      "value": "4 AVE",
+      "element": "LOCALITY_GARBAGE",
+      "fault": "notAllowed",
+      "penalty": 3
+     },
+     {
+      "value": "",
+      "element": "STREET_TYPE",
+      "fault": "missing",
+      "penalty": 6
+     },
+     {
+      "value": "",
+      "element": "PROVINCE",
+      "fault": "missing",
+      "penalty": 1
+     }
+    ],
+    "siteName": "",
+    "unitDesignator": "",
+    "unitNumber": "",
+    "unitNumberSuffix": "",
+    "civicNumber": 2290,
+    "civicNumberSuffix": "",
+    "streetName": "West",
+    "streetType": "Mall",
+    "isStreetTypePrefix": "false",
+    "streetDirection": "",
+    "isStreetDirectionPrefix": "false",
+    "streetQualifier": "",
+    "localityName": "Vancouver",
+    "streetAddress": "2290 West Mall",
+    "localityType": "City",
+    "electoralArea": "",
+    "provinceCode": "BC",
+    "locationPositionalAccuracy": "low",
+    "locationDescriptor": "accessPoint",
+    "siteID": "",
+    "blockID": 100025,
+    "fullSiteDescriptor": "",
+    "accessNotes": "",
+    "siteStatus": "",
+    "siteRetireDate": "",
+    "changeDate": "",
+    "isOfficial": "true"
+   }
+  }
+ ]
+}

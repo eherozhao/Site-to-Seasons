@@ -1,0 +1,792 @@
+{
+ "version": 1,
+ "year": 2026,
+ "render": {
+  "RenderSamples": 16,
+  "RenderPercent": 50
+ },
+ "totals": {
+  "cities": 3,
+  "cityNames": [
+   "Seattle",
+   "Austin",
+   "Vancouver"
+  ],
+  "sites": 12,
+  "dropped": 0,
+  "succeeded": 12,
+  "failed": 0,
+  "tasks": 2316,
+  "tasksByStep": {
+   "shade": 2160,
+   "summarize": 12,
+   "render": 144
+  },
+  "noGarden": 1,
+  "blankRenderSites": [],
+  "blankStd": 10.0,
+  "garden": {
+   "minM2": 20.0,
+   "minShare": 0.05
+  }
+ },
+ "sites": [
+  {
+   "address": "500 W 2nd St, Austin",
+   "city": "austin",
+   "cityName": "Austin",
+   "note": "",
+   "status": "succeeded",
+   "name": "",
+   "neighbourhood": "Warehouse District",
+   "title": "500 W 2nd St",
+   "place": "Warehouse District, Austin",
+   "matched": "500 W 2ND ST, AUSTIN, TX, 78701",
+   "pin": "0105001001",
+   "key": "austin-0105001001",
+   "style": "hill_country",
+   "crs": "EPSG:2277",
+   "timezone": "America/Chicago",
+   "areaM2": 3330.7,
+   "plantableM2": 35.8,
+   "lat": 30.2660264,
+   "lon": -97.7491926,
+   "parcelSun": {
+    "pixels": 13323,
+    "medianAnnual": 8.5,
+    "medianGrowing": 10.0,
+    "growingMonths": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "thresholds": {
+     "partSun": 3,
+     "fullSun": 6
+    },
+    "shares": {
+     "fullSun": 0.734519252420626,
+     "partSun": 0.11446370937476544,
+     "shade": 0.15101703820460857
+    }
+   },
+   "verdict": "Full sun",
+   "garden": false,
+   "gardenNote": "Mostly building — no garden to design",
+   "blankRenders": [],
+   "check": "ok",
+   "dir": "austin/0105001001",
+   "viewer": "austin/0105001001/index.html",
+   "annualPng": "austin/0105001001/sun_hours/sun_hours_annual.png",
+   "summerY10": null,
+   "rank": 1,
+   "run": {
+    "state": "SUCCEEDED",
+    "tasks": {
+     "shade": 180,
+     "summarize": 1,
+     "render": 12
+    },
+    "seconds": 0.0,
+    "problems": 0
+   }
+  },
+  {
+   "address": "211 W Highland Dr, Seattle",
+   "city": "seattle",
+   "cityName": "Seattle",
+   "note": "the skyline viewpoint",
+   "status": "succeeded",
+   "name": "Kerry Park",
+   "neighbourhood": "Queen Anne",
+   "title": "Kerry Park",
+   "place": "Queen Anne, Seattle",
+   "matched": "211 W HIGHLAND DR, Seattle, WA, 98119",
+   "pin": "1731800300",
+   "key": "1731800300",
+   "style": "pnw_woodland",
+   "crs": "EPSG:2926",
+   "timezone": "America/Los_Angeles",
+   "areaM2": 5113.8,
+   "plantableM2": 3998.0,
+   "lat": 47.6291729,
+   "lon": -122.3599474,
+   "parcelSun": {
+    "pixels": 20456,
+    "medianAnnual": 7.0,
+    "medianGrowing": 9.5,
+    "growingMonths": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "thresholds": {
+     "partSun": 3,
+     "fullSun": 6
+    },
+    "shares": {
+     "fullSun": 0.8155553382870552,
+     "partSun": 0.11473406335549471,
+     "shade": 0.06971059835745014
+    }
+   },
+   "verdict": "Full sun",
+   "garden": true,
+   "gardenNote": null,
+   "blankRenders": [],
+   "check": "ok",
+   "dir": "seattle/1731800300",
+   "viewer": "seattle/1731800300/index.html",
+   "annualPng": "seattle/1731800300/sun_hours/sun_hours_annual.png",
+   "summerY10": "seattle/1731800300/render/render_summer_y10.png",
+   "rank": 2,
+   "run": {
+    "state": "SUCCEEDED",
+    "tasks": {
+     "shade": 180,
+     "render": 12,
+     "summarize": 1
+    },
+    "seconds": 0.0,
+    "problems": 0
+   }
+  },
+  {
+   "address": "422 Guadalupe St, Austin",
+   "city": "austin",
+   "cityName": "Austin",
+   "note": "the farmers' market square",
+   "status": "succeeded",
+   "name": "Republic Square",
+   "neighbourhood": "Downtown",
+   "title": "Republic Square",
+   "place": "Downtown, Austin",
+   "matched": "422 GUADALUPE ST, AUSTIN, TX, 78701",
+   "pin": "0206010701",
+   "key": "austin-0206010701",
+   "style": "hill_country",
+   "crs": "EPSG:2277",
+   "timezone": "America/Chicago",
+   "areaM2": 7064.8,
+   "plantableM2": 4616.8,
+   "lat": 30.2677953,
+   "lon": -97.7473479,
+   "parcelSun": {
+    "pixels": 28259,
+    "medianAnnual": 5.83,
+    "medianGrowing": 7.67,
+    "growingMonths": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "thresholds": {
+     "partSun": 3,
+     "fullSun": 6
+    },
+    "shares": {
+     "fullSun": 0.7772744966205457,
+     "partSun": 0.16401854276513678,
+     "shade": 0.058706960614317565
+    }
+   },
+   "verdict": "Full sun",
+   "garden": true,
+   "gardenNote": null,
+   "blankRenders": [],
+   "check": "ok",
+   "dir": "austin/0206010701",
+   "viewer": "austin/0206010701/index.html",
+   "annualPng": "austin/0206010701/sun_hours/sun_hours_annual.png",
+   "summerY10": "austin/0206010701/render/render_summer_y10.png",
+   "rank": 3,
+   "run": {
+    "state": "SUCCEEDED",
+    "tasks": {
+     "summarize": 1,
+     "render": 12,
+     "shade": 180
+    },
+    "seconds": 0.0,
+    "problems": 0
+   }
+  },
+  {
+   "address": "578 Carrall St, Vancouver",
+   "city": "vancouver",
+   "cityName": "Vancouver",
+   "note": "",
+   "status": "succeeded",
+   "name": "Dr. Sun Yat-Sen Classical Chinese Garden",
+   "neighbourhood": "Chinatown",
+   "title": "Dr. Sun Yat-Sen Classical Chinese Garden",
+   "place": "Chinatown, Vancouver",
+   "matched": "578 Carrall St, Vancouver, BC",
+   "pin": "024656739",
+   "key": "vancouver-024656739",
+   "style": "pnw_woodland",
+   "crs": "EPSG:26910",
+   "timezone": "America/Los_Angeles",
+   "areaM2": 13651.9,
+   "plantableM2": 2655.5,
+   "lat": 49.2797818,
+   "lon": -123.1034507,
+   "parcelSun": {
+    "pixels": 54612,
+    "medianAnnual": 4.92,
+    "medianGrowing": 7.67,
+    "growingMonths": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "thresholds": {
+     "partSun": 3,
+     "fullSun": 6
+    },
+    "shares": {
+     "fullSun": 0.6389987548524134,
+     "partSun": 0.21033838716765546,
+     "shade": 0.15066285797993115
+    }
+   },
+   "verdict": "Full sun",
+   "garden": true,
+   "gardenNote": null,
+   "blankRenders": [],
+   "check": "ok",
+   "dir": "vancouver/024656739",
+   "viewer": "vancouver/024656739/index.html",
+   "annualPng": "vancouver/024656739/sun_hours/sun_hours_annual.png",
+   "summerY10": "vancouver/024656739/render/render_summer_y10.png",
+   "rank": 4,
+   "run": {
+    "state": "SUCCEEDED",
+    "tasks": {
+     "render": 12,
+     "shade": 180,
+     "summarize": 1
+    },
+    "seconds": 0.0,
+    "problems": 0
+   }
+  },
+  {
+   "address": "409 E 5th St, Austin",
+   "city": "austin",
+   "cityName": "Austin",
+   "note": "the O. Henry Museum's square",
+   "status": "succeeded",
+   "name": "Brush Square",
+   "neighbourhood": "Downtown",
+   "title": "Brush Square",
+   "place": "Downtown, Austin",
+   "matched": "409 E 5TH ST, AUSTIN, TX, 78701",
+   "pin": "0204040501",
+   "key": "austin-0204040501",
+   "style": "hill_country",
+   "crs": "EPSG:2277",
+   "timezone": "America/Chicago",
+   "areaM2": 7111.8,
+   "plantableM2": 3336.4,
+   "lat": 30.2655384,
+   "lon": -97.7393367,
+   "parcelSun": {
+    "pixels": 28447,
+    "medianAnnual": 6.0,
+    "medianGrowing": 7.17,
+    "growingMonths": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "thresholds": {
+     "partSun": 3,
+     "fullSun": 6
+    },
+    "shares": {
+     "fullSun": 0.6875241677505537,
+     "partSun": 0.2136956445319366,
+     "shade": 0.09878018771750975
+    }
+   },
+   "verdict": "Full sun",
+   "garden": true,
+   "gardenNote": null,
+   "blankRenders": [],
+   "check": "ok",
+   "dir": "austin/0204040501",
+   "viewer": "austin/0204040501/index.html",
+   "annualPng": "austin/0204040501/sun_hours/sun_hours_annual.png",
+   "summerY10": "austin/0204040501/render/render_summer_y10.png",
+   "rank": 5,
+   "run": {
+    "state": "SUCCEEDED",
+    "tasks": {
+     "summarize": 1,
+     "render": 12,
+     "shade": 180
+    },
+    "seconds": 0.0,
+    "problems": 0
+   }
+  },
+  {
+   "address": "304 E 44th St, Austin",
+   "city": "austin",
+   "cityName": "Austin",
+   "note": "the sculptor's studio and its prairie",
+   "status": "succeeded",
+   "name": "Elisabet Ney Museum",
+   "neighbourhood": "Hyde Park",
+   "title": "Elisabet Ney Museum",
+   "place": "Hyde Park, Austin",
+   "matched": "304 E 44TH ST, AUSTIN, TX, 78751",
+   "pin": "0220061601",
+   "key": "austin-0220061601",
+   "style": "hill_country",
+   "crs": "EPSG:2277",
+   "timezone": "America/Chicago",
+   "areaM2": 10312.8,
+   "plantableM2": 5304.9,
+   "lat": 30.3069633,
+   "lon": -97.7263536,
+   "parcelSun": {
+    "pixels": 41248,
+    "medianAnnual": 5.5,
+    "medianGrowing": 7.0,
+    "growingMonths": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "thresholds": {
+     "partSun": 3,
+     "fullSun": 6
+    },
+    "shares": {
+     "fullSun": 0.6095810705973623,
+     "partSun": 0.21004654771140419,
+     "shade": 0.1803723816912335
+    }
+   },
+   "verdict": "Full sun",
+   "garden": true,
+   "gardenNote": null,
+   "blankRenders": [],
+   "check": "ok",
+   "dir": "austin/0220061601",
+   "viewer": "austin/0220061601/index.html",
+   "annualPng": "austin/0220061601/sun_hours/sun_hours_annual.png",
+   "summerY10": "austin/0220061601/render/render_summer_y10.png",
+   "rank": 6,
+   "run": {
+    "state": "SUCCEEDED",
+    "tasks": {
+     "render": 12,
+     "summarize": 1,
+     "shade": 180
+    },
+    "seconds": 0.0,
+    "problems": 0
+   }
+  },
+  {
+   "address": "2101 N Northlake Way, Seattle",
+   "city": "seattle",
+   "cityName": "Seattle",
+   "note": "the park's parcel on N Northlake Way",
+   "status": "succeeded",
+   "name": "Gas Works Park",
+   "neighbourhood": "Wallingford",
+   "title": "Gas Works Park",
+   "place": "Wallingford, Seattle",
+   "matched": "2101 N NORTHLAKE WAY, Seattle, WA, 98103",
+   "pin": "1249700185",
+   "key": "1249700185",
+   "style": "pnw_woodland",
+   "crs": "EPSG:2926",
+   "timezone": "America/Los_Angeles",
+   "areaM2": 6062.7,
+   "plantableM2": 3581.9,
+   "lat": 47.6463537,
+   "lon": -122.3360537,
+   "parcelSun": {
+    "pixels": 24250,
+    "medianAnnual": 3.58,
+    "medianGrowing": 6.33,
+    "growingMonths": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "thresholds": {
+     "partSun": 3,
+     "fullSun": 6
+    },
+    "shares": {
+     "fullSun": 0.5214432989690722,
+     "partSun": 0.17571134020618556,
+     "shade": 0.3028453608247423
+    }
+   },
+   "verdict": "Full sun",
+   "garden": true,
+   "gardenNote": null,
+   "blankRenders": [],
+   "check": "ok",
+   "dir": "seattle/1249700185",
+   "viewer": "seattle/1249700185/index.html",
+   "annualPng": "seattle/1249700185/sun_hours/sun_hours_annual.png",
+   "summerY10": "seattle/1249700185/render/render_summer_y10.png",
+   "rank": 7,
+   "run": {
+    "state": "SUCCEEDED",
+    "tasks": {
+     "render": 12,
+     "summarize": 1,
+     "shade": 180
+    },
+    "seconds": 0.0,
+    "problems": 0
+   }
+  },
+  {
+   "address": "750 Hornby St, Vancouver",
+   "city": "vancouver",
+   "cityName": "Vancouver",
+   "note": "",
+   "status": "succeeded",
+   "name": "Vancouver Art Gallery",
+   "neighbourhood": "Downtown",
+   "title": "Vancouver Art Gallery",
+   "place": "Downtown, Vancouver",
+   "matched": "750 Hornby St, Vancouver, BC",
+   "pin": "010442553",
+   "key": "vancouver-010442553",
+   "style": "pnw_woodland",
+   "crs": "EPSG:26910",
+   "timezone": "America/Los_Angeles",
+   "areaM2": 11895.8,
+   "plantableM2": 4893.0,
+   "lat": 49.2828788,
+   "lon": -123.1204614,
+   "parcelSun": {
+    "pixels": 47593,
+    "medianAnnual": 3.42,
+    "medianGrowing": 5.33,
+    "growingMonths": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "thresholds": {
+     "partSun": 3,
+     "fullSun": 6
+    },
+    "shares": {
+     "fullSun": 0.3816527640619419,
+     "partSun": 0.39856701615783835,
+     "shade": 0.21978021978021978
+    }
+   },
+   "verdict": "Part sun",
+   "garden": true,
+   "gardenNote": null,
+   "blankRenders": [],
+   "check": "ok",
+   "dir": "vancouver/010442553",
+   "viewer": "vancouver/010442553/index.html",
+   "annualPng": "vancouver/010442553/sun_hours/sun_hours_annual.png",
+   "summerY10": "vancouver/010442553/render/render_summer_y10.png",
+   "rank": 8,
+   "run": {
+    "state": "SUCCEEDED",
+    "tasks": {
+     "shade": 180,
+     "render": 12,
+     "summarize": 1
+    },
+    "seconds": 0.0,
+    "problems": 0
+   }
+  },
+  {
+   "address": "1415 Barclay St, Vancouver",
+   "city": "vancouver",
+   "cityName": "Vancouver",
+   "note": "Barclay Heritage Square",
+   "status": "succeeded",
+   "name": "Roedde House Museum",
+   "neighbourhood": "West End",
+   "title": "Roedde House Museum",
+   "place": "West End, Vancouver",
+   "matched": "1415 Barclay St, Vancouver, BC",
+   "pin": "011026375",
+   "key": "vancouver-011026375",
+   "style": "pnw_woodland",
+   "crs": "EPSG:26910",
+   "timezone": "America/Los_Angeles",
+   "areaM2": 567.8,
+   "plantableM2": 101.2,
+   "lat": 49.2872964,
+   "lon": -123.1328029,
+   "parcelSun": {
+    "pixels": 2280,
+    "medianAnnual": 2.67,
+    "medianGrowing": 5.0,
+    "growingMonths": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "thresholds": {
+     "partSun": 3,
+     "fullSun": 6
+    },
+    "shares": {
+     "fullSun": 0.42894736842105263,
+     "partSun": 0.2618421052631579,
+     "shade": 0.3092105263157895
+    }
+   },
+   "verdict": "Part sun",
+   "garden": true,
+   "gardenNote": null,
+   "blankRenders": [],
+   "check": "ok",
+   "dir": "vancouver/011026375",
+   "viewer": "vancouver/011026375/index.html",
+   "annualPng": "vancouver/011026375/sun_hours/sun_hours_annual.png",
+   "summerY10": "vancouver/011026375/render/render_summer_y10.png",
+   "rank": 9,
+   "run": {
+    "state": "SUCCEEDED",
+    "tasks": {
+     "render": 12,
+     "summarize": 1,
+     "shade": 180
+    },
+    "seconds": 0.0,
+    "problems": 0
+   }
+  },
+  {
+   "address": "219 2nd Ave S, Seattle",
+   "city": "seattle",
+   "cityName": "Seattle",
+   "note": "a pocket park with a waterfall",
+   "status": "succeeded",
+   "name": "Waterfall Garden Park",
+   "neighbourhood": "Pioneer Square",
+   "title": "Waterfall Garden Park",
+   "place": "Pioneer Square, Seattle",
+   "matched": "219 2ND AVE S, Seattle, WA, 98104",
+   "pin": "5247800655",
+   "key": "5247800655",
+   "style": "pnw_woodland",
+   "crs": "EPSG:2926",
+   "timezone": "America/Los_Angeles",
+   "areaM2": 579.3,
+   "plantableM2": 40.0,
+   "lat": 47.600214,
+   "lon": -122.3319673,
+   "parcelSun": {
+    "pixels": 2306,
+    "medianAnnual": 2.67,
+    "medianGrowing": 4.67,
+    "growingMonths": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "thresholds": {
+     "partSun": 3,
+     "fullSun": 6
+    },
+    "shares": {
+     "fullSun": 0.29705117085862964,
+     "partSun": 0.36947094535993064,
+     "shade": 0.3334778837814397
+    }
+   },
+   "verdict": "Part sun",
+   "garden": true,
+   "gardenNote": null,
+   "blankRenders": [],
+   "check": "ok",
+   "dir": "seattle/5247800655",
+   "viewer": "seattle/5247800655/index.html",
+   "annualPng": "seattle/5247800655/sun_hours/sun_hours_annual.png",
+   "summerY10": "seattle/5247800655/render/render_summer_y10.png",
+   "rank": 10,
+   "run": {
+    "state": "SUCCEEDED",
+    "tasks": {
+     "shade": 180,
+     "render": 12,
+     "summarize": 1
+    },
+    "seconds": 0.0,
+    "problems": 0
+   }
+  },
+  {
+   "address": "2111 7th Ave, Seattle",
+   "city": "seattle",
+   "cityName": "Seattle",
+   "note": "the example parcel",
+   "status": "succeeded",
+   "name": "Amazon Spheres",
+   "neighbourhood": "Denny Triangle",
+   "title": "Amazon Spheres",
+   "place": "Denny Triangle, Seattle",
+   "matched": "2111 7TH AVE, Seattle, WA, 98121",
+   "pin": "0660000220",
+   "key": "spheres",
+   "style": "pnw_woodland",
+   "crs": "EPSG:2926",
+   "timezone": "America/Los_Angeles",
+   "areaM2": 1808.2,
+   "plantableM2": 823.4,
+   "lat": null,
+   "lon": null,
+   "parcelSun": {
+    "pixels": 7235,
+    "medianAnnual": 2.5,
+    "medianGrowing": 4.67,
+    "growingMonths": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "thresholds": {
+     "partSun": 3,
+     "fullSun": 6
+    },
+    "shares": {
+     "fullSun": 0.25114029025570145,
+     "partSun": 0.3900483759502419,
+     "shade": 0.35881133379405666
+    }
+   },
+   "verdict": "Part sun",
+   "garden": true,
+   "gardenNote": null,
+   "blankRenders": [],
+   "check": "ok",
+   "dir": "seattle/0660000220",
+   "viewer": "seattle/0660000220/index.html",
+   "annualPng": "seattle/0660000220/sun_hours/sun_hours_annual.png",
+   "summerY10": "seattle/0660000220/render/render_summer_y10.png",
+   "rank": 11,
+   "run": {
+    "state": "SUCCEEDED",
+    "tasks": {
+     "render": 12,
+     "summarize": 1,
+     "shade": 180
+    },
+    "seconds": 0.0,
+    "problems": 0
+   }
+  },
+  {
+   "address": "100 Dexter Ave N, Seattle",
+   "city": "seattle",
+   "cityName": "Seattle",
+   "note": "Seattle's oldest park",
+   "status": "succeeded",
+   "name": "Denny Park",
+   "neighbourhood": "South Lake Union",
+   "title": "Denny Park",
+   "place": "South Lake Union, Seattle",
+   "matched": "100 DEXTER AVE N, Seattle, WA, 98109",
+   "pin": "1991201077",
+   "key": "denny_park",
+   "style": "pnw_woodland",
+   "crs": "EPSG:2926",
+   "timezone": "America/Los_Angeles",
+   "areaM2": 18722.6,
+   "plantableM2": 4842.5,
+   "lat": null,
+   "lon": null,
+   "parcelSun": {
+    "pixels": 74893,
+    "medianAnnual": 2.58,
+    "medianGrowing": 4.33,
+    "growingMonths": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "thresholds": {
+     "partSun": 3,
+     "fullSun": 6
+    },
+    "shares": {
+     "fullSun": 0.39748708156970614,
+     "partSun": 0.20605397033100556,
+     "shade": 0.39645894809928833
+    }
+   },
+   "verdict": "Part sun",
+   "garden": true,
+   "gardenNote": null,
+   "blankRenders": [],
+   "check": "ok",
+   "dir": "seattle/1991201077",
+   "viewer": "seattle/1991201077/index.html",
+   "annualPng": "seattle/1991201077/sun_hours/sun_hours_annual.png",
+   "summerY10": "seattle/1991201077/render/render_summer_y10.png",
+   "rank": 12,
+   "run": {
+    "state": "SUCCEEDED",
+    "tasks": {
+     "shade": 180,
+     "render": 12,
+     "summarize": 1
+    },
+    "seconds": 0.0,
+    "problems": 0
+   }
+  }
+ ],
+ "dropped": []
+}

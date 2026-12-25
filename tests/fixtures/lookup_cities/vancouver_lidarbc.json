@@ -1,0 +1,83 @@
+{
+ "objectIdFieldName": "OBJECTID",
+ "uniqueIdField": {
+  "name": "OBJECTID",
+  "isSystemMaintained": true
+ },
+ "globalIdFieldName": "",
+ "geometryType": "esriGeometryPolygon",
+ "spatialReference": {
+  "wkt": "PROJCS[\"PCS_Albers\",GEOGCS[\"GCS_North_American_1983\",DATUM[\"D_North_American_1983\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Albers\"],PARAMETER[\"False_Easting\",1000000.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",-126.0],PARAMETER[\"Standard_Parallel_1\",50.0],PARAMETER[\"Standard_Parallel_2\",58.5],PARAMETER[\"Latitude_Of_Origin\",45.0],UNIT[\"Meter\",1.0]]"
+ },
+ "fields": [
+  {
+   "name": "filename",
+   "type": "esriFieldTypeString",
+   "alias": "File Name",
+   "sqlType": "sqlTypeOther",
+   "length": 254,
+   "domain": null,
+   "defaultValue": null,
+   "description": "{\"value\":\"Name of the lidar data file associated with the tile.\",\"fieldValueType\":\"nameOrTitle\"}"
+  },
+  {
+   "name": "maptile",
+   "type": "esriFieldTypeString",
+   "alias": "BCGS Tile Name",
+   "sqlType": "sqlTypeOther",
+   "length": 254,
+   "domain": null,
+   "defaultValue": null,
+   "description": "{\"value\":\"British Columbia Geological Survey BCGS map tile identifier associated with the lidar data tile.\",\"fieldValueType\":\"coordinate\"}"
+  },
+  {
+   "name": "year",
+   "type": "esriFieldTypeInteger",
+   "alias": "Acquisition Year",
+   "sqlType": "sqlTypeOther",
+   "domain": null,
+   "defaultValue": null,
+   "description": "{\"value\":\"Year the lidar data was collected.\",\"fieldValueType\":\"dateAndTime\"}"
+  },
+  {
+   "name": "s3Url",
+   "type": "esriFieldTypeString",
+   "alias": "Download Link",
+   "sqlType": "sqlTypeOther",
+   "length": 254,
+   "domain": null,
+   "defaultValue": null,
+   "description": "{\"value\":\"S3 object storage URL for direct access to the lidar data file.\",\"fieldValueType\":\"description\"}"
+  },
+  {
+   "name": "projection",
+   "type": "esriFieldTypeString",
+   "alias": "Data Projection",
+   "sqlType": "sqlTypeOther",
+   "length": 254,
+   "domain": null,
+   "defaultValue": null,
+   "description": "{\"value\":\"Coordinate reference system used for the lidar dataset.\",\"fieldValueType\":\"typeOrCategory\"}"
+  }
+ ],
+ "features": [
+  {
+   "attributes": {
+    "filename": "bc_092g025_3_1_4_xyes_8_utm10_20250826_20250826.laz",
+    "maptile": "092g025_3_1_4",
+    "year": 2025,
+    "s3Url": "https://nrs.objectstore.gov.bc.ca/gdwuts/092/092g/2025/pointcloud/bc_092g025_3_1_4_xyes_8_utm10_20250826_20250826.laz",
+    "projection": "utm10"
+   }
+  },
+  {
+   "attributes": {
+    "filename": "bc_092g025_3_1_4_xyes_8_utm10_20170714.laz",
+    "maptile": "092g025_3_1_4",
+    "year": 2016,
+    "s3Url": "https://nrs.objectstore.gov.bc.ca/gdwuts/092/092g/2016/pointcloud/bc_092g025_3_1_4_xyes_8_utm10_20170714.laz",
+    "projection": "utm10"
+   }
+  }
+ ]
+}

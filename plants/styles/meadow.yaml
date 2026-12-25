@@ -1,0 +1,69 @@
+# Planting style 'meadow', read by s2s/styles.py (see plants/styles/README.md for the keys).
+version: 1
+name: meadow
+title: "A sun-led New Perennial meadow walk"
+description: "The planting plan's first look: a sun-led New Perennial meadow walk with a plank path, steps, a deck and stone bench blocks; pale, misty light."
+cities: []
+bright_h: 4.5  # part sun at or above this is the brighter 'sun' tier
+canopy_shadow_check: true  # canopy trees must not shade the sunniest beds that need sun
+palette:
+  low_grass: {category: "perennial", habit: "low_grass", spacing_m: 0.3, species: {part: "Sesleria autumnalis"}, zones: ["part_sun", "full_sun"], role: "low edging grass that keeps the walk's edge soft and open"}
+  grass: {category: "perennial", habit: "grass", spacing_m: 0.36, species: {part: "Deschampsia cespitosa 'Goldtau'", sun: "Molinia caerulea 'Moorhexe'"}, zones: ["part_sun", "full_sun"], role: "the matrix grass that knits the meadow together"}
+  tall_grass: {category: "perennial", habit: "tall_grass", spacing_m: 0.45, species: {part: "Molinia caerulea 'Transparent'", sun: "Calamagrostis x acutiflora 'Karl Foerster'"}, zones: ["part_sun", "full_sun"], role: "tall plume grass that stands behind the lower planting"}
+  flower_violet: {category: "perennial", habit: "flower_violet", spacing_m: 0.36, species: {part: "Geranium 'Rozanne'", sun: "Salvia nemorosa 'Caradonna'"}, zones: ["part_sun", "full_sun"], role: "a violet flower drift through the grasses"}
+  flower_white: {category: "perennial", habit: "flower_white", spacing_m: 0.36, species: {part: "Astrantia major 'Alba'", sun: "Achillea millefolium 'White Beauty'"}, zones: ["part_sun", "full_sun"], role: "a white flower drift through the grasses"}
+  flower_gold: {category: "perennial", habit: "flower_gold", spacing_m: 0.36, species: {part: "Rudbeckia fulgida 'Goldsturm'"}, zones: ["part_sun", "full_sun"], role: "a gold flower drift through the grasses"}
+  flower_rose: {category: "perennial", habit: "flower_rose", spacing_m: 0.36, species: {part: "Persicaria amplexicaulis 'Firetail'", sun: "Echinacea purpurea 'Magnus'"}, zones: ["part_sun", "full_sun"], role: "a rose flower drift through the grasses"}
+  fern: {category: "perennial", habit: "fern", spacing_m: 0.45, species: {shade: "Polystichum munitum (sword fern)", part: "Blechnum spicant (deer fern)"}, zones: ["shade", "part_sun"], role: "ferns for the shaded ground"}
+  groundcover: {category: "groundcover", habit: null, spacing_m: 0.3, species: {shade: "Oxalis oregana (redwood sorrel)"}, zones: ["shade"], role: "an evergreen carpet for deep shade"}
+  large_shrub: {category: "large_shrub", habit: null, spacing_m: 1.3, species: {shade: "Vaccinium ovatum (evergreen huckleberry)"}, zones: ["shade", "part_sun"], role: "an evergreen shrub screen in front of the Spheres"}
+pick:
+  shade_edge: ["groundcover", "fern"]
+  shade: ["fern", "groundcover", "groundcover", "large_shrub"]
+  part_edge: ["low_grass", "low_grass", "flower_white", "flower_violet"]
+  part: ["grass", "grass", "tall_grass", "flower_violet", "flower_white", "flower_gold", "flower_rose"]
+  sun_edge: ["low_grass", "low_grass", "flower_white", "flower_violet"]
+  sun: ["grass", "tall_grass", "flower_violet", "flower_white", "flower_gold", "flower_rose"]
+  full_edge: ["low_grass", "low_grass", "flower_white", "flower_violet"]
+  full: ["grass", "tall_grass", "flower_violet", "flower_white", "flower_gold", "flower_rose"]
+  canopy: ["fern", "groundcover", "large_shrub"]
+fallback: ["grass", "fern", "groundcover"]
+canopy:
+  trees: [{habit: null, species: "Quercus garryana (Garry oak)"}]
+  zones: ["shade", "part_sun"]
+  role: "frames the view"
+understory:
+  trees: [{habit: null, species: "Amelanchier alnifolia (serviceberry)"}]
+  zones: ["shade", "part_sun"]
+  role: "a small tree for the lower layer"
+hardscape:
+  path: {surface: "plank", width_m: 1.3, name: "Plank walk", reason: "A narrow timber walk that winds from the visitor's feet through the meadow to the deck"}
+  bench: {material: "stone", reason: "A bench beside the path"}
+  boulder: {sizes_m: [0.7, 0.9, 1.1], reason: "A mossy boulder at the edge of the path"}
+look:
+  sky: "#e2e9ee"
+  sky_horizon: "#eef0ec"
+  sky_zenith: "#c3d4e0"
+  sky_full_at: 0.45
+  sun_energy: 3.2
+  sun_angle_deg: 3.0
+  fill_strength: 1.15
+  haze: "#e7eae7"
+  mist_start_m: 8.0
+  mist_depth_m: 110.0
+  mist_max: 0.8
+  saturation: 0.84
+  value: 1.02
+  glow: 0.18
+  bed_ground: ["#4f5a37", "#5d5a3c"]
+  towers: [["#e4e1db", "#dbd8d1"], ["#e8e6e1", "#e1dfd9"]]
+  timber: ["#a88a68", "#c2a580"]
+  bench: ["#4a4744", "#5a5652"]
+  cedar: ["#6e5848", "#86705c"]
+  flagstone: ["#8c8a80", "#a9a596"]
+  gravel: ["#8d8576", "#a39b8a"]
+  bark: ["#5e5248", "#77695c"]
+  railing: "#3c3d3d"
+  walls: ["#d6d1c7", "#c2bcb1"]  # The neighbours
+  roofs: ["#6c6a68", "#827c75"]
+  lawn: ["#83995e", "#8fa366"]

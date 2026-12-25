@@ -1,0 +1,48 @@
+{
+ "spatialReference": {
+  "wkid": 102739,
+  "latestWkid": 2277
+ },
+ "candidates": [
+  {
+   "address": "1600 E 6TH ST, AUSTIN, TX, 78702",
+   "location": {
+    "x": 3119580.7203562856,
+    "y": 10069131.105123578
+   },
+   "score": 100,
+   "attributes": {
+    "Match_addr": "1600 E 6TH ST, AUSTIN, TX, 78702",
+    "Addr_type": "PointAddress",
+    "City": "AUSTIN",
+    "Postal": "78702"
+   },
+   "extent": {
+    "xmin": 3119273.621441727,
+    "ymin": 10068760.118176388,
+    "xmax": 3119887.8126679747,
+    "ymax": 10069502.094729325
+   }
+  },
+  {
+   "address": "1600 E 6TH, AUSTIN, TX, 78702",
+   "location": {
+    "x": 3119515.5517826662,
+    "y": 10069069.290854163
+   },
+   "score": 97.07,
+   "attributes": {
+    "Match_addr": "1600 E 6TH, AUSTIN, TX, 78702",
+    "Addr_type": "StreetAddress",
+    "City": "AUSTIN",
+    "Postal": "78702"
+   },
+   "extent": {
+    "xmin": 3119208.451623038,
+    "ymin": 10068698.304472398,
+    "xmax": 3119822.645339431,
+    "ymax": 10069440.279894453
+   }
+  }
+ ]
+}

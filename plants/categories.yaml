@@ -1,0 +1,255 @@
+# The six plant categories, read by s2s/plants.py.
+# Sizes and timings are placeholders for the practitioner to correct.
+#
+# Growth (same curve for height and spread):
+#   size(years) = mature * f(years)
+#   f(years)    = planted_fraction
+#                 + (1 - planted_fraction) * min(1, years / years_to_maturity) ** curve_exponent
+# planted_fraction is the nursery size at planting (year 0) as a share of mature size.
+#
+# form picks the shape scene.py instances: tree and small_tree (the Sapling
+# tree models in assets/plants/, see data/README.md), mound (shrub of leaf cards), tuft (a clump of
+# thin grass blades with plumes), mat (groundcover carpet), flower (stems and
+# a scatter of flower heads), fern (arching fronds).
+# looks, one per season:
+#   color          sRGB hex of the foliage (or bare twigs, or straw)
+#   accent         optional sRGB hex of flowers, plumes or seed heads (default: color)
+#   foliage        leaf cover 0-1; trees drop that share of their leaf cards, so winter is bare
+#   height_factor  0-1, winter dieback of perennials
+# habits (optional): growth habits within a category, each with its own form,
+# height_scale and spread_scale (multiply the height and spread) and looks. A plan feature names one
+# with its habit property; with none it gets the category's own form and
+# looks. Habits are how a perennial bed is a grass, a fern or a flower drift;
+# species names stay in plans/demo.geojson as labels.
+version: 1
+categories:
+  canopy_tree:
+    label: Canopy tree
+    form: tree
+    leaf: deciduous
+    mature_height_m: 20
+    mature_spread_m: 10
+    years_to_maturity: 20
+    planted_fraction: 0.15
+    curve_exponent: 0.92  # year 10 is about 60% of mature size
+    looks:
+      spring: {color: "#9db86a", foliage: 0.75, height_factor: 1}
+      summer: {color: "#5e7d45", foliage: 1, height_factor: 1}
+      fall: {color: "#c98a3c", foliage: 0.7, height_factor: 1}
+      winter: {color: "#7d7064", foliage: 0.04, height_factor: 1}
+    habits:
+      conifer:
+        label: Evergreen conifer
+        form: conifer
+        spread_scale: 0.6
+        looks:
+          spring: {color: "#355a3a", accent: "#5f8a4a", foliage: 1, height_factor: 1}  # new tips
+          summer: {color: "#2f5236", foliage: 1, height_factor: 1}
+          fall: {color: "#2e4f35", foliage: 1, height_factor: 1}
+          winter: {color: "#2b4a33", foliage: 1, height_factor: 1}
+  understory_tree:
+    label: Understory tree
+    form: small_tree
+    leaf: deciduous
+    mature_height_m: 6.5
+    mature_spread_m: 5
+    years_to_maturity: 10
+    planted_fraction: 0.25
+    curve_exponent: 1
+    looks:
+      spring: {color: "#b3c77c", accent: "#efe6dc", foliage: 0.85, height_factor: 1}  # bloom
+      summer: {color: "#6f9050", foliage: 1, height_factor: 1}
+      fall: {color: "#c4553a", foliage: 0.75, height_factor: 1}  # vine maple red
+      winter: {color: "#7d6e62", foliage: 0.03, height_factor: 1}
+  large_shrub:
+    label: Large shrub
+    form: mound
+    leaf: evergreen
+    mature_height_m: 3
+    mature_spread_m: 2.5
+    years_to_maturity: 6
+    planted_fraction: 0.2
+    curve_exponent: 0.8
+    looks:
+      spring: {color: "#56784a", accent: "#e8dccf", foliage: 1, height_factor: 1}
+      summer: {color: "#4a6b42", foliage: 1, height_factor: 1}
+      fall: {color: "#4d6a40", accent: "#3b3a52", foliage: 1, height_factor: 1}  # berries
+      winter: {color: "#465f3e", foliage: 1, height_factor: 1}
+    habits:
+      rhododendron:
+        label: Rhododendron
+        height_scale: 0.8
+        looks:
+          spring: {color: "#3d5f3a", accent: "#d9668e", foliage: 1, height_factor: 1}  # blossom
+          summer: {color: "#3b5c38", foliage: 1, height_factor: 1}
+          fall: {color: "#3b5a37", foliage: 1, height_factor: 1}
+          winter: {color: "#395634", foliage: 1, height_factor: 1}
+      currant:
+        label: Red-flowering currant
+        height_scale: 0.9
+        looks:
+          spring: {color: "#7ea152", accent: "#d2486a", foliage: 1, height_factor: 1}  # blossom
+          summer: {color: "#5e8a44", foliage: 1, height_factor: 1}
+          fall: {color: "#b9933e", accent: "#2f3452", foliage: 0.8, height_factor: 1}  # berries
+          winter: {color: "#6e5e50", foliage: 0.12, height_factor: 1}
+      huckleberry:
+        label: Evergreen huckleberry
+        height_scale: 0.6
+        looks:
+          spring: {color: "#4c6e3c", accent: "#e8c9c9", foliage: 1, height_factor: 1}
+          summer: {color: "#3f6237", foliage: 1, height_factor: 1}
+          fall: {color: "#43603a", accent: "#2c2b3e", foliage: 1, height_factor: 1}
+          winter: {color: "#45603b", accent: "#6a3b38", foliage: 1, height_factor: 1}
+  small_shrub:
+    label: Small shrub
+    form: mound
+    leaf: evergreen
+    mature_height_m: 1
+    mature_spread_m: 0.9
+    years_to_maturity: 4
+    planted_fraction: 0.3
+    curve_exponent: 0.8
+    looks:
+      spring: {color: "#7a9a5a", accent: "#ece2d6", foliage: 0.9, height_factor: 1}
+      summer: {color: "#66884c", accent: "#b39ad0", foliage: 1, height_factor: 1}  # bloom
+      fall: {color: "#8a8a4c", accent: "#5a4660", foliage: 0.9, height_factor: 1}
+      winter: {color: "#617a4b", foliage: 0.85, height_factor: 1}
+    habits:
+      salal:
+        label: Salal
+        height_scale: 0.7
+        spread_scale: 1.3
+        looks:
+          spring: {color: "#4f7a40", accent: "#efd8d6", foliage: 1, height_factor: 1}
+          summer: {color: "#456f3c", foliage: 1, height_factor: 1}
+          fall: {color: "#466c3b", accent: "#2b2c40", foliage: 1, height_factor: 1}
+          winter: {color: "#44683a", foliage: 1, height_factor: 1}
+      oregon_grape:
+        label: Oregon grape
+        height_scale: 0.8
+        looks:
+          spring: {color: "#4a6e3d", accent: "#e8c43c", foliage: 1, height_factor: 1}  # yellow flowers
+          summer: {color: "#3f6538", foliage: 1, height_factor: 1}
+          fall: {color: "#4a5e36", accent: "#36406a", foliage: 1, height_factor: 1}  # blue berries
+          winter: {color: "#6a5236", accent: "#7a3a30", foliage: 1, height_factor: 1}  # bronze
+  perennial:
+    label: Perennial / grass
+    form: tuft
+    leaf: deciduous
+    mature_height_m: 0.8
+    mature_spread_m: 0.6
+    years_to_maturity: 2
+    planted_fraction: 0.3
+    curve_exponent: 1
+    looks:
+      spring: {color: "#9cb56a", foliage: 0.9, height_factor: 0.55}
+      summer: {color: "#a3ad6a", accent: "#d9cd9a", foliage: 1, height_factor: 1}  # plumes
+      fall: {color: "#c49a56", accent: "#d8b878", foliage: 1, height_factor: 1}
+      winter: {color: "#cdb487", accent: "#dcc9a0", foliage: 0.7, height_factor: 0.45}  # straw, cut back
+    habits:
+      grass: {label: Matrix grass}
+      low_grass:
+        label: Low edging grass
+        height_scale: 0.55
+        looks:
+          spring: {color: "#98b46c", foliage: 0.9, height_factor: 0.7}
+          summer: {color: "#8fa865", accent: "#c8c39a", foliage: 1, height_factor: 1}
+          fall: {color: "#b59a5a", accent: "#cdb680", foliage: 1, height_factor: 1}
+          winter: {color: "#c7b08a", foliage: 0.7, height_factor: 0.45}
+      tall_grass:
+        label: Tall plume grass
+        height_scale: 1.6
+        looks:
+          spring: {color: "#a1b46e", foliage: 0.9, height_factor: 0.5}
+          summer: {color: "#a8a86a", accent: "#e1d2a0", foliage: 1, height_factor: 1}
+          fall: {color: "#c9a25e", accent: "#e0c487", foliage: 1, height_factor: 1}
+          winter: {color: "#d3bb8e", accent: "#e2d0a8", foliage: 0.75, height_factor: 0.45}
+      fern:
+        label: Fern
+        form: fern
+        looks:
+          spring: {color: "#7ea05a", foliage: 1, height_factor: 0.8}
+          summer: {color: "#4f7a44", foliage: 1, height_factor: 1}
+          fall: {color: "#567a44", foliage: 1, height_factor: 1}
+          winter: {color: "#4b6e40", foliage: 1, height_factor: 0.9}  # evergreen sword fern
+      flower_violet:
+        label: Violet flower drift
+        form: flower
+        looks:
+          spring: {color: "#8fae62", accent: "#8fae62", foliage: 0.9, height_factor: 0.5}
+          summer: {color: "#7c9a58", accent: "#8b70b3", foliage: 1, height_factor: 1}
+          fall: {color: "#9a8f5a", accent: "#5e4a52", foliage: 1, height_factor: 0.95}  # seed heads
+          winter: {color: "#a08f72", accent: "#4f4340", foliage: 0.6, height_factor: 0.4}
+      flower_white:
+        label: White flower drift
+        form: flower
+        height_scale: 0.85
+        looks:
+          spring: {color: "#90ae66", accent: "#90ae66", foliage: 0.9, height_factor: 0.5}
+          summer: {color: "#7e9c5c", accent: "#ece8da", foliage: 1, height_factor: 1}
+          fall: {color: "#9c935e", accent: "#a6957a", foliage: 1, height_factor: 0.95}
+          winter: {color: "#a39478", accent: "#6a5d52", foliage: 0.6, height_factor: 0.4}
+      flower_gold:
+        label: Gold flower drift
+        form: flower
+        height_scale: 1.1
+        looks:
+          spring: {color: "#8eac60", accent: "#8eac60", foliage: 0.9, height_factor: 0.5}
+          summer: {color: "#7a9856", accent: "#dca842", foliage: 1, height_factor: 1}
+          fall: {color: "#a08c52", accent: "#b9772f", foliage: 1, height_factor: 0.95}
+          winter: {color: "#a2906f", accent: "#4a3e36", foliage: 0.6, height_factor: 0.4}
+      flower_rose:
+        label: Rose flower drift
+        form: flower
+        height_scale: 0.9
+        looks:
+          spring: {color: "#8fad63", accent: "#8fad63", foliage: 0.9, height_factor: 0.5}
+          summer: {color: "#7b9957", accent: "#c98ea4", foliage: 1, height_factor: 1}
+          fall: {color: "#9b8e5a", accent: "#7a5a5a", foliage: 1, height_factor: 0.95}
+          winter: {color: "#a19275", accent: "#544640", foliage: 0.6, height_factor: 0.4}
+      sedge:
+        label: Woodland sedge
+        height_scale: 0.5
+        looks:
+          spring: {color: "#7fa252", accent: "#8aa85a", foliage: 1, height_factor: 0.85}
+          summer: {color: "#5f8c42", accent: "#7a9a50", foliage: 1, height_factor: 1}
+          fall: {color: "#6e8a42", accent: "#8f9450", foliage: 1, height_factor: 1}
+          winter: {color: "#64803f", accent: "#7d8048", foliage: 1, height_factor: 0.9}  # evergreen Carex
+      deer_fern:
+        label: Deer fern
+        form: fern
+        height_scale: 0.6
+        looks:
+          spring: {color: "#86a85a", foliage: 1, height_factor: 0.8}
+          summer: {color: "#4d7a40", foliage: 1, height_factor: 1}
+          fall: {color: "#4f7640", foliage: 1, height_factor: 1}
+          winter: {color: "#4a6f3c", foliage: 1, height_factor: 0.9}
+  groundcover:
+    label: Groundcover
+    form: mat
+    leaf: evergreen
+    mature_height_m: 0.2
+    mature_spread_m: 0.8
+    years_to_maturity: 3
+    planted_fraction: 0.3
+    curve_exponent: 1
+    looks:
+      spring: {color: "#6e9650", foliage: 1, height_factor: 1}
+      summer: {color: "#5e8a4a", foliage: 1, height_factor: 1}
+      fall: {color: "#5e8448", foliage: 1, height_factor: 1}
+      winter: {color: "#557c45", foliage: 1, height_factor: 1}
+    habits:
+      oxalis:
+        label: Oregon oxalis
+        looks:
+          spring: {color: "#7aa852", accent: "#f0e6ea", foliage: 1, height_factor: 1}
+          summer: {color: "#6a9c4a", foliage: 1, height_factor: 1}
+          fall: {color: "#689646", foliage: 1, height_factor: 1}
+          winter: {color: "#5e8a44", foliage: 1, height_factor: 0.9}
+      wild_ginger:
+        label: Wild ginger
+        looks:
+          spring: {color: "#4c7a3e", foliage: 1, height_factor: 1}
+          summer: {color: "#3f6c38", foliage: 1, height_factor: 1}
+          fall: {color: "#406a37", foliage: 1, height_factor: 1}
+          winter: {color: "#3d6435", foliage: 1, height_factor: 1}

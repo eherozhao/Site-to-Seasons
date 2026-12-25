@@ -1,0 +1,29 @@
+{
+ "spatialReference": {
+  "wkid": 2926,
+  "latestWkid": 2926
+ },
+ "candidates": [
+  {
+   "address": "100 DEXTER AVE N, Seattle, WA, 98109",
+   "location": {
+    "x": 1268402.9618593215,
+    "y": 229501.9556086807
+   },
+   "score": 94.95,
+   "attributes": {
+    "Match_addr": "100 DEXTER AVE N, Seattle, WA, 98109",
+    "Addr_type": "PointAddress",
+    "City": "Seattle",
+    "Postal": "98109",
+    "PIN": "1991201077"
+   },
+   "extent": {
+    "xmin": 1268149.2299719413,
+    "ymin": 229142.09624608135,
+    "xmax": 1268656.6843317526,
+    "ymax": 229861.81837011175
+   }
+  }
+ ]
+}

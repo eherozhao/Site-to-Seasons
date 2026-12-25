@@ -1,0 +1,321 @@
+# Planting style 'hill_country', read by s2s/styles.py (see plants/styles/README.md for the keys).
+# Austin: a dry, water-wise Texas Hill Country garden. Full sun is
+# the norm here, so the sun rule turns round from Seattle's: canopy trees go
+# on the open, sunny ground to make shade, the shade-tolerant plants (yaupon,
+# Turk's cap, inland sea oats) go under their crowns, and the open cells
+# keep the grasses and flowers; agave and prickly pear take the sunniest.
+# The Sand3D step, after photos of Barton Springs and Lake Travis: a dense
+# dark canopy of live oak and Ashe juniper with cedar elm, agarita, cedar
+# sage and cenizo under and around it, little bluestem and muhly in the open
+# sun with bluebonnets in spring and gayfeather in fall, pale limestone
+# boulders, outcrops and rubble, and decomposed granite with leaf litter.
+# The plants and rocks are Sand3D models (plants/sand3d.yaml) picked by
+# species label.
+version: 1
+name: hill_country
+title: "A Texas Hill Country garden"
+description: "A dry, water-wise garden for Austin: live oak, Ashe juniper and cedar elm, Texas mountain laurel, cenizo, agarita and yaupon, muhly and grama grasses, blackfoot daisy, autumn sage, damianita and lantana, agave and prickly pear; a limestone-flag path in decomposed granite, limestone boulders and a cedar bench; warm, hard light under a clear sky."
+cities: ["austin"]
+bright_h: 6.0  # no separate brighter part-sun tier: 6 h and more is full sun
+canopy_shadow_check: false  # here the trees are planted to make shade
+palette:
+  # Under the live oaks and in what shade there is.
+  yaupon: {category: "large_shrub", habit: "yaupon", spacing_m: 1.2, species: {shade: "Ilex vomitoria (yaupon holly)", canopy: "Ilex vomitoria (yaupon holly)", part: "Ilex vomitoria (yaupon holly)", full: "Ilex vomitoria (yaupon holly)"}, zones: ["shade", "part_sun", "full_sun"], role: "evergreen yaupon, red winter berries, the screen under the oaks"}
+  turks_cap: {category: "small_shrub", habit: "turks_cap", spacing_m: 0.8, species: {shade: "Malvaviscus arboreus var. drummondii (Turk's cap)"}, zones: ["shade", "part_sun", "full_sun"], role: "Turk's cap, red summer-to-fall flowers in the shade of the trees"}
+  sea_oats: {category: "perennial", habit: "inland_sea_oats", spacing_m: 0.4, species: {shade: "Chasmanthium latifolium (inland sea oats)"}, zones: ["shade", "part_sun", "full_sun"], role: "inland sea oats, nodding seed heads under the canopy"}
+  frogfruit: {category: "groundcover", habit: "frogfruit", spacing_m: 0.35, species: {shade: "Phyla nodiflora (Texas frogfruit)"}, zones: ["shade", "part_sun", "full_sun"], role: "a low frogfruit carpet that takes sun, shade and foot traffic"}
+  cedar_sage: {category: "perennial", habit: "cedar_sage", spacing_m: 0.45, species: {shade: "Salvia roemeriana (cedar sage)", part: "Salvia roemeriana (cedar sage)"}, zones: ["shade", "part_sun"], role: "cedar sage, red spring flowers in the shade of the oaks and junipers"}
+  agarita: {category: "small_shrub", habit: "agarita", spacing_m: 0.9, species: {part: "Mahonia trifoliolata (agarita)", full: "Mahonia trifoliolata (agarita)", shade: "Mahonia trifoliolata (agarita)"}, zones: ["shade", "part_sun", "full_sun"], role: "agarita, blue-grey holly leaves and yellow spring flowers"}
+  # The open, sunny cells.
+  cenizo: {category: "large_shrub", habit: "cenizo", spacing_m: 1.3, species: {full: "Leucophyllum frutescens (Texas sage, cenizo)"}, zones: ["part_sun", "full_sun"], role: "silver cenizo that flushes purple after summer rain"}
+  gulf_muhly: {category: "perennial", habit: "gulf_muhly", spacing_m: 0.5, species: {full: "Muhlenbergia capillaris (Gulf muhly)", part: "Muhlenbergia capillaris (Gulf muhly)"}, zones: ["part_sun", "full_sun"], role: "Gulf muhly, a pink haze of plumes in the fall"}
+  lindheimer: {category: "perennial", habit: "lindheimer_muhly", spacing_m: 0.6, species: {full: "Muhlenbergia lindheimeri (Lindheimer muhly)", part: "Muhlenbergia lindheimeri (Lindheimer muhly)"}, zones: ["part_sun", "full_sun"], role: "tall blue-green Lindheimer muhly with silver fall plumes"}
+  little_bluestem: {category: "perennial", habit: "little_bluestem", spacing_m: 0.3, species: {full: "Schizachyrium scoparium (little bluestem)", part: "Schizachyrium scoparium (little bluestem)"}, zones: ["part_sun", "full_sun"], role: "little bluestem, the Hill Country bunchgrass, blue-green turning copper in the fall"}
+  bluebonnet: {category: "perennial", habit: "bluebonnet", spacing_m: 0.3, species: {full: "Lupinus texensis (Texas bluebonnet)"}, zones: ["full_sun"], role: "Texas bluebonnets in the open grass, blue in spring, gone by summer"}
+  gayfeather: {category: "perennial", habit: "gayfeather", spacing_m: 0.35, species: {full: "Liatris punctata (gayfeather)", part: "Liatris punctata (gayfeather)"}, zones: ["part_sun", "full_sun"], role: "gayfeather, purple spikes in the fall among the grasses"}
+  sideoats: {category: "perennial", habit: "sideoats_grama", spacing_m: 0.3, species: {full: "Bouteloua curtipendula (sideoats grama)", part: "Bouteloua curtipendula (sideoats grama)"}, zones: ["part_sun", "full_sun"], role: "sideoats grama, the state grass, a low matrix that turns gold"}
+  blackfoot: {category: "perennial", habit: "blackfoot_daisy", spacing_m: 0.35, species: {full: "Melampodium leucanthum (blackfoot daisy)"}, zones: ["part_sun", "full_sun"], role: "a low white edge of blackfoot daisy, flowering spring to fall"}
+  salvia: {category: "perennial", habit: "salvia_greggii", spacing_m: 0.6, species: {full: "Salvia greggii (autumn sage)", part: "Salvia greggii (autumn sage)"}, zones: ["part_sun", "full_sun"], role: "autumn sage, red flowers in spring and again in the fall"}
+  damianita: {category: "perennial", habit: "damianita", spacing_m: 0.35, species: {full: "Chrysactinia mexicana (damianita)"}, zones: ["full_sun"], role: "gold damianita mounds on the hottest, driest ground"}
+  lantana: {category: "perennial", habit: "lantana", spacing_m: 0.6, species: {full: "Lantana urticoides (Texas lantana)"}, zones: ["part_sun", "full_sun"], role: "Texas lantana, orange and gold from late spring to frost"}
+  # Accents for the sunniest cells.
+  agave: {category: "small_shrub", habit: "agave", spacing_m: 1.2, species: {full: "Agave havardiana (Havard's agave)"}, zones: ["full_sun"], role: "a silver-blue agave, a sculptural accent on the sunniest ground"}
+  prickly_pear: {category: "small_shrub", habit: "prickly_pear", spacing_m: 1.2, species: {full: "Opuntia engelmannii var. lindheimeri (Texas prickly pear)"}, zones: ["full_sun"], role: "Texas prickly pear, yellow spring flowers and red fruit"}
+pick:
+  # Shrubs under and round the trees, bunchgrass in the open sun.
+  shade_edge: ["frogfruit", "sea_oats", "cedar_sage"]
+  shade: ["agarita", "cedar_sage", "sea_oats", "yaupon", "turks_cap", "agarita"]
+  part_edge: ["little_bluestem", "blackfoot", "cedar_sage"]
+  part: ["agarita", "cenizo", "little_bluestem", "lindheimer", "salvia", "gayfeather", "cedar_sage"]
+  sun_edge: ["blackfoot", "little_bluestem"]
+  sun: ["little_bluestem", "lindheimer", "cenizo", "gayfeather"]
+  full_edge: ["blackfoot", "damianita", "little_bluestem", "sideoats"]
+  full: ["little_bluestem", "little_bluestem", "little_bluestem", "little_bluestem", "lindheimer", "sideoats", "bluebonnet", "bluebonnet", "gayfeather", "cenizo", "agarita", "gulf_muhly", "salvia"]
+  canopy: ["agarita", "agarita", "cedar_sage", "cedar_sage", "yaupon", "sea_oats", "turks_cap"]
+fallback: ["little_bluestem", "frogfruit", "agarita"]
+accents:
+  keys: ["agave", "prickly_pear"]
+  min_hours: 7.0  # growing-season sun, hours a day; and only the sunniest tenth of the open ground
+  per_100_m2: 1.5
+canopy:
+  trees: [{habit: "live_oak", species: "Quercus fusiformis (Texas live oak)"}, {habit: "ashe_juniper", species: "Juniperus ashei (Ashe juniper)"}, {habit: "live_oak", species: "Quercus fusiformis (Texas live oak)"}, {habit: "cedar_elm", species: "Ulmus crassifolia (cedar elm)"}, {habit: "ashe_juniper", species: "Juniperus ashei (Ashe juniper)"}]
+  zones: ["part_sun", "full_sun"]
+  role: "a broad, dark evergreen crown that makes the garden's shade"
+  # A dense canopy where the sun and space allow (plangen; the
+  # defaults, one tree per 160 m2 and at most 6 on an 8 m lattice, are the other styles').
+  layout: {m2_per_tree: 55.0, max: 40, lattice_m: 5.5, gap_m: 5.0}
+understory:
+  trees: [{habit: "mountain_laurel", species: "Dermatophyllum secundiflorum (Texas mountain laurel)"}]
+  zones: ["part_sun", "full_sun"]
+  role: "Texas mountain laurel, grape-scented purple flowers in early spring"
+hardscape:
+  path: {surface: "flagstone", width_m: 1.2, name: "Limestone path", reason: "Limestone flags set in decomposed granite, from the visitor's feet through the planting"}
+  bench: {material: "cedar", reason: "A cedar bench in the shade line of the path"}
+  boulder: {sizes_m: [0.8, 1.0, 1.3], reason: "A pale limestone boulder at the edge of the path"}
+  # Limestone on the open ground, never on the path (plangen).
+  rocks: {per_100_m2: 1.5, kinds: ["boulder", "outcrop", "rubble", "boulder"], sizes_m: {boulder: [0.9, 1.4], outcrop: [1.6, 2.6], rubble: [2.0, 3.5]}, path_clear_m: 0.8, reason: "Pale limestone on the open ground, as it breaks the surface across the Hill Country"}
+habits:
+  # Style habits added to the shared categories (plants/categories.yaml):
+  # the six categories and their growth curves stay shared, the Texas
+  # plants bring their own shapes and seasonal colour. Summer is the dry
+  # season (gold and silver-green), spring the bloom peak, fall the muhly
+  # plumes, and winter keeps the evergreens.
+  canopy_tree:
+    live_oak:
+      label: Texas live oak
+      form: tree
+      height_scale: 0.6
+      spread_scale: 1.3
+      looks:
+        # The photos' dark, glossy evergreen
+        spring: {color: "#5c7a3a", accent: "#8f9a52", foliage: 1, height_factor: 1}  # new leaves, catkins
+        summer: {color: "#3d5530", accent: "#475f34", foliage: 1, height_factor: 1}
+        fall: {color: "#3f5631", accent: "#4a6035", foliage: 1, height_factor: 1}
+        winter: {color: "#435833", accent: "#5a6436", foliage: 0.95, height_factor: 1}  # nearly evergreen
+    ashe_juniper:
+      label: Ashe juniper
+      form: conifer
+      height_scale: 0.45
+      spread_scale: 0.75
+      looks:
+        spring: {color: "#4a6450", accent: "#7a6a3c", foliage: 1, height_factor: 1}  # pollen cones
+        summer: {color: "#3f5a48", accent: "#5a7a8a", foliage: 1, height_factor: 1}  # blue berries
+        fall: {color: "#405846", accent: "#5c7c8e", foliage: 1, height_factor: 1}
+        winter: {color: "#4a5642", accent: "#8a6a3a", foliage: 1, height_factor: 1}  # bronze, winter cones
+    cedar_elm:
+      label: Cedar elm
+      form: tree
+      height_scale: 0.75
+      looks:
+        spring: {color: "#86a256", foliage: 0.9, height_factor: 1}
+        summer: {color: "#6b8644", foliage: 1, height_factor: 1}
+        fall: {color: "#c9a23e", foliage: 0.8, height_factor: 1}  # yellow
+        winter: {color: "#7a6c5e", foliage: 0.04, height_factor: 1}
+  understory_tree:
+    mountain_laurel:
+      label: Texas mountain laurel
+      form: small_tree
+      height_scale: 0.85
+      looks:
+        spring: {color: "#4d6b3a", accent: "#7d5aa8", foliage: 1, height_factor: 1}  # purple wisteria-like bloom
+        summer: {color: "#476536", foliage: 1, height_factor: 1}
+        fall: {color: "#486435", accent: "#a08860", foliage: 1, height_factor: 1}  # seed pods
+        winter: {color: "#4a6436", foliage: 1, height_factor: 1}
+  large_shrub:
+    yaupon:
+      label: Yaupon holly
+      height_scale: 0.9
+      looks:
+        spring: {color: "#4f6b3c", foliage: 1, height_factor: 1}
+        summer: {color: "#4a6438", foliage: 1, height_factor: 1}
+        fall: {color: "#4a6237", accent: "#b8322c", foliage: 1, height_factor: 1}  # red berries
+        winter: {color: "#4b6236", accent: "#c0342c", foliage: 1, height_factor: 1}
+    cenizo:
+      label: Cenizo (Texas sage)
+      height_scale: 0.65
+      looks:
+        spring: {color: "#a4ad98", foliage: 1, height_factor: 1}
+        summer: {color: "#b3b9a6", accent: "#9b6fb8", foliage: 1, height_factor: 1}  # silver, purple after rain
+        fall: {color: "#aab09e", accent: "#9467b0", foliage: 1, height_factor: 1}
+        winter: {color: "#a0a794", foliage: 1, height_factor: 1}
+  small_shrub:
+    turks_cap:
+      label: Turk's cap
+      height_scale: 1.1
+      looks:
+        spring: {color: "#6e9048", foliage: 0.8, height_factor: 0.7}
+        summer: {color: "#5f8442", accent: "#c8322e", foliage: 1, height_factor: 1}  # red flowers
+        fall: {color: "#63833f", accent: "#c4302c", foliage: 1, height_factor: 1}
+        winter: {color: "#7d6a52", foliage: 0.3, height_factor: 0.5}  # dies back
+    agarita:
+      label: Agarita
+      height_scale: 1.2
+      looks:
+        spring: {color: "#7f907a", accent: "#e0c03a", foliage: 1, height_factor: 1}  # yellow flowers
+        summer: {color: "#7c8c78", accent: "#b23a32", foliage: 1, height_factor: 1}  # red berries
+        fall: {color: "#7a8a76", foliage: 1, height_factor: 1}
+        winter: {color: "#76866f", foliage: 1, height_factor: 1}
+    agave:
+      label: Agave
+      form: tuft
+      height_scale: 0.8
+      spread_scale: 1.4
+      looks:
+        spring: {color: "#8fa3a2", accent: "#8fa3a2", foliage: 1, height_factor: 1}
+        summer: {color: "#93a7a5", accent: "#93a7a5", foliage: 1, height_factor: 1}
+        fall: {color: "#90a4a2", accent: "#90a4a2", foliage: 1, height_factor: 1}
+        winter: {color: "#8c9f9d", accent: "#8c9f9d", foliage: 1, height_factor: 1}
+    prickly_pear:
+      label: Prickly pear
+      height_scale: 1.0
+      spread_scale: 1.2
+      looks:
+        spring: {color: "#7f9a58", accent: "#e8c840", foliage: 1, height_factor: 1}  # yellow flowers
+        summer: {color: "#7a9454", accent: "#b03448", foliage: 1, height_factor: 1}  # red tunas
+        fall: {color: "#78914f", accent: "#9c2c44", foliage: 1, height_factor: 1}
+        winter: {color: "#7a8c50", foliage: 1, height_factor: 1}
+  perennial:
+    cedar_sage:
+      label: Cedar sage
+      form: flower
+      height_scale: 0.5
+      looks:
+        spring: {color: "#5f8048", accent: "#d02a36", foliage: 1, height_factor: 1}  # red bloom
+        summer: {color: "#5c7a46", accent: "#b8323a", foliage: 1, height_factor: 0.9}
+        fall: {color: "#5e7a46", accent: "#c4303a", foliage: 1, height_factor: 0.9}
+        winter: {color: "#5a7444", foliage: 0.8, height_factor: 0.7}
+    little_bluestem:
+      label: Little bluestem
+      height_scale: 0.9
+      looks:
+        spring: {color: "#7f9a78", foliage: 0.9, height_factor: 0.5}
+        summer: {color: "#7d967c", accent: "#9aa88a", foliage: 1, height_factor: 0.9}  # blue-green
+        fall: {color: "#b26a3c", accent: "#d8c8b0", foliage: 1, height_factor: 1}  # copper, silver seed
+        winter: {color: "#b07848", accent: "#cdb89a", foliage: 0.85, height_factor: 0.9}  # stays standing
+    bluebonnet:
+      label: Texas bluebonnet
+      form: flower
+      height_scale: 0.45
+      looks:
+        spring: {color: "#6a8a4c", accent: "#2f4ea8", foliage: 1, height_factor: 1}  # bloom peak
+        summer: {color: "#a49a6a", accent: "#a49a6a", foliage: 0.15, height_factor: 0.2}  # seed set, gone
+        fall: {color: "#7c9456", accent: "#7c9456", foliage: 0.5, height_factor: 0.25}  # rosettes
+        winter: {color: "#6f8a50", accent: "#6f8a50", foliage: 0.7, height_factor: 0.3}  # winter rosettes
+    gayfeather:
+      label: Gayfeather
+      form: flower
+      height_scale: 0.85
+      looks:
+        spring: {color: "#7a9458", accent: "#7a9458", foliage: 0.8, height_factor: 0.4}
+        summer: {color: "#748e54", accent: "#8a7aa0", foliage: 1, height_factor: 0.8}
+        fall: {color: "#7a8a52", accent: "#8c3fa0", foliage: 1, height_factor: 1}  # purple spikes
+        winter: {color: "#a0906a", accent: "#7a6a5a", foliage: 0.6, height_factor: 0.6}
+    inland_sea_oats:
+      label: Inland sea oats
+      height_scale: 1.0
+      looks:
+        spring: {color: "#7ea052", foliage: 0.9, height_factor: 0.7}
+        summer: {color: "#6e9446", accent: "#9fae62", foliage: 1, height_factor: 1}  # green seed heads
+        fall: {color: "#b39a52", accent: "#c9a85e", foliage: 1, height_factor: 1}
+        winter: {color: "#b89c6a", accent: "#c8ac78", foliage: 0.7, height_factor: 0.8}  # tan, stays standing
+    gulf_muhly:
+      label: Gulf muhly
+      height_scale: 1.1
+      looks:
+        spring: {color: "#8ca262", foliage: 0.9, height_factor: 0.6}
+        summer: {color: "#9aa66a", accent: "#a7ad78", foliage: 1, height_factor: 0.9}
+        fall: {color: "#a2a06a", accent: "#d78fb4", foliage: 1, height_factor: 1.0}  # pink plumes
+        winter: {color: "#c2ae84", accent: "#cdb69a", foliage: 0.8, height_factor: 0.8}
+    lindheimer_muhly:
+      label: Lindheimer muhly
+      height_scale: 1.6
+      looks:
+        spring: {color: "#869c74", foliage: 0.9, height_factor: 0.6}
+        summer: {color: "#8ea07e", accent: "#a7b090", foliage: 1, height_factor: 0.9}  # blue-green
+        fall: {color: "#9aa284", accent: "#d8d2c0", foliage: 1, height_factor: 1}  # silver plumes
+        winter: {color: "#b9ad8c", accent: "#d0c6aa", foliage: 0.8, height_factor: 0.85}
+    sideoats_grama:
+      label: Sideoats grama
+      height_scale: 0.6
+      looks:
+        spring: {color: "#94a866", foliage: 0.9, height_factor: 0.6}
+        summer: {color: "#b5ac6a", accent: "#c79a56", foliage: 1, height_factor: 1}  # dry-season gold
+        fall: {color: "#c29e5c", accent: "#b8743c", foliage: 1, height_factor: 1}
+        winter: {color: "#c9b080", foliage: 0.7, height_factor: 0.5}
+    blackfoot_daisy:
+      label: Blackfoot daisy
+      form: flower
+      height_scale: 0.35
+      looks:
+        spring: {color: "#7f9a5c", accent: "#f2efe2", foliage: 1, height_factor: 0.9}  # bloom peak
+        summer: {color: "#8a9a62", accent: "#ece8d8", foliage: 1, height_factor: 1}
+        fall: {color: "#869660", accent: "#e8e2d0", foliage: 1, height_factor: 1}
+        winter: {color: "#7c8a5c", foliage: 0.8, height_factor: 0.8}
+    salvia_greggii:
+      label: Autumn sage
+      form: flower
+      height_scale: 0.9
+      looks:
+        spring: {color: "#6f8f4c", accent: "#d0323e", foliage: 1, height_factor: 0.9}  # bloom
+        summer: {color: "#7a8f52", accent: "#b44048", foliage: 1, height_factor: 1}
+        fall: {color: "#6e8c4a", accent: "#d43040", foliage: 1, height_factor: 1}  # second bloom
+        winter: {color: "#6c8048", foliage: 0.8, height_factor: 0.9}
+    damianita:
+      label: Damianita
+      form: flower
+      height_scale: 0.4
+      looks:
+        spring: {color: "#5f7a48", accent: "#f0c02c", foliage: 1, height_factor: 1}  # gold bloom peak
+        summer: {color: "#6a7c4c", accent: "#c7a43c", foliage: 1, height_factor: 1}
+        fall: {color: "#657a4a", accent: "#e2b432", foliage: 1, height_factor: 1}
+        winter: {color: "#5e7244", foliage: 1, height_factor: 1}  # evergreen
+    lantana:
+      label: Texas lantana
+      form: flower
+      height_scale: 1.0
+      looks:
+        spring: {color: "#6e9048", accent: "#6e9048", foliage: 0.8, height_factor: 0.6}
+        summer: {color: "#6a8a46", accent: "#e8842c", foliage: 1, height_factor: 1}  # orange and gold
+        fall: {color: "#6c8846", accent: "#e09030", foliage: 1, height_factor: 1}
+        winter: {color: "#857258", foliage: 0.3, height_factor: 0.4}  # frost dieback
+  groundcover:
+    frogfruit:
+      label: Texas frogfruit
+      looks:
+        spring: {color: "#6e9448", accent: "#ece2ea", foliage: 1, height_factor: 1}
+        summer: {color: "#6a8c46", accent: "#e8dce6", foliage: 1, height_factor: 1}
+        fall: {color: "#76884a", foliage: 1, height_factor: 1}
+        winter: {color: "#7c7a52", foliage: 0.8, height_factor: 0.8}
+look:
+  # Warm, high-contrast light: a strong sun with a small disc (hard
+  # shadows), a weak blue fill, a clear deep sky and almost no haze.
+  sky: "#cfe0ef"
+  sky_horizon: "#e6ecef"
+  sky_zenith: "#6f9fd0"
+  sky_full_at: 0.35
+  sun_energy: 6.0
+  sun_angle_deg: 0.55
+  fill_strength: 0.55
+  haze: "#e4e8ea"
+  mist_start_m: 60.0
+  mist_depth_m: 700.0
+  mist_max: 0.18
+  saturation: 1.0
+  value: 1.03
+  glow: 0.05
+  bed_ground: ["#9c8462", "#a88f6a"]  # decomposed granite mulch
+  # The bed ground is decomposed granite (a fine pale speckle) with
+  # dark leaf-litter drifts, instead of a flat tan wash.
+  bed_texture: {grit: ["#a39478", "#b9ad96", "#857462", "#c6bca6"], litter: ["#5e4a34", "#6e5a3e"], litter_share: 0.35, grit_scale: 90.0, litter_scale: 0.6}
+  towers: [["#d2cbbe", "#c8c1b4"], ["#d8d2c6", "#cfc8bb"]]
+  timber: ["#a88a68", "#c2a580"]
+  bench: ["#5a5650", "#6a655e"]
+  cedar: ["#8a6a52", "#9e7e64"]
+  flagstone: ["#cfc4a8", "#ded4ba"]  # cream limestone
+  limestone: ["#c9c2b0", "#dcd6c6"]  # The boulders, outcrops and rubble, pale weathered limestone
+  gravel: ["#b39b72", "#c4ab80"]  # decomposed granite
+  bark: ["#5a4c42", "#6c5c50"]
+  railing: "#3c3d3d"
+  walls: ["#ddd3c3", "#c9bda9"]  # The neighbours, limestone and stucco
+  roofs: ["#7a7570", "#938b80"]
+  lawn: ["#9c9b64", "#8d915a"]  # dry summer turf

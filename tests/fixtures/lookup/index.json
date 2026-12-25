@@ -1,0 +1,71 @@
+{
+ "geocode_good.json": {
+  "url": "https://gismaps.kingcounty.gov/arcgis/rest/services/Address/KingCo_ParcelAddress_locator/GeocodeServer/findAddressCandidates",
+  "params": {
+   "SingleLine": "100 Dexter Ave N, Seattle",
+   "outFields": "Match_addr,Addr_type,City,Postal,PIN",
+   "maxLocations": 5,
+   "outSR": 2926,
+   "f": "json"
+  }
+ },
+ "geocode_low.json": {
+  "url": "https://gismaps.kingcounty.gov/arcgis/rest/services/Address/KingCo_ParcelAddress_locator/GeocodeServer/findAddressCandidates",
+  "params": {
+   "SingleLine": "100 Dexter Ave S, Seattle",
+   "outFields": "Match_addr,Addr_type,City,Postal,PIN",
+   "maxLocations": 5,
+   "outSR": 2926,
+   "f": "json"
+  }
+ },
+ "geocode_none.json": {
+  "url": "https://gismaps.kingcounty.gov/arcgis/rest/services/Address/KingCo_ParcelAddress_locator/GeocodeServer/findAddressCandidates",
+  "params": {
+   "SingleLine": "100 Dexter Ave N, Bellevue",
+   "outFields": "Match_addr,Addr_type,City,Postal,PIN",
+   "maxLocations": 5,
+   "outSR": 2926,
+   "f": "json"
+  }
+ },
+ "parcels_good.json": {
+  "url": "https://gismaps.kingcounty.gov/arcgis/rest/services/Property/KingCo_Parcels/MapServer/0/query",
+  "params": {
+   "geometry": "1268402.9618593215,229501.9556086807",
+   "geometryType": "esriGeometryPoint",
+   "inSR": 2926,
+   "spatialRel": "esriSpatialRelIntersects",
+   "outFields": "PIN,MAJOR,MINOR",
+   "returnGeometry": "true",
+   "outSR": 2926,
+   "f": "geojson"
+  }
+ },
+ "parcels_none.json": {
+  "url": "https://gismaps.kingcounty.gov/arcgis/rest/services/Property/KingCo_Parcels/MapServer/0/query",
+  "params": {
+   "geometry": "1268100.0,229500.0",
+   "geometryType": "esriGeometryPoint",
+   "inSR": 2926,
+   "spatialRel": "esriSpatialRelIntersects",
+   "outFields": "PIN,MAJOR,MINOR",
+   "returnGeometry": "true",
+   "outSR": 2926,
+   "f": "geojson"
+  }
+ },
+ "parcels_boundary.json": {
+  "url": "https://gismaps.kingcounty.gov/arcgis/rest/services/Property/KingCo_Parcels/MapServer/0/query",
+  "params": {
+   "geometry": "1268918.1549931616,228336.03853207082",
+   "geometryType": "esriGeometryPoint",
+   "inSR": 2926,
+   "spatialRel": "esriSpatialRelIntersects",
+   "outFields": "PIN,MAJOR,MINOR",
+   "returnGeometry": "true",
+   "outSR": 2926,
+   "f": "geojson"
+  }
+ }
+}

@@ -1,0 +1,27 @@
+# The batch: one site per line, "city | address | name | neighbourhood [| note]".
+# python -m s2s.batch reads it. Cities: seattle, austin, vancouver (s2s/sources.py).
+#   name           the place name people know the site by (a park, landmark or
+#                  well-known building); empty when it has none, and the title is
+#                  then the street address (s2s/labels.py).
+#   neighbourhood  shown under the title with the city: "Pioneer Square, Seattle".
+#   note           optional small print on the ranking page.
+# Mostly building (s2s.batch GARDEN_MIN_M2 / GARDEN_MIN_SHARE): a parcel with
+# under 20 m2 of plantable ground, or plantable ground under 5% of the parcel, gets
+# no plan and no render; the ranking and its page say "Mostly building - no
+# garden to design" and still show its sun. 500 W 2nd St is kept as that example.
+# Parcels over 20,000 m2 (parks and campuses) are dropped with the reason.
+# Lines starting with # are comments. "city | address [| note]" also reads.
+#
+# Please list public places rather than private homes.
+seattle   | 2111 7th Ave, Seattle          | Amazon Spheres        | Denny Triangle    | the example parcel
+seattle   | 100 Dexter Ave N, Seattle      | Denny Park            | South Lake Union  | Seattle's oldest park
+seattle   | 2101 N Northlake Way, Seattle  | Gas Works Park        | Wallingford       | the park's parcel on N Northlake Way
+seattle   | 211 W Highland Dr, Seattle     | Kerry Park            | Queen Anne        | the skyline viewpoint
+seattle   | 219 2nd Ave S, Seattle         | Waterfall Garden Park | Pioneer Square    | a pocket park with a waterfall
+austin    | 500 W 2nd St, Austin           |                       | Warehouse District |
+austin    | 422 Guadalupe St, Austin       | Republic Square       | Downtown          | the farmers' market square
+austin    | 409 E 5th St, Austin           | Brush Square          | Downtown          | the O. Henry Museum's square
+austin    | 304 E 44th St, Austin          | Elisabet Ney Museum   | Hyde Park         | the sculptor's studio and its prairie
+vancouver | 578 Carrall St, Vancouver      | Dr. Sun Yat-Sen Classical Chinese Garden | Chinatown |
+vancouver | 750 Hornby St, Vancouver       | Vancouver Art Gallery | Downtown          |
+vancouver | 1415 Barclay St, Vancouver     | Roedde House Museum   | West End          | Barclay Heritage Square

@@ -1,0 +1,132 @@
+# Sand3D plant and rock models, read by s2s/sand3d.py.
+#
+# Source: the Sand3D Nature dataset, Sandflow/sand3d-nature on Hugging Face,
+# pinned to one revision. The programs, renders and OpenUSD files are CC BY 4.0
+# (credit Sandflow); the sand3d library is Apache-2.0 and is NOT used: it needs
+# Blender 4.3 or later (see data/README.md), so scripts/bake_sand3d.py reads the
+# shipped OpenUSD files with Blender 4.2's own USD importer.
+#
+# assets: one entry per OpenUSD file. Every file is downloaded once by
+#   python -m s2s.sand3d fetch, checked against usda_sha256 and kept in the cache
+#   outside git, then baked once (strip the ground patch, decimate to
+#   max_triangles, normalise to 1 m) into <cache>/s2s-sand3d/baked/<key>.blend.
+#   kind: plant (instanced like every plant form) or rock (hardscape stones).
+#   triangles: the dataset's count; max_triangles: the bake's budget.
+# species: an example species label (as the styles and plans write it) to the
+#   assets that draw it, one per form variant (cycled). A species with no entry,
+#   or whose baked file is missing, keeps today's form (Sapling tree or
+#   procedural plant), so offline tests and the pipeline never break.
+# rocks: the rock elements plangen places (hardscape boulder rock) to assets.
+# stand_in: where Sand3D has no asset for the species, the generic one used and why.
+version: 1
+dataset: "Sandflow/sand3d-nature"
+revision: "740f8e5971174df9652935adca632b113180302e"
+licence: "CC-BY-4.0"
+attribution: "Plant and rock models: Sand3D by Sandflow, CC BY 4.0"
+base_url: "https://huggingface.co/datasets/Sandflow/sand3d-nature/resolve"
+assets:
+  oak_dense: {asset_id: "nature:d4b87172a2e1c45991bd", subject: "american-white-oak", style: "stylized", kind: "plant", usda_path: "usda/0000/nature-d4b87172a2e1c45991bd.usda", usda_sha256: "f73748d4d73c8c909f041a255eea63bc6dff368abb2632476a943a2b5747ec65", program_sha256: "6288957905712efd31092a34a7c1d5537e0af90380f1d4aaa4f80ac8319c23b7", usda_bytes: 49679501, triangles: 286182, max_triangles: 45000, licence: "CC-BY-4.0"}
+  stone_pine: {asset_id: "nature:0e0b5a51f1b2ca17a27e", subject: "italian-stone-pine", style: "low-poly", kind: "plant", usda_path: "usda/0000/nature-0e0b5a51f1b2ca17a27e.usda", usda_sha256: "28c6471566989fc61c63ba9c2a94bbf345b595c91b60390dd900eba4c57d2d3a", program_sha256: "ff897787534a2d13e43a00489ea6dce1b33965aa1a069b104b58186f9dd521ec", usda_bytes: 17140841, triangles: 95054, max_triangles: 40000, licence: "CC-BY-4.0"}
+  cedar: {asset_id: "nature:442db5a16393731b2bc0", subject: "cedar", style: "stylized", kind: "plant", usda_path: "usda/0000/nature-442db5a16393731b2bc0.usda", usda_sha256: "d9e7170007e2206bddec0e4565d92fdf61a52f6bfb4d5bc312270b6c03f17f74", program_sha256: "c5e56ce987acc6b88f2193d70ea400959f13ed5bf134cb60a65ed1490931426f", usda_bytes: 20495932, triangles: 110900, max_triangles: 40000, licence: "CC-BY-4.0"}
+  juniper_desert: {asset_id: "nature:8e6cfe580d5fd92fed4b", subject: "juniper-tree", style: "stylized", kind: "plant", usda_path: "usda/0000/nature-8e6cfe580d5fd92fed4b.usda", usda_sha256: "9099cfa64ff9b2df479fad006e322c89c169a7532b39e796e679fd9bb4068795", program_sha256: "a2c1badfef7eab0bb2ffc63304b28d1ad5b90644e47ecca44c3577031445b8f5", usda_bytes: 16595264, triangles: 92786, max_triangles: 40000, licence: "CC-BY-4.0"}
+  oak_lowpoly: {asset_id: "nature:9c786aac0571b5801c5d", subject: "american-white-oak", style: "low-poly", kind: "plant", usda_path: "usda/0000/nature-9c786aac0571b5801c5d.usda", usda_sha256: "18569adec7fb07b997b8ee41da956869a66d547368e441ab845a1b4f06767b44", program_sha256: "2b1bf16a4a358f74f2e928dd6cba23f8d9053b8c60704e107c1b4f8e2d5666e8", usda_bytes: 30245326, triangles: 180468, max_triangles: 45000, licence: "CC-BY-4.0"}
+  sagebrush: {asset_id: "nature:7764e5c28b730318516c", subject: "sagebrush", style: "stylized", kind: "plant", usda_path: "usda/0000/nature-7764e5c28b730318516c.usda", usda_sha256: "5b991536e90b1fa77a7425a7d234aafa1fdc782d75b5a18286079ec6d383aef1", program_sha256: "680eb312fc3ed6cb4fd3b0005e93d5af6cc346779e335b5e660aa2327e236ba2", usda_bytes: 23956868, triangles: 138612, max_triangles: 16000, licence: "CC-BY-4.0"}
+  oregon_grape_bush: {asset_id: "nature:ba792f7b3eb499d10697", subject: "oregon-grape-bush", style: "stylized", kind: "plant", usda_path: "usda/0000/nature-ba792f7b3eb499d10697.usda", usda_sha256: "5985222d1416ae31573c0a772d6c535fbefef63f2157f9024a7885931d984673", program_sha256: "8f8d7c22ec82820fbc89af8d7f47b757aa7e810574363a3ff802133f0c2c837a", usda_bytes: 11325682, triangles: 64240, max_triangles: 16000, licence: "CC-BY-4.0"}
+  pitcher_sage: {asset_id: "nature:b1ba2a2e3e2c0c1b8d0e", subject: "pitcher-sage", style: "stylized", kind: "plant", usda_path: "usda/0000/nature-b1ba2a2e3e2c0c1b8d0e.usda", usda_sha256: "5b89b8df8a528ebcef17ff9c658f758b8b658feec84db4964be8413b42a87c9f", program_sha256: "0cdca6848dd9b0f49d7ed0d6b623f18d776f696059a0ffefb5496ca7b064e9ce", usda_bytes: 13069026, triangles: 73908, max_triangles: 10000, licence: "CC-BY-4.0"}
+  switch_grass: {asset_id: "nature:136d47298652c9ecc758", subject: "switch-grass", style: "stylized", kind: "plant", usda_path: "usda/0000/nature-136d47298652c9ecc758.usda", usda_sha256: "cd1202f1670a5b5986258ac1629002e373be2deb51fa9cfa252fb58e45e9f062", program_sha256: "aca56bdf779c3231b59f62890105517c7af4d7498e48aea8f980497fb40c1ba2", usda_bytes: 4319138, triangles: 22290, max_triangles: 8000, licence: "CC-BY-4.0"}
+  sideoats_grama: {asset_id: "nature:a5e1c23056e51bf9dfec", subject: "sideoats-grama", style: "stylized", kind: "plant", usda_path: "usda/0000/nature-a5e1c23056e51bf9dfec.usda", usda_sha256: "dba87258c50c5eb2e322aaceea69779709ca0eceae885acbe7e16d47544b0888", program_sha256: "8ac59af1a279454102ad9ab781eaa9b07800d5363de6c3b8bd381e139c9081de", usda_bytes: 7918686, triangles: 46942, max_triangles: 8000, licence: "CC-BY-4.0"}
+  lupine: {asset_id: "nature:44e45c7cb315f5d93fe6", subject: "lupine", style: "realistic", kind: "plant", usda_path: "usda/0000/nature-44e45c7cb315f5d93fe6.usda", usda_sha256: "d997e142970a89e9d425773abaa0a8e6bcfd39dfe80d2651ed7cb15f07068e77", program_sha256: "bed5c7c089ac664939bdc060385dec4064685b691e27eb33349e851eed27f432", usda_bytes: 23495925, triangles: 138462, max_triangles: 10000, licence: "CC-BY-4.0"}
+  liatris: {asset_id: "nature:0e7eb24a820801ddd91a", subject: "liatris", style: "stylized", kind: "plant", usda_path: "usda/0000/nature-0e7eb24a820801ddd91a.usda", usda_sha256: "1b8b7202004f6b1e0daae03ae10f121c0f3ff7c51f48f73697608e3603587d9e", program_sha256: "1b10802181d34d5ff243eb38a746542241d3048ffbca774e32f89134296b193a", usda_bytes: 15852783, triangles: 75372, max_triangles: 10000, licence: "CC-BY-4.0"}
+  limestone_boulder: {asset_id: "nature:f1f395c21651d7b55a17", subject: "limestone-rock-outcrop", style: "realistic", kind: "rock", usda_path: "usda/0000/nature-f1f395c21651d7b55a17.usda", usda_sha256: "f658bca1959b63fb240440ce32358da2e521ba97f59cc85fc4abe72194fb7431", program_sha256: "587475e6ca7ed65f125ba6fc435a0e7aad06d690ba8f2a29be7c72d16dad084a", usda_bytes: 49940501, triangles: 296792, max_triangles: 3000, licence: "CC-BY-4.0"}
+  limestone_outcrop: {asset_id: "nature:0eb9f1d89e1f17aee3a6", subject: "limestone-rock-outcrop", style: "toy-like", kind: "rock", usda_path: "usda/0000/nature-0eb9f1d89e1f17aee3a6.usda", usda_sha256: "3de4b343f290b8257294495427dfcc5a80696dedcf164ad6dbd7f5e0d763e92f", program_sha256: "7b46f544360a217cc99a5d52f6125fede6aae469587b7115827e5023bfebfdec", usda_bytes: 340509, triangles: 1952, max_triangles: 2000, licence: "CC-BY-4.0"}
+  boulder_field: {asset_id: "nature:a293a1957add4494b859", subject: "boulder-field", style: "stylized", kind: "rock", usda_path: "usda/0000/nature-a293a1957add4494b859.usda", usda_sha256: "ab40dc6af4c03566022121096e80e3428768e8e43275c50a0355964afad712c4", program_sha256: "89e31afa45bb4ed3fd5179985f4766185eec69cf26639fe6558cc4992b133378", usda_bytes: 2369813, triangles: 14444, max_triangles: 6000, licence: "CC-BY-4.0"}
+  # Pnw_woodland (Seattle, Vancouver)
+  douglas_fir: {asset_id: "nature:1b59e7bd92dcbb8de934", subject: "douglas-fir", style: "realistic", kind: "plant", usda_path: "usda/0000/nature-1b59e7bd92dcbb8de934.usda", usda_sha256: "2d674479852b410ec43afe0b1243b570aa2f90b4f104742eaa2148b22b0281de", program_sha256: "5cfc2a59f55c92668d1a05249fb7badc32f8f6b239cb0cf38858731bd643cc1b", usda_bytes: 42661529, triangles: 199428, max_triangles: 40000, licence: "CC-BY-4.0"}
+  arborvitae: {asset_id: "nature:2b515d9a64297afa2cba", subject: "arborvitae", style: "stylized", kind: "plant", usda_path: "usda/0000/nature-2b515d9a64297afa2cba.usda", usda_sha256: "6a8be34629acc28aebbee36e175feca6f0b7728831fc670514f0e5ebaf17eca8", program_sha256: "ef35afed23498331c9fe49cbaea91f0976dbd02c94796a8faa81a973add8162f", usda_bytes: 50348082, triangles: 286268, max_triangles: 40000, licence: "CC-BY-4.0"}
+  japanese_maple: {asset_id: "nature:e5b3b3cda015b9f73c1c", subject: "japanese-maple", style: "stylized", kind: "plant", usda_path: "usda/0000/nature-e5b3b3cda015b9f73c1c.usda", usda_sha256: "e889ae1f69856cec59dd53b9c49a96b8111197c522556a7879c11811e2344925", program_sha256: "c086218e91e2823aa6422eb146407cccca9e738eca285abf942a772fbe47a978", usda_bytes: 50176504, triangles: 290424, max_triangles: 40000, licence: "CC-BY-4.0"}
+  paper_birch: {asset_id: "nature:b3acb2a1d19083b9411e", subject: "paper-birch", style: "low-poly", kind: "plant", usda_path: "usda/0000/nature-b3acb2a1d19083b9411e.usda", usda_sha256: "35ad3e95cfee9b30defaa5bd6ad015149d2a6a9a926e90fd163b16666c781fb9", program_sha256: "d0afdebdfd373bf328ac16d910ade6a910fb142aa673a4d1d531bf283b2f9111", usda_bytes: 39227161, triangles: 218870, max_triangles: 40000, licence: "CC-BY-4.0"}
+  red_maple: {asset_id: "nature:fd2079a26c4815975018", subject: "red-maple", style: "stylized", kind: "plant", usda_path: "usda/0000/nature-fd2079a26c4815975018.usda", usda_sha256: "1d8498f3174a0167f5fd20fc8e84860767cdcc7de45d9988e996d19f8369a3f6", program_sha256: "d3d84a147ab3d74ab3a787418050973144b1a025f35f61bb46340a3066b5ae25", usda_bytes: 49589660, triangles: 287500, max_triangles: 40000, licence: "CC-BY-4.0"}
+  holly_fern: {asset_id: "nature:11ebaaf348cf2e81ceb3", subject: "braun-s-holly-fern", style: "low-poly", kind: "plant", usda_path: "usda/0000/nature-11ebaaf348cf2e81ceb3.usda", usda_sha256: "51475a1808e709a064ecf4f6158e42ede1f93a8103aa39b601fc04dcddd9c1e8", program_sha256: "5692837d4f2527ee65ef04fcbc341e5a243aa38d8f84c370b8f9e13d233f3b8e", usda_bytes: 41919509, triangles: 235348, max_triangles: 10000, licence: "CC-BY-4.0"}
+  deer_fern: {asset_id: "nature:fb2c7b688ac4bb72c87e", subject: "deer-fern", style: "stylized", kind: "plant", usda_path: "usda/0000/nature-fb2c7b688ac4bb72c87e.usda", usda_sha256: "0c227abde214ad25556b93730e668a99ec386ea371a928737818468c3a1d3eb3", program_sha256: "3197b8542c3da04c504d40a2b128642a470238732fa0c10f3efbb4ac9512b2b4", usda_bytes: 23920553, triangles: 137762, max_triangles: 40000, licence: "CC-BY-4.0"}
+  salal: {asset_id: "nature:4fc934532e7f52927fff", subject: "salal", style: "stylized", kind: "plant", usda_path: "usda/0000/nature-4fc934532e7f52927fff.usda", usda_sha256: "c0bc0740179b94107bce66b38b7a81d0ca18448c688221fd1cc4bfc1ee6a534f", program_sha256: "18b46545441b08903f90a8985974b66df0d5749897938c287417a5c9ad38d92f", usda_bytes: 17241612, triangles: 100312, max_triangles: 12000, licence: "CC-BY-4.0"}
+  oregon_grape: {asset_id: "nature:4cfd7dd7ab054b229592", subject: "oregon-grape", style: "stylized", kind: "plant", usda_path: "usda/0000/nature-4cfd7dd7ab054b229592.usda", usda_sha256: "493889e9ca49cc27144151785bebf8a166ee9dc7c967a1a3f251d2241c3c41fe", program_sha256: "20f8b777950227e8cb8782a9253801a16e998204911e66a25965f0b8145b2f06", usda_bytes: 22311048, triangles: 116402, max_triangles: 36000, licence: "CC-BY-4.0"}
+  black_currant: {asset_id: "nature:176a8a15b3246970aa84", subject: "black-currant-bush", style: "stylized", kind: "plant", usda_path: "usda/0000/nature-176a8a15b3246970aa84.usda", usda_sha256: "9798dff342c423088a77e020d9629e32fb4ca3ade84aac68097fa0c055fdef12", program_sha256: "4cbbb9cc4d054d98f6fc187c8b0f9fad5d324f0fa2cb2ec4fd564fa9a6c0b572", usda_bytes: 48605839, triangles: 249842, max_triangles: 16000, licence: "CC-BY-4.0"}
+  bearberry: {asset_id: "nature:c982b51ec332831f7d7e", subject: "bearberry", style: "stylized", kind: "plant", usda_path: "usda/0000/nature-c982b51ec332831f7d7e.usda", usda_sha256: "e8621a0173fc8d9d6337a7d33fc68fb7db6fb83e29233da34df80a89dfa765a2", program_sha256: "543b5fc37001337da10caafa40874984a7ffe1156b238a543df5c8d8da0b9e57", usda_bytes: 19054576, triangles: 111208, max_triangles: 8000, licence: "CC-BY-4.0"}
+  camas: {asset_id: "nature:d7d7ddf448d3ce017e62", subject: "common-camas", style: "low-poly", kind: "plant", usda_path: "usda/0000/nature-d7d7ddf448d3ce017e62.usda", usda_sha256: "a09189877bcd729c7d860fc1a5dc610e865e2d04e8e45c145551d4970d28109a", program_sha256: "903c96765041ee8714c20c443b470881588058c919b76c2e6f1b3110817e9fb1", usda_bytes: 2216295, triangles: 11882, max_triangles: 8000, licence: "CC-BY-4.0"}
+  rhododendron: {asset_id: "nature:d469e24191562c862e04", subject: "rhododendron", style: "stylized", kind: "plant", usda_path: "usda/0000/nature-d469e24191562c862e04.usda", usda_sha256: "e7f4f54f0ffee2313dfa203e0fecb030e62585a9c5ebcb057769bedbec3ed3d8", program_sha256: "6fa5bfea01554f3b9763f4c325c488d4acd82a04c1da4670fa2f04ea3e648474", usda_bytes: 36869517, triangles: 215046, max_triangles: 16000, licence: "CC-BY-4.0"}
+  huckleberry: {asset_id: "nature:ec21f62fb39a3181dd69", subject: "evergreen-huckleberry", style: "stylized", kind: "plant", usda_path: "usda/0000/nature-ec21f62fb39a3181dd69.usda", usda_sha256: "d6128010a5eac09d099ae9350b409c68767535bcc00969702fcf2493a8dcc4fe", program_sha256: "2fbe016ff9c32d9b635117283a514002a2ab6db936bbdef930aac37f2876cda7", usda_bytes: 48956740, triangles: 280116, max_triangles: 45000, licence: "CC-BY-4.0"}
+  sedge_clump: {asset_id: "nature:0da91210fc99c311681f", subject: "sedge-clump", style: "stylized", kind: "plant", usda_path: "usda/0000/nature-0da91210fc99c311681f.usda", usda_sha256: "1ee938772a1df0e701b279f777bc8a85153feeec49ba531541c884e37e1f57be", program_sha256: "d6f22d2197601516cd4d8acb4077e7351063900aa074c85d5ff09da2790f806e", usda_bytes: 5379216, triangles: 29102, max_triangles: 8000, licence: "CC-BY-4.0"}
+  creeping_oxalis: {asset_id: "nature:de5d98b730e1ced733d8", subject: "creeping-oxalis", style: "stylized", kind: "plant", usda_path: "usda/0000/nature-de5d98b730e1ced733d8.usda", usda_sha256: "bb116a8de6516d435746332e443cfbe4de873f35cd1d4de1c0ae611245bac82a", program_sha256: "66583c1d57697baf09156432925b27f9d0fd4383e0efa2e68a2ac11dbee5852a", usda_bytes: 628240, triangles: 3006, max_triangles: 3000, licence: "CC-BY-4.0"}
+  river_boulder: {asset_id: "nature:2c624d6dc8ace77b6a27", subject: "boulder", style: "realistic", kind: "rock", usda_path: "usda/0000/nature-2c624d6dc8ace77b6a27.usda", usda_sha256: "f1f8566c02979283df56eebf428585bb264f5e204055d938872204a6784d2cea", program_sha256: "85cb5d5d94e56aba34674512a5875b8e52e68fc52212380ef5bb603d75720075", usda_bytes: 36446865, triangles: 230794, max_triangles: 3000, licence: "CC-BY-4.0"}
+species:
+  "Quercus fusiformis (Texas live oak)": ["oak_dense", "stone_pine", "oak_dense"]
+  "Juniperus ashei (Ashe juniper)": ["cedar", "juniper_desert", "cedar"]
+  "Ulmus crassifolia (cedar elm)": ["oak_lowpoly"]
+  "Leucophyllum frutescens (Texas sage, cenizo)": ["sagebrush"]
+  "Mahonia trifoliolata (agarita)": ["oregon_grape_bush"]
+  "Salvia roemeriana (cedar sage)": ["pitcher_sage"]
+  "Muhlenbergia lindheimeri (Lindheimer muhly)": ["switch_grass"]
+  "Schizachyrium scoparium (little bluestem)": ["sideoats_grama"]
+  "Bouteloua curtipendula (sideoats grama)": ["sideoats_grama"]
+  "Lupinus texensis (Texas bluebonnet)": ["lupine"]
+  "Liatris punctata (gayfeather)": ["liatris"]
+  # Pnw_woodland
+  "Pseudotsuga menziesii (Douglas fir)": ["douglas_fir"]
+  "Thuja plicata (western red cedar)": ["cedar"]  # The arborvitae bakes to a spindle
+  "Acer circinatum (vine maple)": ["japanese_maple"]
+  "Acer macrophyllum (bigleaf maple)": ["red_maple"]
+  "Betula papyrifera (paper birch)": ["paper_birch"]
+  "Polystichum munitum (sword fern)": ["holly_fern"]
+  "Blechnum spicant (deer fern)": ["deer_fern"]
+  "Carex obnupta (slough sedge)": ["sedge_clump"]
+  "Carex tumulicola (foothill sedge)": ["sedge_clump"]
+  "Gaultheria shallon (salal)": ["salal"]
+  "Oxalis oregana (redwood sorrel)": ["creeping_oxalis"]
+  "Vaccinium ovatum (evergreen huckleberry)": ["huckleberry"]
+  "Mahonia nervosa (low Oregon grape)": ["oregon_grape"]
+  "Mahonia aquifolium (tall Oregon grape)": ["oregon_grape"]
+  "Rhododendron macrophyllum (Pacific rhododendron)": ["rhododendron"]
+  "Ribes sanguineum (red-flowering currant)": ["black_currant"]
+  "Camassia quamash (common camas)": ["camas"]
+  "Arctostaphylos uva-ursi (kinnikinnick)": ["bearberry"]
+rocks:
+  boulder: ["limestone_boulder"]
+  outcrop: ["limestone_outcrop"]
+  rubble: ["boulder_field"]
+  mossy_boulder: ["river_boulder"]  # Pnw_woodland; the moss is the rock material's (look.rock_moss)
+# The species that draw the LiDAR neighbours' trees of a style, cycled
+# (a style with no entry keeps its first broadleaf canopy tree, conifers Sapling).
+neighbours:
+  pnw_woodland: {broadleaf: ["Acer macrophyllum (bigleaf maple)", "Betula papyrifera (paper birch)", "Acer macrophyllum (bigleaf maple)"], conifer: ["Pseudotsuga menziesii (Douglas fir)", "Thuja plicata (western red cedar)", "Pseudotsuga menziesii (Douglas fir)"]}
+stand_in:
+  "Quercus fusiformis (Texas live oak)": "no live oak in Sand3D: the stylized American white oak (a dense dark dome) and the low-poly Italian stone pine (a broad, low umbrella crown)"
+  "Juniperus ashei (Ashe juniper)": "the stylized cedar (dense, conical, blue-green) and the stylized desert juniper tree (irregular, bushy)"
+  "Ulmus crassifolia (cedar elm)": "Sand3D's elms are bare or snow-covered: the low-poly American white oak, an open deciduous crown"
+  "Leucophyllum frutescens (Texas sage, cenizo)": "no cenizo: the stylized sagebrush, a silver-grey shrub of the same habit"
+  "Mahonia trifoliolata (agarita)": "no agarita: the stylized Oregon grape bush (Mahonia, the same genus)"
+  "Salvia roemeriana (cedar sage)": "no cedar sage: the stylized pitcher sage (Salvia azurea, the same genus)"
+  "Muhlenbergia lindheimeri (Lindheimer muhly)": "no muhly: the stylized switch grass, an upright bunchgrass with an airy panicle"
+  "Bouteloua curtipendula (sideoats grama)": "the stylized sideoats grama (the same species)"
+  "Schizachyrium scoparium (little bluestem)": "no little bluestem: the stylized sideoats grama, a fine upright bunchgrass"
+  "Lupinus texensis (Texas bluebonnet)": "the realistic lupine (Lupinus, the same genus)"
+  "Liatris punctata (gayfeather)": "the stylized liatris (the same genus)"
+  # Pnw_woodland
+  "Pseudotsuga menziesii (Douglas fir)": "the realistic young Douglas fir (the same species)"
+  "Thuja plicata (western red cedar)": "no western red cedar: the stylized cedar, a dense blue-green cone"
+  "Acer circinatum (vine maple)": "no vine maple: the stylized Japanese maple (Acer palmatum, a close relative), an open multi-stem crown"
+  "Acer macrophyllum (bigleaf maple)": "no bigleaf maple: the stylized red maple, a broad, dense crown (draws the neighbours' broadleaf trees)"
+  "Betula papyrifera (paper birch)": "the low-poly paper birch (the same species; draws some neighbours' broadleaf trees)"
+  "Polystichum munitum (sword fern)": "no sword fern: the low-poly Braun's holly fern (Polystichum braunii, the same genus)"
+  "Blechnum spicant (deer fern)": "the stylized deer fern (the same species)"
+  "Carex obnupta (slough sedge)": "the stylized sedge clump (a generic Carex)"
+  "Carex tumulicola (foothill sedge)": "the stylized sedge clump (a generic Carex)"
+  "Gaultheria shallon (salal)": "the stylized salal (the same species)"
+  "Oxalis oregana (redwood sorrel)": "the stylized creeping oxalis (Oxalis, the same genus)"
+  "Vaccinium ovatum (evergreen huckleberry)": "the stylized evergreen huckleberry (the same species)"
+  "Mahonia nervosa (low Oregon grape)": "the stylized Oregon grape (Mahonia aquifolium, the same genus)"
+  "Mahonia aquifolium (tall Oregon grape)": "the stylized Oregon grape (the same species)"
+  "Rhododendron macrophyllum (Pacific rhododendron)": "the stylized rhododendron (a generic Rhododendron)"
+  "Ribes sanguineum (red-flowering currant)": "no flowering currant: the stylized black currant bush (Ribes nigrum, the same genus)"
+  "Camassia quamash (common camas)": "the low-poly common camas (the same species)"
+  "Arctostaphylos uva-ursi (kinnikinnick)": "the stylized bearberry (kinnikinnick, the same species)"
+  "mossy_boulder": "no mossy basalt boulder in Sand3D (its basalt is columns and cliffs): the realistic grey boulder, darkened, with moss on its upward faces from the rock material"

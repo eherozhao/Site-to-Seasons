@@ -1,0 +1,8 @@
+{
+  "description": "The terrain step terrain read. s2s/terrain.py fills in readers.las filename and filters.crop bounds (EPSG:2926 feet, the occluder extent), then rasterizes the points onto the 0.5 m grid. Noise classes 7 (low point) and 18 (high noise) are dropped.",
+  "pipeline": [
+    {"type": "readers.las", "filename": ""},
+    {"type": "filters.crop", "bounds": ""},
+    {"type": "filters.range", "limits": "Classification![7:7],Classification![18:18]"}
+  ]
+}
