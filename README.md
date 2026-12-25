@@ -1,5 +1,8 @@
 # Site to Seasons
 
+**[See the live site](https://eherozhao.github.io/Site-to-Seasons/)**: five
+Seattle sites with sun maps, planting plans, seasonal renders and 3D views.
+
 Type a street address in Seattle, Austin or Vancouver BC. Site to Seasons finds
 the parcel, builds its terrain from public LiDAR, works out how much sun every
 half metre of ground gets, draws a planting plan led by that sun, and renders
