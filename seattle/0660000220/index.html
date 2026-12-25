@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amazon Spheres · Site to Seasons</title>
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="view3d.css">
+  <link rel="stylesheet" href="compare.css">
+  <script src="theme.js"></script>
+</head>
+<body>
+  <nav id="s2s-nav" class="s2s-nav s2s-scheme" aria-label="Site to Seasons pages" hidden></nav>
+  <header class="hero">
+    <nav class="topbar wrap">
+      <p class="brand"><span id="brand-name" class="brand-name"><span class="mark" aria-hidden="true"></span>Site to Seasons</span>
+        <span class="tagline">from a street address, a sun-led planting plan, rendered through the year.</span></p>
+      <div class="top-actions">
+        <a id="back" class="back" hidden>&larr; All sites</a>
+        <button id="theme-toggle" type="button" class="btn small" data-s2s-theme-toggle>Light</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- The map first and full width, with floating panels (Shadowmap's layout). -->
+  <section class="stage-map map-card" id="sun" aria-labelledby="sun-title">
+    <div class="map-frame">
+      <div id="map" role="img" aria-label="Sun-hours raster over the parcel, north up unless aligned to the parcel"></div>
+      <canvas id="map-fallback" hidden aria-label="Sun-hours raster over the parcel (still image: this browser has no WebGL2)"></canvas>
+      <div id="hover-card" class="hover-card" role="tooltip" hidden></div>
+    </div>
+
+    <div class="panel site-panel hero-text">
+      <p class="eyebrow">Will it be too shady?</p>
+      <h1 id="site-name">Loading…</h1>
+      <p id="site-place" class="place" hidden></p>
+      <p id="site" class="address">&nbsp;</p>
+      <p id="site-pin" class="pin" hidden></p>
+      <p id="answer" class="answer"><span id="verdict" class="verdict" hidden></span><span id="answer-line">&nbsp;</span></p>
+      <div id="live" class="live" hidden role="status" aria-live="polite">
+        <p id="live-text" class="live-text"></p>
+        <p id="live-lot" class="live-lot" hidden><b id="live-lot-badge"></b> <span id="live-lot-text"></span></p>
+        <div id="live-steps" class="live-steps"></div>
+        <p class="live-foot"><span id="live-note"></span>
+          <button id="live-cancel" type="button" class="btn small" hidden>Cancel this job</button></p>
+      </div>
+      <dl id="answer-tiles" class="tiles" aria-label="Sun on the parcel"></dl>
+      <p class="cta">
+        <a class="btn primary small" href="#planting">See the planting</a>
+      </p>
+    </div>
+
+    <div id="north" class="north" title="North">
+      <svg viewBox="0 0 40 40" width="40" height="40" aria-hidden="true">
+        <text x="20" y="11" text-anchor="middle">N</text>
+        <path class="n" d="M20 13 L24.5 25 L15.5 25 Z"></path>
+        <path class="s" d="M15.5 25 L24.5 25 L20 36 Z"></path>
+      </svg>
+    </div>
+    <div id="map-controls" class="map-controls">
+      <button id="reset-view" type="button" class="btn small">Re-centre on the parcel</button>
+      <button id="align-view" type="button" class="btn small" aria-pressed="false">Align to parcel: off (north up)</button>
+      <button id="dim-view" type="button" class="btn small" aria-pressed="false">Dim outside parcel: off</button>
+    </div>
+
+    <div class="panel legend-panel">
+      <div id="legend" class="legend" aria-label="Legend">
+        <div class="bands">
+          <span class="band shade">Shade</span><span class="band part">Part sun</span><span class="band full">Full sun</span>
+        </div>
+        <div class="ramp"></div>
+        <div class="ticks"></div>
+      </div>
+      <div id="shade-key" class="shade-key" hidden><span class="sw shadow"></span>Shadow at this hour; the colours show through where the sun reaches</div>
+      <p id="sun-note" class="note">&nbsp;</p>
+    </div>
+
+    <div class="panel time-panel">
+      <div class="time-head">
+        <h2 id="sun-title">Direct sun on the parcel</h2>
+        <p id="sun-sub" class="sub">&nbsp;</p>
+      </div>
+      <!-- The sun scrubber, hour by hour from the shade step's masks -->
+      <div id="scrub" class="scrub" hidden>
+        <button id="scrub-play" type="button" class="play" aria-label="Play the day" title="Play the day (K)">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path class="i-play" d="M7 5l12 7-12 7z"></path><path class="i-pause" d="M7 5h4v14H7zM13 5h4v14h-4z"></path></svg>
+        </button>
+        <input id="scrub-hour" class="hour" type="range" min="6" max="20" step="0.05" value="12" aria-label="Time of day">
+        <output id="scrub-readout" class="readout" for="scrub-hour">&nbsp;</output>
+        <button id="scrub-off" type="button" class="btn small" aria-pressed="true" title="The day's total hours of sun">Daily sun hours</button>
+      </div>
+      <div id="month" class="seg months" role="radiogroup" aria-label="Month"></div>
+    </div>
+  </section>
+
+  <main class="wrap layout">
+    <section class="card render-card" id="planting" aria-labelledby="render-title">
+      <div class="card-head">
+        <h2 id="render-title">The planting, from the path</h2>
+        <p class="sub">Human-eye view, 1.6 m, at 14:00</p>
+      </div>
+      <p id="no-garden" class="no-garden" hidden></p>
+      <div id="render-controls" class="render-controls">
+        <div id="season" class="seg" role="radiogroup" aria-label="Season"></div>
+        <div id="years" class="seg" role="radiogroup" aria-label="Growth years"></div>
+        <div id="compare-mode" class="seg compare-modes" role="radiogroup" aria-label="Before and after" hidden></div>
+      </div>
+      <div class="render-pair">
+        <figure class="render-frame">
+          <img id="render" alt="">
+          <div id="compare" class="compare-box" hidden></div>
+          <p id="render-missing" class="missing" hidden></p>
+          <button id="render-pop" type="button" class="pop" aria-label="View larger" title="View larger" hidden>
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"></path></svg>
+          </button>
+          <figcaption class="frame-tag">Blender render (the design)</figcaption>
+        </figure>
+        <figure class="render-frame" id="stylized-frame" hidden>
+          <img id="stylized" alt="">
+          <figcaption class="frame-tag ai">AI-stylized (an impression, not the design)</figcaption>
+        </figure>
+      </div>
+      <p id="render-caption" class="note">&nbsp;</p>
+    </section>
+
+  </main>
+
+  <footer class="wrap foot">
+    Sun hours are ray-marched over the city's LiDAR on the 15th of each month; renders are Blender, one task each.
+    This page is static and reads only files in this folder.
+    <span class="credit">Data: King County parcels and 2021 3DEP LiDAR, City of Seattle building outlines and streets;
+      City of Austin and TCAD parcels, 2017 3DEP Texas LiDAR; City of Vancouver parcels and footprints, LidarBC;
+      OpenStreetMap contributors (ODbL) where a city layer was missing.</span>
+    <span class="credit">Plant and rock models: Sand3D by Sandflow, CC BY 4.0. Trees: Sapling Tree Gen (Blender).
+      AI stylize: RealVisXL V5.0 (CreativeML Open RAIL++-M) with ControlNet Union SDXL 1.0 (Apache-2.0).</span>
+  </footer>
+  <!-- The render, large. Opened from #render-pop or a click on the render. -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-caption" hidden>
+    <div class="lb-bar">
+      <p id="lb-caption" class="lb-caption"></p>
+      <div class="lb-actions">
+        <button id="lb-full" type="button" class="btn small" aria-pressed="false" title="Full screen (F)">Full screen</button>
+        <button id="lb-close" type="button" class="btn small lb-x" aria-label="Close" title="Close (Esc)">&times;</button>
+      </div>
+    </div>
+    <div id="lb-stage" class="lb-stage">
+      <img id="lb-img" alt="">
+      <p id="lb-missing" class="lb-missing" hidden></p>
+    </div>
+    <div class="lb-controls">
+      <div id="lb-season" class="seg" role="radiogroup" aria-label="Season (left and right arrows)"></div>
+      <div id="lb-years" class="seg" role="radiogroup" aria-label="Growth years (up and down arrows)"></div>
+      <div id="lb-kind" class="seg" role="radiogroup" aria-label="Frame" hidden></div>
+    </div>
+    <p class="lb-keys">&larr; &rarr; season · &uarr; &darr; year · F full screen · Esc close</p>
+  </div>
+  <script src="../../vendor/deck.gl-9.4.2.min.js"></script>
+  <script src="lib.js"></script>
+  <script src="demo_lib.js"></script>
+  <script src="compare.js"></script>
+  <script src="app.js"></script>
+  <script src="view3d_lib.js"></script>
+  <script src="view3d.js"></script>
+</body>
+</html>

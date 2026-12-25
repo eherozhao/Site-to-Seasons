@@ -1,0 +1,3677 @@
+{
+ "version": 1,
+ "site": {
+  "pin": "1249700185",
+  "address": "2101 N NORTHLAKE WAY, Seattle, WA, 98103",
+  "style": "pnw_woodland"
+ },
+ "origin": {
+  "lon": -122.33603132763668,
+  "lat": 47.646456378881574,
+  "crs": "EPSG:2926",
+  "x": 1270031.90875,
+  "y": 239423.73374999998
+ },
+ "frame": {
+  "rotationDeg": 1.1188,
+  "z0": 10.66,
+  "note": "metres east, north, up of origin; scene grid turned by rotationDeg (ccw), z - z0"
+ },
+ "scene": "scene.glb",
+ "groundColour": [
+  58,
+  69,
+  40,
+  255
+ ],
+ "plants": {
+  "file": "plants.bin",
+  "count": 22626,
+  "years": [
+   0,
+   3,
+   10
+  ],
+  "arrays": {
+   "position": {
+    "offset": 0,
+    "type": "f32",
+    "size": 3
+   },
+   "yaw": {
+    "offset": 271512,
+    "type": "f32",
+    "size": 1
+   },
+   "spread": {
+    "offset": 362016,
+    "type": "f32",
+    "size": 3
+   },
+   "height": {
+    "offset": 633528,
+    "type": "f32",
+    "size": 3
+   },
+   "look": {
+    "offset": 905040,
+    "type": "u16",
+    "size": 1
+   },
+   "tint": {
+    "offset": 950292,
+    "type": "u8",
+    "size": 1
+   }
+  },
+  "looks": [
+   {
+    "color": [
+     [
+      53,
+      90,
+      58
+     ],
+     [
+      47,
+      82,
+      54
+     ],
+     [
+      46,
+      79,
+      53
+     ],
+     [
+      43,
+      74,
+      51
+     ]
+    ],
+    "accent": [
+     [
+      95,
+      138,
+      74
+     ],
+     [
+      47,
+      82,
+      54
+     ],
+     [
+      46,
+      79,
+      53
+     ],
+     [
+      43,
+      74,
+      51
+     ]
+    ],
+    "foliage": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "heightFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "color": [
+     [
+      61,
+      95,
+      58
+     ],
+     [
+      59,
+      92,
+      56
+     ],
+     [
+      59,
+      90,
+      55
+     ],
+     [
+      57,
+      86,
+      52
+     ]
+    ],
+    "accent": [
+     [
+      217,
+      102,
+      142
+     ],
+     [
+      59,
+      92,
+      56
+     ],
+     [
+      59,
+      90,
+      55
+     ],
+     [
+      57,
+      86,
+      52
+     ]
+    ],
+    "foliage": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "heightFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "color": [
+     [
+      74,
+      110,
+      61
+     ],
+     [
+      63,
+      101,
+      56
+     ],
+     [
+      74,
+      94,
+      54
+     ],
+     [
+      106,
+      82,
+      54
+     ]
+    ],
+    "accent": [
+     [
+      232,
+      196,
+      60
+     ],
+     [
+      63,
+      101,
+      56
+     ],
+     [
+      54,
+      64,
+      106
+     ],
+     [
+      122,
+      58,
+      48
+     ]
+    ],
+    "foliage": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "heightFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "color": [
+     [
+      76,
+      110,
+      60
+     ],
+     [
+      63,
+      98,
+      55
+     ],
+     [
+      67,
+      96,
+      58
+     ],
+     [
+      69,
+      96,
+      59
+     ]
+    ],
+    "accent": [
+     [
+      232,
+      201,
+      201
+     ],
+     [
+      63,
+      98,
+      55
+     ],
+     [
+      44,
+      43,
+      62
+     ],
+     [
+      106,
+      59,
+      56
+     ]
+    ],
+    "foliage": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "heightFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "color": [
+     [
+      76,
+      122,
+      62
+     ],
+     [
+      63,
+      108,
+      56
+     ],
+     [
+      64,
+      106,
+      55
+     ],
+     [
+      61,
+      100,
+      53
+     ]
+    ],
+    "accent": [
+     [
+      76,
+      122,
+      62
+     ],
+     [
+      63,
+      108,
+      56
+     ],
+     [
+      64,
+      106,
+      55
+     ],
+     [
+      61,
+      100,
+      53
+     ]
+    ],
+    "foliage": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "heightFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "color": [
+     [
+      79,
+      111,
+      60
+     ],
+     [
+      71,
+      104,
+      58
+     ],
+     [
+      74,
+      102,
+      57
+     ],
+     [
+      90,
+      90,
+      56
+     ]
+    ],
+    "accent": [
+     [
+      239,
+      217,
+      220
+     ],
+     [
+      71,
+      104,
+      58
+     ],
+     [
+      184,
+      53,
+      47
+     ],
+     [
+      168,
+      52,
+      46
+     ]
+    ],
+    "foliage": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "heightFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "color": [
+     [
+      79,
+      122,
+      64
+     ],
+     [
+      69,
+      111,
+      60
+     ],
+     [
+      70,
+      108,
+      59
+     ],
+     [
+      68,
+      104,
+      58
+     ]
+    ],
+    "accent": [
+     [
+      239,
+      216,
+      214
+     ],
+     [
+      69,
+      111,
+      60
+     ],
+     [
+      43,
+      44,
+      64
+     ],
+     [
+      68,
+      104,
+      58
+     ]
+    ],
+    "foliage": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "heightFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "color": [
+     [
+      122,
+      168,
+      82
+     ],
+     [
+      106,
+      156,
+      74
+     ],
+     [
+      104,
+      150,
+      70
+     ],
+     [
+      94,
+      138,
+      68
+     ]
+    ],
+    "accent": [
+     [
+      240,
+      230,
+      234
+     ],
+     [
+      106,
+      156,
+      74
+     ],
+     [
+      104,
+      150,
+      70
+     ],
+     [
+      94,
+      138,
+      68
+     ]
+    ],
+    "foliage": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "heightFactor": [
+     1.0,
+     1.0,
+     1.0,
+     0.9
+    ]
+   },
+   {
+    "color": [
+     [
+      126,
+      160,
+      90
+     ],
+     [
+      79,
+      122,
+      68
+     ],
+     [
+      86,
+      122,
+      68
+     ],
+     [
+      75,
+      110,
+      64
+     ]
+    ],
+    "accent": [
+     [
+      126,
+      160,
+      90
+     ],
+     [
+      79,
+      122,
+      68
+     ],
+     [
+      86,
+      122,
+      68
+     ],
+     [
+      75,
+      110,
+      64
+     ]
+    ],
+    "foliage": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "heightFactor": [
+     0.8,
+     1.0,
+     1.0,
+     0.9
+    ]
+   },
+   {
+    "color": [
+     [
+      126,
+      161,
+      82
+     ],
+     [
+      94,
+      138,
+      68
+     ],
+     [
+      185,
+      147,
+      62
+     ],
+     [
+      110,
+      94,
+      80
+     ]
+    ],
+    "accent": [
+     [
+      210,
+      72,
+      106
+     ],
+     [
+      94,
+      138,
+      68
+     ],
+     [
+      47,
+      52,
+      82
+     ],
+     [
+      110,
+      94,
+      80
+     ]
+    ],
+    "foliage": [
+     1.0,
+     1.0,
+     0.8,
+     0.12
+    ],
+    "heightFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "color": [
+     [
+      127,
+      162,
+      82
+     ],
+     [
+      95,
+      140,
+      66
+     ],
+     [
+      110,
+      138,
+      66
+     ],
+     [
+      100,
+      128,
+      63
+     ]
+    ],
+    "accent": [
+     [
+      138,
+      168,
+      90
+     ],
+     [
+      122,
+      154,
+      80
+     ],
+     [
+      143,
+      148,
+      80
+     ],
+     [
+      125,
+      128,
+      72
+     ]
+    ],
+    "foliage": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "heightFactor": [
+     0.85,
+     1.0,
+     1.0,
+     0.9
+    ]
+   },
+   {
+    "color": [
+     [
+      134,
+      168,
+      90
+     ],
+     [
+      77,
+      122,
+      64
+     ],
+     [
+      79,
+      118,
+      64
+     ],
+     [
+      74,
+      111,
+      60
+     ]
+    ],
+    "accent": [
+     [
+      134,
+      168,
+      90
+     ],
+     [
+      77,
+      122,
+      64
+     ],
+     [
+      79,
+      118,
+      64
+     ],
+     [
+      74,
+      111,
+      60
+     ]
+    ],
+    "foliage": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "heightFactor": [
+     0.8,
+     1.0,
+     1.0,
+     0.9
+    ]
+   },
+   {
+    "color": [
+     [
+      142,
+      172,
+      96
+     ],
+     [
+      122,
+      152,
+      86
+     ],
+     [
+      160,
+      140,
+      82
+     ],
+     [
+      162,
+      144,
+      111
+     ]
+    ],
+    "accent": [
+     [
+      142,
+      172,
+      96
+     ],
+     [
+      220,
+      168,
+      66
+     ],
+     [
+      185,
+      119,
+      47
+     ],
+     [
+      74,
+      62,
+      54
+     ]
+    ],
+    "foliage": [
+     0.9,
+     1.0,
+     1.0,
+     0.6
+    ],
+    "heightFactor": [
+     0.5,
+     1.0,
+     0.95,
+     0.4
+    ]
+   },
+   {
+    "color": [
+     [
+      143,
+      174,
+      98
+     ],
+     [
+      124,
+      154,
+      88
+     ],
+     [
+      154,
+      143,
+      90
+     ],
+     [
+      160,
+      143,
+      114
+     ]
+    ],
+    "accent": [
+     [
+      143,
+      174,
+      98
+     ],
+     [
+      139,
+      112,
+      179
+     ],
+     [
+      94,
+      74,
+      82
+     ],
+     [
+      79,
+      67,
+      64
+     ]
+    ],
+    "foliage": [
+     0.9,
+     1.0,
+     1.0,
+     0.6
+    ],
+    "heightFactor": [
+     0.5,
+     1.0,
+     0.95,
+     0.4
+    ]
+   },
+   {
+    "color": [
+     [
+      152,
+      180,
+      108
+     ],
+     [
+      143,
+      168,
+      101
+     ],
+     [
+      181,
+      154,
+      90
+     ],
+     [
+      199,
+      176,
+      138
+     ]
+    ],
+    "accent": [
+     [
+      152,
+      180,
+      108
+     ],
+     [
+      200,
+      195,
+      154
+     ],
+     [
+      205,
+      182,
+      128
+     ],
+     [
+      199,
+      176,
+      138
+     ]
+    ],
+    "foliage": [
+     0.9,
+     1.0,
+     1.0,
+     0.7
+    ],
+    "heightFactor": [
+     0.7,
+     1.0,
+     1.0,
+     0.45
+    ]
+   },
+   {
+    "color": [
+     [
+      157,
+      184,
+      106
+     ],
+     [
+      94,
+      125,
+      69
+     ],
+     [
+      201,
+      138,
+      60
+     ],
+     [
+      125,
+      112,
+      100
+     ]
+    ],
+    "accent": [
+     [
+      157,
+      184,
+      106
+     ],
+     [
+      94,
+      125,
+      69
+     ],
+     [
+      201,
+      138,
+      60
+     ],
+     [
+      125,
+      112,
+      100
+     ]
+    ],
+    "foliage": [
+     0.75,
+     1.0,
+     0.7,
+     0.04
+    ],
+    "heightFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "color": [
+     [
+      179,
+      199,
+      124
+     ],
+     [
+      111,
+      144,
+      80
+     ],
+     [
+      196,
+      85,
+      58
+     ],
+     [
+      125,
+      110,
+      98
+     ]
+    ],
+    "accent": [
+     [
+      239,
+      230,
+      220
+     ],
+     [
+      111,
+      144,
+      80
+     ],
+     [
+      196,
+      85,
+      58
+     ],
+     [
+      125,
+      110,
+      98
+     ]
+    ],
+    "foliage": [
+     0.85,
+     1.0,
+     0.75,
+     0.03
+    ],
+    "heightFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "bark": [
+   94,
+   82,
+   72
+  ],
+  "slots": [
+   {
+    "slot": 6,
+    "form": "tuft",
+    "pieces": {
+     "leaf0": {
+      "file": "forms/Form06_tuft_0_leaf0.glb",
+      "faces": 1
+     },
+     "leaf1": {
+      "file": "forms/Form06_tuft_0_leaf1.glb",
+      "faces": 5
+     },
+     "leaf2": {
+      "file": "forms/Form06_tuft_0_leaf2.glb",
+      "faces": 5
+     },
+     "leaf3": {
+      "file": "forms/Form06_tuft_0_leaf3.glb",
+      "faces": 3
+     },
+     "accent": {
+      "file": "forms/Form06_tuft_0_accent.glb",
+      "faces": 8
+     }
+    },
+    "start": 0,
+    "count": 1368
+   },
+   {
+    "slot": 7,
+    "form": "tuft",
+    "pieces": {
+     "leaf0": {
+      "file": "forms/Form07_tuft_1_leaf0.glb",
+      "faces": 2
+     },
+     "leaf1": {
+      "file": "forms/Form07_tuft_1_leaf1.glb",
+      "faces": 3
+     },
+     "leaf2": {
+      "file": "forms/Form07_tuft_1_leaf2.glb",
+      "faces": 8
+     },
+     "leaf3": {
+      "file": "forms/Form07_tuft_1_leaf3.glb",
+      "faces": 1
+     },
+     "accent": {
+      "file": "forms/Form07_tuft_1_accent.glb",
+      "faces": 8
+     }
+    },
+    "start": 1368,
+    "count": 1359
+   },
+   {
+    "slot": 8,
+    "form": "tuft",
+    "pieces": {
+     "leaf0": {
+      "file": "forms/Form08_tuft_2_leaf0.glb",
+      "faces": 4
+     },
+     "leaf1": {
+      "file": "forms/Form08_tuft_2_leaf1.glb",
+      "faces": 3
+     },
+     "leaf2": {
+      "file": "forms/Form08_tuft_2_leaf2.glb",
+      "faces": 2
+     },
+     "leaf3": {
+      "file": "forms/Form08_tuft_2_leaf3.glb",
+      "faces": 5
+     },
+     "accent": {
+      "file": "forms/Form08_tuft_2_accent.glb",
+      "faces": 8
+     }
+    },
+    "start": 2727,
+    "count": 1386
+   },
+   {
+    "slot": 9,
+    "form": "mat",
+    "pieces": {
+     "leaf0": {
+      "file": "forms/Form09_mat_0_leaf0.glb",
+      "faces": 8
+     },
+     "leaf1": {
+      "file": "forms/Form09_mat_0_leaf1.glb",
+      "faces": 1
+     },
+     "leaf2": {
+      "file": "forms/Form09_mat_0_leaf2.glb",
+      "faces": 3
+     },
+     "leaf3": {
+      "file": "forms/Form09_mat_0_leaf3.glb",
+      "faces": 8
+     }
+    },
+    "start": 4113,
+    "count": 691
+   },
+   {
+    "slot": 10,
+    "form": "mat",
+    "pieces": {
+     "leaf0": {
+      "file": "forms/Form10_mat_1_leaf0.glb",
+      "faces": 6
+     },
+     "leaf1": {
+      "file": "forms/Form10_mat_1_leaf1.glb",
+      "faces": 5
+     },
+     "leaf2": {
+      "file": "forms/Form10_mat_1_leaf2.glb",
+      "faces": 6
+     },
+     "leaf3": {
+      "file": "forms/Form10_mat_1_leaf3.glb",
+      "faces": 3
+     }
+    },
+    "start": 4804,
+    "count": 689
+   },
+   {
+    "slot": 11,
+    "form": "mat",
+    "pieces": {
+     "leaf0": {
+      "file": "forms/Form11_mat_2_leaf0.glb",
+      "faces": 5
+     },
+     "leaf1": {
+      "file": "forms/Form11_mat_2_leaf1.glb",
+      "faces": 5
+     },
+     "leaf2": {
+      "file": "forms/Form11_mat_2_leaf2.glb",
+      "faces": 5
+     },
+     "leaf3": {
+      "file": "forms/Form11_mat_2_leaf3.glb",
+      "faces": 5
+     }
+    },
+    "start": 5493,
+    "count": 755
+   },
+   {
+    "slot": 12,
+    "form": "flower",
+    "pieces": {
+     "leaf0": {
+      "file": "forms/Form12_flower_0_leaf0.glb",
+      "faces": 1
+     },
+     "leaf1": {
+      "file": "forms/Form12_flower_0_leaf1.glb",
+      "faces": 3
+     },
+     "leaf2": {
+      "file": "forms/Form12_flower_0_leaf2.glb",
+      "faces": 4
+     },
+     "leaf3": {
+      "file": "forms/Form12_flower_0_leaf3.glb",
+      "faces": 2
+     },
+     "accent": {
+      "file": "forms/Form12_flower_0_accent.glb",
+      "faces": 10
+     }
+    },
+    "start": 6248,
+    "count": 913
+   },
+   {
+    "slot": 13,
+    "form": "flower",
+    "pieces": {
+     "leaf0": {
+      "file": "forms/Form13_flower_1_leaf0.glb",
+      "faces": 2
+     },
+     "leaf1": {
+      "file": "forms/Form13_flower_1_leaf1.glb",
+      "faces": 1
+     },
+     "leaf2": {
+      "file": "forms/Form13_flower_1_leaf2.glb",
+      "faces": 4
+     },
+     "leaf3": {
+      "file": "forms/Form13_flower_1_leaf3.glb",
+      "faces": 3
+     },
+     "accent": {
+      "file": "forms/Form13_flower_1_accent.glb",
+      "faces": 10
+     }
+    },
+    "start": 7161,
+    "count": 863
+   },
+   {
+    "slot": 14,
+    "form": "flower",
+    "pieces": {
+     "leaf0": {
+      "file": "forms/Form14_flower_2_leaf0.glb",
+      "faces": 2
+     },
+     "leaf1": {
+      "file": "forms/Form14_flower_2_leaf1.glb",
+      "faces": 4
+     },
+     "leaf2": {
+      "file": "forms/Form14_flower_2_leaf2.glb",
+      "faces": 3
+     },
+     "leaf3": {
+      "file": "forms/Form14_flower_2_leaf3.glb",
+      "faces": 1
+     },
+     "accent": {
+      "file": "forms/Form14_flower_2_accent.glb",
+      "faces": 10
+     }
+    },
+    "start": 8024,
+    "count": 937
+   },
+   {
+    "slot": 24,
+    "form": "s3d",
+    "pieces": {
+     "wood": {
+      "file": "forms/S2S_s3d_bearberry_wood.glb",
+      "faces": 60
+     },
+     "leaf0": {
+      "file": "forms/S2S_s3d_bearberry_leaf0.glb",
+      "faces": 16
+     },
+     "leaf1": {
+      "file": "forms/S2S_s3d_bearberry_leaf1.glb",
+      "faces": 25
+     },
+     "leaf2": {
+      "file": "forms/S2S_s3d_bearberry_leaf2.glb",
+      "faces": 24
+     },
+     "leaf3": {
+      "file": "forms/S2S_s3d_bearberry_leaf3.glb",
+      "faces": 15
+     },
+     "accent": {
+      "file": "forms/S2S_s3d_bearberry_accent.glb",
+      "faces": 30
+     }
+    },
+    "start": 8961,
+    "count": 2455
+   },
+   {
+    "slot": 25,
+    "form": "s3d_black",
+    "pieces": {
+     "wood": {
+      "file": "forms/S2S_s3d_black_currant_wood.glb",
+      "faces": 60
+     },
+     "leaf0": {
+      "file": "forms/S2S_s3d_black_currant_leaf0.glb",
+      "faces": 18
+     },
+     "leaf1": {
+      "file": "forms/S2S_s3d_black_currant_leaf1.glb",
+      "faces": 19
+     },
+     "leaf2": {
+      "file": "forms/S2S_s3d_black_currant_leaf2.glb",
+      "faces": 20
+     },
+     "leaf3": {
+      "file": "forms/S2S_s3d_black_currant_leaf3.glb",
+      "faces": 23
+     },
+     "accent": {
+      "file": "forms/S2S_s3d_black_currant_accent.glb",
+      "faces": 30
+     }
+    },
+    "start": 11416,
+    "count": 371
+   },
+   {
+    "slot": 26,
+    "form": "s3d",
+    "pieces": {
+     "wood": {
+      "file": "forms/S2S_s3d_camas_wood.glb",
+      "faces": 60
+     },
+     "leaf0": {
+      "file": "forms/S2S_s3d_camas_leaf0.glb",
+      "faces": 26
+     },
+     "leaf1": {
+      "file": "forms/S2S_s3d_camas_leaf1.glb",
+      "faces": 18
+     },
+     "leaf2": {
+      "file": "forms/S2S_s3d_camas_leaf2.glb",
+      "faces": 19
+     },
+     "leaf3": {
+      "file": "forms/S2S_s3d_camas_leaf3.glb",
+      "faces": 17
+     },
+     "accent": {
+      "file": "forms/S2S_s3d_camas_accent.glb",
+      "faces": 30
+     }
+    },
+    "start": 11787,
+    "count": 2933
+   },
+   {
+    "slot": 27,
+    "form": "s3d",
+    "pieces": {
+     "wood": {
+      "file": "forms/S2S_s3d_cedar_wood.glb",
+      "faces": 60
+     },
+     "leaf0": {
+      "file": "forms/S2S_s3d_cedar_leaf0.glb",
+      "faces": 21
+     },
+     "leaf1": {
+      "file": "forms/S2S_s3d_cedar_leaf1.glb",
+      "faces": 25
+     },
+     "leaf2": {
+      "file": "forms/S2S_s3d_cedar_leaf2.glb",
+      "faces": 22
+     },
+     "leaf3": {
+      "file": "forms/S2S_s3d_cedar_leaf3.glb",
+      "faces": 12
+     },
+     "accent": {
+      "file": "forms/S2S_s3d_cedar_accent.glb",
+      "faces": 30
+     }
+    },
+    "start": 14720,
+    "count": 105
+   },
+   {
+    "slot": 28,
+    "form": "s3d_creeping",
+    "pieces": {
+     "leaf0": {
+      "file": "forms/S2S_s3d_creeping_oxalis_leaf0.glb",
+      "faces": 30
+     },
+     "leaf1": {
+      "file": "forms/S2S_s3d_creeping_oxalis_leaf1.glb",
+      "faces": 14
+     },
+     "leaf2": {
+      "file": "forms/S2S_s3d_creeping_oxalis_leaf2.glb",
+      "faces": 8
+     },
+     "leaf3": {
+      "file": "forms/S2S_s3d_creeping_oxalis_leaf3.glb",
+      "faces": 28
+     },
+     "accent": {
+      "file": "forms/S2S_s3d_creeping_oxalis_accent.glb",
+      "faces": 30
+     }
+    },
+    "start": 14825,
+    "count": 1812
+   },
+   {
+    "slot": 29,
+    "form": "s3d_deer",
+    "pieces": {
+     "leaf0": {
+      "file": "forms/S2S_s3d_deer_fern_leaf0.glb",
+      "faces": 20
+     },
+     "leaf1": {
+      "file": "forms/S2S_s3d_deer_fern_leaf1.glb",
+      "faces": 24
+     },
+     "leaf2": {
+      "file": "forms/S2S_s3d_deer_fern_leaf2.glb",
+      "faces": 17
+     },
+     "leaf3": {
+      "file": "forms/S2S_s3d_deer_fern_leaf3.glb",
+      "faces": 19
+     },
+     "accent": {
+      "file": "forms/S2S_s3d_deer_fern_accent.glb",
+      "faces": 30
+     }
+    },
+    "start": 16637,
+    "count": 601
+   },
+   {
+    "slot": 30,
+    "form": "s3d_douglas",
+    "pieces": {
+     "wood": {
+      "file": "forms/S2S_s3d_douglas_fir_wood.glb",
+      "faces": 59
+     },
+     "leaf0": {
+      "file": "forms/S2S_s3d_douglas_fir_leaf0.glb",
+      "faces": 23
+     },
+     "leaf1": {
+      "file": "forms/S2S_s3d_douglas_fir_leaf1.glb",
+      "faces": 19
+     },
+     "leaf2": {
+      "file": "forms/S2S_s3d_douglas_fir_leaf2.glb",
+      "faces": 19
+     },
+     "leaf3": {
+      "file": "forms/S2S_s3d_douglas_fir_leaf3.glb",
+      "faces": 19
+     },
+     "accent": {
+      "file": "forms/S2S_s3d_douglas_fir_accent.glb",
+      "faces": 30
+     }
+    },
+    "start": 17238,
+    "count": 204
+   },
+   {
+    "slot": 31,
+    "form": "s3d_holly",
+    "pieces": {
+     "wood": {
+      "file": "forms/S2S_s3d_holly_fern_wood.glb",
+      "faces": 60
+     },
+     "leaf0": {
+      "file": "forms/S2S_s3d_holly_fern_leaf0.glb",
+      "faces": 24
+     },
+     "leaf1": {
+      "file": "forms/S2S_s3d_holly_fern_leaf1.glb",
+      "faces": 14
+     },
+     "leaf2": {
+      "file": "forms/S2S_s3d_holly_fern_leaf2.glb",
+      "faces": 22
+     },
+     "leaf3": {
+      "file": "forms/S2S_s3d_holly_fern_leaf3.glb",
+      "faces": 20
+     },
+     "accent": {
+      "file": "forms/S2S_s3d_holly_fern_accent.glb",
+      "faces": 30
+     }
+    },
+    "start": 17442,
+    "count": 909
+   },
+   {
+    "slot": 32,
+    "form": "s3d",
+    "pieces": {
+     "wood": {
+      "file": "forms/S2S_s3d_huckleberry_wood.glb",
+      "faces": 60
+     },
+     "leaf0": {
+      "file": "forms/S2S_s3d_huckleberry_leaf0.glb",
+      "faces": 19
+     },
+     "leaf1": {
+      "file": "forms/S2S_s3d_huckleberry_leaf1.glb",
+      "faces": 14
+     },
+     "leaf2": {
+      "file": "forms/S2S_s3d_huckleberry_leaf2.glb",
+      "faces": 18
+     },
+     "leaf3": {
+      "file": "forms/S2S_s3d_huckleberry_leaf3.glb",
+      "faces": 29
+     },
+     "accent": {
+      "file": "forms/S2S_s3d_huckleberry_accent.glb",
+      "faces": 30
+     }
+    },
+    "start": 18351,
+    "count": 139
+   },
+   {
+    "slot": 33,
+    "form": "s3d_japanese",
+    "pieces": {
+     "wood": {
+      "file": "forms/S2S_s3d_japanese_maple_wood.glb",
+      "faces": 60
+     },
+     "leaf0": {
+      "file": "forms/S2S_s3d_japanese_maple_leaf0.glb",
+      "faces": 21
+     },
+     "leaf1": {
+      "file": "forms/S2S_s3d_japanese_maple_leaf1.glb",
+      "faces": 23
+     },
+     "leaf2": {
+      "file": "forms/S2S_s3d_japanese_maple_leaf2.glb",
+      "faces": 20
+     },
+     "leaf3": {
+      "file": "forms/S2S_s3d_japanese_maple_leaf3.glb",
+      "faces": 16
+     },
+     "accent": {
+      "file": "forms/S2S_s3d_japanese_maple_accent.glb",
+      "faces": 30
+     }
+    },
+    "start": 18490,
+    "count": 8
+   },
+   {
+    "slot": 34,
+    "form": "s3d_oregon",
+    "pieces": {
+     "wood": {
+      "file": "forms/S2S_s3d_oregon_grape_wood.glb",
+      "faces": 60
+     },
+     "leaf0": {
+      "file": "forms/S2S_s3d_oregon_grape_leaf0.glb",
+      "faces": 16
+     },
+     "leaf1": {
+      "file": "forms/S2S_s3d_oregon_grape_leaf1.glb",
+      "faces": 28
+     },
+     "leaf2": {
+      "file": "forms/S2S_s3d_oregon_grape_leaf2.glb",
+      "faces": 19
+     },
+     "leaf3": {
+      "file": "forms/S2S_s3d_oregon_grape_leaf3.glb",
+      "faces": 17
+     },
+     "accent": {
+      "file": "forms/S2S_s3d_oregon_grape_accent.glb",
+      "faces": 30
+     }
+    },
+    "start": 18498,
+    "count": 1331
+   },
+   {
+    "slot": 35,
+    "form": "s3d_paper",
+    "pieces": {
+     "wood": {
+      "file": "forms/S2S_s3d_paper_birch_wood.glb",
+      "faces": 60
+     },
+     "leaf0": {
+      "file": "forms/S2S_s3d_paper_birch_leaf0.glb",
+      "faces": 28
+     },
+     "leaf1": {
+      "file": "forms/S2S_s3d_paper_birch_leaf1.glb",
+      "faces": 21
+     },
+     "leaf2": {
+      "file": "forms/S2S_s3d_paper_birch_leaf2.glb",
+      "faces": 16
+     },
+     "leaf3": {
+      "file": "forms/S2S_s3d_paper_birch_leaf3.glb",
+      "faces": 15
+     },
+     "accent": {
+      "file": "forms/S2S_s3d_paper_birch_accent.glb",
+      "faces": 30
+     }
+    },
+    "start": 19829,
+    "count": 121
+   },
+   {
+    "slot": 36,
+    "form": "s3d_red",
+    "pieces": {
+     "wood": {
+      "file": "forms/S2S_s3d_red_maple_wood.glb",
+      "faces": 60
+     },
+     "leaf0": {
+      "file": "forms/S2S_s3d_red_maple_leaf0.glb",
+      "faces": 16
+     },
+     "leaf1": {
+      "file": "forms/S2S_s3d_red_maple_leaf1.glb",
+      "faces": 23
+     },
+     "leaf2": {
+      "file": "forms/S2S_s3d_red_maple_leaf2.glb",
+      "faces": 19
+     },
+     "leaf3": {
+      "file": "forms/S2S_s3d_red_maple_leaf3.glb",
+      "faces": 22
+     },
+     "accent": {
+      "file": "forms/S2S_s3d_red_maple_accent.glb",
+      "faces": 30
+     }
+    },
+    "start": 19950,
+    "count": 244
+   },
+   {
+    "slot": 37,
+    "form": "s3d",
+    "pieces": {
+     "wood": {
+      "file": "forms/S2S_s3d_rhododendron_wood.glb",
+      "faces": 60
+     },
+     "leaf0": {
+      "file": "forms/S2S_s3d_rhododendron_leaf0.glb",
+      "faces": 28
+     },
+     "leaf1": {
+      "file": "forms/S2S_s3d_rhododendron_leaf1.glb",
+      "faces": 19
+     },
+     "leaf2": {
+      "file": "forms/S2S_s3d_rhododendron_leaf2.glb",
+      "faces": 15
+     },
+     "leaf3": {
+      "file": "forms/S2S_s3d_rhododendron_leaf3.glb",
+      "faces": 18
+     },
+     "accent": {
+      "file": "forms/S2S_s3d_rhododendron_accent.glb",
+      "faces": 30
+     }
+    },
+    "start": 20194,
+    "count": 111
+   },
+   {
+    "slot": 38,
+    "form": "s3d",
+    "pieces": {
+     "wood": {
+      "file": "forms/S2S_s3d_salal_wood.glb",
+      "faces": 60
+     },
+     "leaf0": {
+      "file": "forms/S2S_s3d_salal_leaf0.glb",
+      "faces": 19
+     },
+     "leaf1": {
+      "file": "forms/S2S_s3d_salal_leaf1.glb",
+      "faces": 21
+     },
+     "leaf2": {
+      "file": "forms/S2S_s3d_salal_leaf2.glb",
+      "faces": 21
+     },
+     "leaf3": {
+      "file": "forms/S2S_s3d_salal_leaf3.glb",
+      "faces": 19
+     },
+     "accent": {
+      "file": "forms/S2S_s3d_salal_accent.glb",
+      "faces": 30
+     }
+    },
+    "start": 20305,
+    "count": 921
+   },
+   {
+    "slot": 39,
+    "form": "s3d_sedge",
+    "pieces": {
+     "wood": {
+      "file": "forms/S2S_s3d_sedge_clump_wood.glb",
+      "faces": 60
+     },
+     "leaf0": {
+      "file": "forms/S2S_s3d_sedge_clump_leaf0.glb",
+      "faces": 17
+     },
+     "leaf1": {
+      "file": "forms/S2S_s3d_sedge_clump_leaf1.glb",
+      "faces": 19
+     },
+     "leaf2": {
+      "file": "forms/S2S_s3d_sedge_clump_leaf2.glb",
+      "faces": 22
+     },
+     "leaf3": {
+      "file": "forms/S2S_s3d_sedge_clump_leaf3.glb",
+      "faces": 22
+     },
+     "accent": {
+      "file": "forms/S2S_s3d_sedge_clump_accent.glb",
+      "faces": 30
+     }
+    },
+    "start": 21226,
+    "count": 1400
+   }
+  ]
+ },
+ "ground": {
+  "file": "ground.bin",
+  "vertices": 66568,
+  "triangles": 131976,
+  "arrays": {
+   "position": {
+    "offset": 0,
+    "type": "f32",
+    "size": 3
+   },
+   "normal": {
+    "offset": 798816,
+    "type": "f32",
+    "size": 3
+   },
+   "texCoord": {
+    "offset": 1597632,
+    "type": "f32",
+    "size": 2
+   },
+   "indices": {
+    "offset": 2130176,
+    "type": "u32",
+    "size": 1
+   }
+  },
+  "draped": true
+ },
+ "parcel": [
+  [
+   [
+    -166.41,
+    44.8,
+    -0.53
+   ],
+   [
+    -168.54,
+    44.8,
+    -0.55
+   ],
+   [
+    -170.66,
+    44.81,
+    -0.54
+   ],
+   [
+    -172.79,
+    44.82,
+    -0.57
+   ],
+   [
+    -174.91,
+    44.83,
+    -0.58
+   ],
+   [
+    -177.04,
+    44.84,
+    -0.58
+   ],
+   [
+    -179.16,
+    44.85,
+    -0.53
+   ],
+   [
+    -181.29,
+    44.86,
+    -0.63
+   ],
+   [
+    -183.42,
+    44.87,
+    -0.63
+   ],
+   [
+    -182.31,
+    41.46,
+    -0.62
+   ],
+   [
+    -181.66,
+    40.61,
+    -0.6
+   ],
+   [
+    -181.01,
+    39.76,
+    -0.61
+   ],
+   [
+    -180.35,
+    38.93,
+    -0.59
+   ],
+   [
+    -178.9,
+    37.12,
+    -0.58
+   ],
+   [
+    -177.44,
+    35.31,
+    -0.6
+   ],
+   [
+    -175.95,
+    33.54,
+    -0.59
+   ],
+   [
+    -174.46,
+    31.76,
+    -0.59
+   ],
+   [
+    -172.93,
+    30.01,
+    -0.62
+   ],
+   [
+    -171.4,
+    28.27,
+    -0.66
+   ],
+   [
+    -169.52,
+    26.2,
+    -0.66
+   ],
+   [
+    -167.63,
+    24.14,
+    -0.69
+   ],
+   [
+    -165.69,
+    22.13,
+    -0.72
+   ],
+   [
+    -163.75,
+    20.11,
+    -0.7
+   ],
+   [
+    -161.76,
+    18.15,
+    -0.73
+   ],
+   [
+    -159.77,
+    16.18,
+    -0.71
+   ],
+   [
+    -158.64,
+    15.1,
+    -0.72
+   ],
+   [
+    -157.51,
+    14.03,
+    -0.73
+   ],
+   [
+    -156.36,
+    12.96,
+    -0.71
+   ],
+   [
+    -154.23,
+    11.04,
+    -0.68
+   ],
+   [
+    -152.1,
+    9.12,
+    -0.59
+   ],
+   [
+    -149.93,
+    7.25,
+    -0.63
+   ],
+   [
+    -147.75,
+    5.39,
+    -0.65
+   ],
+   [
+    -145.52,
+    3.58,
+    -0.52
+   ],
+   [
+    -143.3,
+    1.77,
+    -0.43
+   ],
+   [
+    -141.03,
+    0.02,
+    -0.44
+   ],
+   [
+    -138.76,
+    -1.74,
+    -0.37
+   ],
+   [
+    -136.44,
+    -3.43,
+    -0.33
+   ],
+   [
+    -134.13,
+    -5.12,
+    -0.29
+   ],
+   [
+    -131.77,
+    -6.76,
+    -0.2
+   ],
+   [
+    -129.42,
+    -8.4,
+    -0.19
+   ],
+   [
+    -127.02,
+    -9.97,
+    0.03
+   ],
+   [
+    -124.62,
+    -11.54,
+    0.0
+   ],
+   [
+    -122.18,
+    -13.06,
+    -0.03
+   ],
+   [
+    -119.75,
+    -14.57,
+    -0.01
+   ],
+   [
+    -117.27,
+    -16.02,
+    0.17
+   ],
+   [
+    -114.8,
+    -17.47,
+    0.23
+   ],
+   [
+    -112.29,
+    -18.86,
+    0.28
+   ],
+   [
+    -109.78,
+    -20.25,
+    0.18
+   ],
+   [
+    -107.23,
+    -21.57,
+    -0.1
+   ],
+   [
+    -104.69,
+    -22.89,
+    0.06
+   ],
+   [
+    -102.11,
+    -24.15,
+    -0.17
+   ],
+   [
+    -99.53,
+    -25.41,
+    -0.13
+   ],
+   [
+    -96.99,
+    -26.57,
+    -0.0
+   ],
+   [
+    -94.44,
+    -27.74,
+    -0.13
+   ],
+   [
+    -91.87,
+    -28.84,
+    0.25
+   ],
+   [
+    -89.29,
+    -29.94,
+    0.47
+   ],
+   [
+    -86.69,
+    -30.98,
+    0.54
+   ],
+   [
+    -84.09,
+    -32.01,
+    0.75
+   ],
+   [
+    -81.46,
+    -32.99,
+    0.76
+   ],
+   [
+    -78.83,
+    -33.96,
+    0.89
+   ],
+   [
+    -76.18,
+    -34.86,
+    0.74
+   ],
+   [
+    -73.53,
+    -35.77,
+    0.79
+   ],
+   [
+    -69.73,
+    -36.98,
+    0.59
+   ],
+   [
+    -65.91,
+    -38.13,
+    0.65
+   ],
+   [
+    -64.48,
+    -38.53,
+    0.59
+   ],
+   [
+    -62.06,
+    -39.2,
+    0.54
+   ],
+   [
+    -59.73,
+    -39.8,
+    0.59
+   ],
+   [
+    -57.4,
+    -40.41,
+    0.53
+   ],
+   [
+    -55.06,
+    -40.96,
+    0.42
+   ],
+   [
+    -52.72,
+    -41.52,
+    0.42
+   ],
+   [
+    -50.36,
+    -42.02,
+    0.42
+   ],
+   [
+    -48.01,
+    -42.52,
+    0.36
+   ],
+   [
+    -45.64,
+    -42.98,
+    0.43
+   ],
+   [
+    -43.28,
+    -43.43,
+    0.51
+   ],
+   [
+    -40.55,
+    -43.89,
+    0.53
+   ],
+   [
+    -37.83,
+    -44.34,
+    0.57
+   ],
+   [
+    -35.1,
+    -44.74,
+    0.7
+   ],
+   [
+    -32.36,
+    -45.13,
+    0.69
+   ],
+   [
+    -29.98,
+    -45.41,
+    0.77
+   ],
+   [
+    -27.6,
+    -45.69,
+    0.81
+   ],
+   [
+    -24.92,
+    -45.95,
+    0.87
+   ],
+   [
+    -22.24,
+    -46.21,
+    0.91
+   ],
+   [
+    -19.92,
+    -46.39,
+    0.94
+   ],
+   [
+    -17.6,
+    -46.56,
+    0.96
+   ],
+   [
+    -15.28,
+    -46.68,
+    0.9
+   ],
+   [
+    -12.95,
+    -46.81,
+    0.94
+   ],
+   [
+    -9.33,
+    -46.93,
+    0.6
+   ],
+   [
+    -6.67,
+    -46.97,
+    0.44
+   ],
+   [
+    -4.01,
+    -47.02,
+    0.48
+   ],
+   [
+    -1.87,
+    -47.01,
+    0.39
+   ],
+   [
+    0.27,
+    -46.99,
+    0.47
+   ],
+   [
+    2.86,
+    -46.93,
+    0.52
+   ],
+   [
+    4.89,
+    -46.85,
+    0.63
+   ],
+   [
+    6.91,
+    -46.77,
+    0.79
+   ],
+   [
+    8.93,
+    -46.69,
+    0.94
+   ],
+   [
+    11.11,
+    -46.56,
+    0.97
+   ],
+   [
+    13.3,
+    -46.42,
+    1.08
+   ],
+   [
+    15.07,
+    -46.27,
+    1.13
+   ],
+   [
+    17.25,
+    -46.06,
+    1.03
+   ],
+   [
+    19.44,
+    -45.86,
+    1.09
+   ],
+   [
+    21.63,
+    -45.65,
+    1.11
+   ],
+   [
+    25.6,
+    -45.18,
+    1.11
+   ],
+   [
+    27.27,
+    -44.94,
+    0.98
+   ],
+   [
+    29.37,
+    -44.63,
+    0.93
+   ],
+   [
+    31.47,
+    -44.32,
+    0.97
+   ],
+   [
+    33.56,
+    -44.01,
+    1.0
+   ],
+   [
+    35.56,
+    -43.66,
+    0.94
+   ],
+   [
+    37.56,
+    -43.31,
+    0.89
+   ],
+   [
+    39.49,
+    -42.94,
+    0.88
+   ],
+   [
+    41.51,
+    -42.52,
+    0.92
+   ],
+   [
+    43.53,
+    -42.11,
+    0.87
+   ],
+   [
+    45.55,
+    -41.69,
+    0.94
+   ],
+   [
+    47.55,
+    -41.23,
+    1.05
+   ],
+   [
+    49.55,
+    -40.77,
+    0.98
+   ],
+   [
+    51.72,
+    -40.23,
+    1.0
+   ],
+   [
+    53.66,
+    -39.72,
+    1.03
+   ],
+   [
+    55.59,
+    -39.21,
+    1.06
+   ],
+   [
+    57.53,
+    -38.69,
+    1.04
+   ],
+   [
+    59.52,
+    -38.12,
+    1.01
+   ],
+   [
+    61.51,
+    -37.54,
+    1.01
+   ],
+   [
+    63.95,
+    -36.79,
+    1.03
+   ],
+   [
+    66.0,
+    -36.12,
+    0.95
+   ],
+   [
+    68.05,
+    -35.45,
+    1.03
+   ],
+   [
+    70.1,
+    -34.78,
+    1.02
+   ],
+   [
+    72.41,
+    -33.96,
+    1.01
+   ],
+   [
+    74.71,
+    -33.14,
+    0.98
+   ],
+   [
+    76.99,
+    -32.27,
+    0.97
+   ],
+   [
+    79.28,
+    -31.4,
+    0.93
+   ],
+   [
+    82.32,
+    -30.17,
+    1.03
+   ],
+   [
+    83.43,
+    -29.7,
+    1.02
+   ],
+   [
+    85.36,
+    -28.87,
+    1.15
+   ],
+   [
+    87.28,
+    -28.05,
+    1.01
+   ],
+   [
+    89.21,
+    -27.23,
+    1.08
+   ],
+   [
+    91.82,
+    -26.02,
+    1.41
+   ],
+   [
+    94.42,
+    -24.81,
+    1.38
+   ],
+   [
+    97.0,
+    -23.53,
+    1.28
+   ],
+   [
+    99.57,
+    -22.25,
+    1.26
+   ],
+   [
+    102.11,
+    -20.91,
+    1.37
+   ],
+   [
+    104.65,
+    -19.57,
+    1.28
+   ],
+   [
+    106.69,
+    -18.43,
+    1.4
+   ],
+   [
+    108.73,
+    -17.29,
+    1.37
+   ],
+   [
+    111.02,
+    -15.94,
+    1.49
+   ],
+   [
+    113.31,
+    -14.6,
+    1.55
+   ],
+   [
+    115.26,
+    -13.39,
+    1.57
+   ],
+   [
+    117.2,
+    -12.17,
+    1.46
+   ],
+   [
+    119.14,
+    -10.96,
+    1.36
+   ],
+   [
+    120.95,
+    -9.75,
+    1.27
+   ],
+   [
+    122.77,
+    -8.55,
+    1.09
+   ],
+   [
+    124.59,
+    -7.34,
+    0.86
+   ],
+   [
+    126.69,
+    -5.86,
+    0.69
+   ],
+   [
+    128.79,
+    -4.38,
+    0.65
+   ],
+   [
+    130.86,
+    -2.85,
+    0.55
+   ],
+   [
+    132.93,
+    -1.32,
+    0.57
+   ],
+   [
+    135.76,
+    0.87,
+    0.56
+   ],
+   [
+    137.49,
+    2.26,
+    1.03
+   ],
+   [
+    139.23,
+    3.66,
+    1.42
+   ],
+   [
+    140.96,
+    5.05,
+    1.58
+   ],
+   [
+    142.91,
+    6.71,
+    1.61
+   ],
+   [
+    144.86,
+    8.36,
+    1.59
+   ],
+   [
+    146.76,
+    10.07,
+    1.62
+   ],
+   [
+    148.66,
+    11.78,
+    1.55
+   ],
+   [
+    150.57,
+    13.49,
+    1.37
+   ],
+   [
+    152.47,
+    15.19,
+    1.02
+   ],
+   [
+    154.27,
+    16.81,
+    0.91
+   ],
+   [
+    156.08,
+    18.43,
+    0.91
+   ],
+   [
+    157.64,
+    19.87,
+    0.81
+   ],
+   [
+    159.21,
+    21.3,
+    0.87
+   ],
+   [
+    160.78,
+    22.74,
+    0.74
+   ],
+   [
+    162.34,
+    24.17,
+    0.62
+   ],
+   [
+    163.91,
+    25.61,
+    0.45
+   ],
+   [
+    165.48,
+    27.04,
+    0.36
+   ],
+   [
+    167.04,
+    28.48,
+    0.43
+   ],
+   [
+    169.75,
+    31.29,
+    0.67
+   ],
+   [
+    172.36,
+    34.2,
+    0.68
+   ],
+   [
+    174.84,
+    37.15,
+    1.07
+   ],
+   [
+    177.27,
+    40.27,
+    1.27
+   ],
+   [
+    179.56,
+    43.43,
+    1.14
+   ],
+   [
+    177.3,
+    43.43,
+    1.07
+   ],
+   [
+    175.04,
+    43.43,
+    0.91
+   ],
+   [
+    172.78,
+    43.43,
+    0.77
+   ],
+   [
+    170.52,
+    43.43,
+    0.68
+   ],
+   [
+    168.26,
+    43.43,
+    0.63
+   ],
+   [
+    166.18,
+    43.43,
+    0.62
+   ],
+   [
+    164.1,
+    43.44,
+    0.57
+   ],
+   [
+    162.01,
+    43.44,
+    0.55
+   ],
+   [
+    159.93,
+    43.44,
+    0.56
+   ],
+   [
+    158.13,
+    41.51,
+    0.51
+   ],
+   [
+    156.33,
+    39.57,
+    0.72
+   ],
+   [
+    154.27,
+    37.36,
+    0.75
+   ],
+   [
+    152.6,
+    35.84,
+    0.83
+   ],
+   [
+    150.92,
+    34.33,
+    0.94
+   ],
+   [
+    149.24,
+    32.82,
+    1.17
+   ],
+   [
+    147.37,
+    31.16,
+    1.63
+   ],
+   [
+    145.5,
+    29.49,
+    1.97
+   ],
+   [
+    143.63,
+    27.83,
+    2.05
+   ],
+   [
+    141.76,
+    26.16,
+    2.06
+   ],
+   [
+    139.89,
+    24.5,
+    2.05
+   ],
+   [
+    138.02,
+    22.83,
+    2.07
+   ],
+   [
+    135.96,
+    21.0,
+    1.97
+   ],
+   [
+    133.9,
+    19.17,
+    1.77
+   ],
+   [
+    131.05,
+    16.64,
+    1.46
+   ],
+   [
+    129.11,
+    15.17,
+    1.26
+   ],
+   [
+    127.17,
+    13.7,
+    0.97
+   ],
+   [
+    125.34,
+    12.31,
+    0.72
+   ],
+   [
+    123.51,
+    10.93,
+    0.73
+   ],
+   [
+    121.44,
+    9.36,
+    0.69
+   ],
+   [
+    119.37,
+    7.79,
+    0.66
+   ],
+   [
+    117.75,
+    6.57,
+    0.69
+   ],
+   [
+    116.13,
+    5.35,
+    0.69
+   ],
+   [
+    113.1,
+    3.43,
+    0.68
+   ],
+   [
+    111.18,
+    2.21,
+    0.58
+   ],
+   [
+    109.27,
+    1.0,
+    0.57
+   ],
+   [
+    107.51,
+    -0.11,
+    0.56
+   ],
+   [
+    105.76,
+    -1.22,
+    0.58
+   ],
+   [
+    104.01,
+    -2.33,
+    0.62
+   ],
+   [
+    102.25,
+    -3.44,
+    0.61
+   ],
+   [
+    99.56,
+    -4.86,
+    0.62
+   ],
+   [
+    96.96,
+    -6.23,
+    0.61
+   ],
+   [
+    94.36,
+    -7.61,
+    0.64
+   ],
+   [
+    92.12,
+    -8.79,
+    0.72
+   ],
+   [
+    89.88,
+    -9.97,
+    0.71
+   ],
+   [
+    87.64,
+    -11.15,
+    0.67
+   ],
+   [
+    85.08,
+    -12.23,
+    0.66
+   ],
+   [
+    82.53,
+    -13.32,
+    0.64
+   ],
+   [
+    79.21,
+    -14.72,
+    0.67
+   ],
+   [
+    76.59,
+    -15.83,
+    0.66
+   ],
+   [
+    74.61,
+    -16.66,
+    0.64
+   ],
+   [
+    72.13,
+    -17.71,
+    0.64
+   ],
+   [
+    69.65,
+    -18.76,
+    0.66
+   ],
+   [
+    66.9,
+    -19.65,
+    0.63
+   ],
+   [
+    64.15,
+    -20.54,
+    0.67
+   ],
+   [
+    61.16,
+    -21.51,
+    0.65
+   ],
+   [
+    59.1,
+    -22.17,
+    0.67
+   ],
+   [
+    57.04,
+    -22.84,
+    0.67
+   ],
+   [
+    54.47,
+    -23.61,
+    0.7
+   ],
+   [
+    51.91,
+    -24.37,
+    0.74
+   ],
+   [
+    48.87,
+    -25.07,
+    0.7
+   ],
+   [
+    46.84,
+    -25.54,
+    0.7
+   ],
+   [
+    44.82,
+    -26.0,
+    0.72
+   ],
+   [
+    42.25,
+    -26.59,
+    0.73
+   ],
+   [
+    39.68,
+    -27.19,
+    0.75
+   ],
+   [
+    36.72,
+    -27.87,
+    0.76
+   ],
+   [
+    34.68,
+    -28.25,
+    0.78
+   ],
+   [
+    32.64,
+    -28.62,
+    0.67
+   ],
+   [
+    30.05,
+    -28.98,
+    0.78
+   ],
+   [
+    27.47,
+    -29.33,
+    0.71
+   ],
+   [
+    24.6,
+    -29.72,
+    0.68
+   ],
+   [
+    20.69,
+    -30.26,
+    0.66
+   ],
+   [
+    17.97,
+    -30.6,
+    0.65
+   ],
+   [
+    15.25,
+    -30.93,
+    0.63
+   ],
+   [
+    12.61,
+    -31.05,
+    1.28
+   ],
+   [
+    10.53,
+    -31.14,
+    1.66
+   ],
+   [
+    8.45,
+    -31.24,
+    1.8
+   ],
+   [
+    5.75,
+    -31.36,
+    1.64
+   ],
+   [
+    3.05,
+    -31.48,
+    1.2
+   ],
+   [
+    1.42,
+    -31.55,
+    0.9
+   ],
+   [
+    0.06,
+    -31.61,
+    0.67
+   ],
+   [
+    -3.72,
+    -31.78,
+    0.58
+   ],
+   [
+    -6.43,
+    -31.66,
+    0.78
+   ],
+   [
+    -9.14,
+    -31.54,
+    0.91
+   ],
+   [
+    -13.03,
+    -31.37,
+    0.95
+   ],
+   [
+    -15.35,
+    -31.26,
+    0.92
+   ],
+   [
+    -17.67,
+    -31.16,
+    0.96
+   ],
+   [
+    -21.18,
+    -31.01,
+    1.01
+   ],
+   [
+    -23.26,
+    -30.73,
+    1.04
+   ],
+   [
+    -25.34,
+    -30.45,
+    1.08
+   ],
+   [
+    -27.41,
+    -30.18,
+    1.13
+   ],
+   [
+    -29.86,
+    -29.85,
+    1.18
+   ],
+   [
+    -32.31,
+    -29.52,
+    1.28
+   ],
+   [
+    -35.02,
+    -29.16,
+    1.26
+   ],
+   [
+    -37.73,
+    -28.8,
+    1.29
+   ],
+   [
+    -40.42,
+    -28.38,
+    1.23
+   ],
+   [
+    -43.12,
+    -27.96,
+    1.14
+   ],
+   [
+    -45.79,
+    -27.4,
+    1.11
+   ],
+   [
+    -48.47,
+    -26.85,
+    1.09
+   ],
+   [
+    -51.13,
+    -26.23,
+    1.01
+   ],
+   [
+    -53.79,
+    -25.6,
+    0.95
+   ],
+   [
+    -56.43,
+    -24.91,
+    0.89
+   ],
+   [
+    -59.07,
+    -24.22,
+    0.86
+   ],
+   [
+    -61.7,
+    -23.46,
+    0.84
+   ],
+   [
+    -64.32,
+    -22.7,
+    0.76
+   ],
+   [
+    -66.8,
+    -21.92,
+    0.71
+   ],
+   [
+    -69.27,
+    -21.13,
+    0.65
+   ],
+   [
+    -71.73,
+    -20.28,
+    0.62
+   ],
+   [
+    -74.19,
+    -19.43,
+    0.66
+   ],
+   [
+    -76.62,
+    -18.53,
+    0.63
+   ],
+   [
+    -79.06,
+    -17.62,
+    0.59
+   ],
+   [
+    -81.47,
+    -16.65,
+    0.52
+   ],
+   [
+    -83.88,
+    -15.69,
+    0.46
+   ],
+   [
+    -86.54,
+    -14.54,
+    0.6
+   ],
+   [
+    -89.21,
+    -13.39,
+    0.63
+   ],
+   [
+    -91.3,
+    -12.41,
+    0.67
+   ],
+   [
+    -93.4,
+    -11.44,
+    0.55
+   ],
+   [
+    -94.46,
+    -10.94,
+    0.5
+   ],
+   [
+    -97.06,
+    -9.65,
+    0.38
+   ],
+   [
+    -99.65,
+    -8.35,
+    0.4
+   ],
+   [
+    -102.03,
+    -7.09,
+    0.42
+   ],
+   [
+    -104.41,
+    -5.82,
+    0.36
+   ],
+   [
+    -104.85,
+    -5.57,
+    0.36
+   ],
+   [
+    -106.98,
+    -4.37,
+    0.3
+   ],
+   [
+    -109.11,
+    -3.16,
+    0.2
+   ],
+   [
+    -111.42,
+    -1.78,
+    0.15
+   ],
+   [
+    -113.73,
+    -0.39,
+    0.24
+   ],
+   [
+    -116.01,
+    1.06,
+    0.28
+   ],
+   [
+    -118.28,
+    2.5,
+    0.26
+   ],
+   [
+    -120.44,
+    3.95,
+    0.27
+   ],
+   [
+    -122.6,
+    5.4,
+    0.28
+   ],
+   [
+    -124.72,
+    6.91,
+    0.21
+   ],
+   [
+    -126.85,
+    8.41,
+    0.14
+   ],
+   [
+    -128.93,
+    9.97,
+    0.06
+   ],
+   [
+    -131.02,
+    11.52,
+    0.16
+   ],
+   [
+    -133.06,
+    13.13,
+    0.01
+   ],
+   [
+    -135.11,
+    14.73,
+    0.03
+   ],
+   [
+    -137.13,
+    16.41,
+    -0.08
+   ],
+   [
+    -139.16,
+    18.08,
+    -0.13
+   ],
+   [
+    -141.14,
+    19.8,
+    -0.25
+   ],
+   [
+    -143.13,
+    21.53,
+    -0.28
+   ],
+   [
+    -145.07,
+    23.3,
+    -0.3
+   ],
+   [
+    -147.01,
+    25.07,
+    -0.32
+   ],
+   [
+    -148.9,
+    26.89,
+    -0.4
+   ],
+   [
+    -150.79,
+    28.71,
+    -0.51
+   ],
+   [
+    -152.64,
+    30.58,
+    -0.51
+   ],
+   [
+    -154.49,
+    32.45,
+    -0.47
+   ],
+   [
+    -156.31,
+    34.33,
+    -0.49
+   ],
+   [
+    -158.13,
+    36.22,
+    -0.46
+   ],
+   [
+    -159.96,
+    38.11,
+    -0.44
+   ],
+   [
+    -159.98,
+    38.13,
+    -0.44
+   ],
+   [
+    -161.58,
+    39.79,
+    -0.57
+   ],
+   [
+    -163.19,
+    41.46,
+    -0.55
+   ],
+   [
+    -164.8,
+    43.13,
+    -0.52
+   ],
+   [
+    -166.41,
+    44.8,
+    -0.53
+   ],
+   [
+    -166.41,
+    44.8,
+    -0.53
+   ]
+  ]
+ ],
+ "sun": {
+  "spring": {
+   "azimuth": 194.54,
+   "elevation": 41.53
+  },
+  "summer": {
+   "azimuth": 206.13,
+   "elevation": 63.91
+  },
+  "fall": {
+   "azimuth": 199.32,
+   "elevation": 40.76
+  },
+  "winter": {
+   "azimuth": 206.51,
+   "elevation": 14.56
+  }
+ },
+ "year": 2026,
+ "seasons": [
+  "spring",
+  "summer",
+  "fall",
+  "winter"
+ ],
+ "staticFaces": {
+  "Buildings": 5782,
+  "Cedar": 6,
+  "Context": 36190,
+  "Gravel": 414,
+  "Occluders": 4105,
+  "Rock000_river_boulder": 535,
+  "Rock001_river_boulder": 535,
+  "Stones": 336
+ },
+ "sizes": {
+  "forms/Form06_tuft_0_accent.glb": 1904,
+  "forms/Form06_tuft_0_leaf0.glb": 1140,
+  "forms/Form06_tuft_0_leaf1.glb": 1580,
+  "forms/Form06_tuft_0_leaf2.glb": 1580,
+  "forms/Form06_tuft_0_leaf3.glb": 1364,
+  "forms/Form07_tuft_1_accent.glb": 1904,
+  "forms/Form07_tuft_1_leaf0.glb": 1252,
+  "forms/Form07_tuft_1_leaf1.glb": 1360,
+  "forms/Form07_tuft_1_leaf2.glb": 1900,
+  "forms/Form07_tuft_1_leaf3.glb": 1140,
+  "forms/Form08_tuft_2_accent.glb": 1904,
+  "forms/Form08_tuft_2_leaf0.glb": 1472,
+  "forms/Form08_tuft_2_leaf1.glb": 1364,
+  "forms/Form08_tuft_2_leaf2.glb": 1252,
+  "forms/Form08_tuft_2_leaf3.glb": 1580,
+  "forms/Form09_mat_0_leaf0.glb": 1880,
+  "forms/Form09_mat_0_leaf1.glb": 1140,
+  "forms/Form09_mat_0_leaf2.glb": 1360,
+  "forms/Form09_mat_0_leaf3.glb": 1900,
+  "forms/Form10_mat_1_leaf0.glb": 1684,
+  "forms/Form10_mat_1_leaf1.glb": 1576,
+  "forms/Form10_mat_1_leaf2.glb": 1684,
+  "forms/Form10_mat_1_leaf3.glb": 1360,
+  "forms/Form11_mat_2_leaf0.glb": 1576,
+  "forms/Form11_mat_2_leaf1.glb": 1576,
+  "forms/Form11_mat_2_leaf2.glb": 1572,
+  "forms/Form11_mat_2_leaf3.glb": 1572,
+  "forms/Form12_flower_0_accent.glb": 2124,
+  "forms/Form12_flower_0_leaf0.glb": 1144,
+  "forms/Form12_flower_0_leaf1.glb": 1368,
+  "forms/Form12_flower_0_leaf2.glb": 1472,
+  "forms/Form12_flower_0_leaf3.glb": 1256,
+  "forms/Form13_flower_1_accent.glb": 2124,
+  "forms/Form13_flower_1_leaf0.glb": 1252,
+  "forms/Form13_flower_1_leaf1.glb": 1144,
+  "forms/Form13_flower_1_leaf2.glb": 1472,
+  "forms/Form13_flower_1_leaf3.glb": 1368,
+  "forms/Form14_flower_2_accent.glb": 2124,
+  "forms/Form14_flower_2_leaf0.glb": 1252,
+  "forms/Form14_flower_2_leaf1.glb": 1472,
+  "forms/Form14_flower_2_leaf2.glb": 1364,
+  "forms/Form14_flower_2_leaf3.glb": 1148,
+  "forms/S2S_s3d_bearberry_accent.glb": 4296,
+  "forms/S2S_s3d_bearberry_leaf0.glb": 2776,
+  "forms/S2S_s3d_bearberry_leaf1.glb": 3756,
+  "forms/S2S_s3d_bearberry_leaf2.glb": 3644,
+  "forms/S2S_s3d_bearberry_leaf3.glb": 2668,
+  "forms/S2S_s3d_bearberry_wood.glb": 5740,
+  "forms/S2S_s3d_black_currant_accent.glb": 4304,
+  "forms/S2S_s3d_black_currant_leaf0.glb": 3000,
+  "forms/S2S_s3d_black_currant_leaf1.glb": 3112,
+  "forms/S2S_s3d_black_currant_leaf2.glb": 3216,
+  "forms/S2S_s3d_black_currant_leaf3.glb": 3544,
+  "forms/S2S_s3d_black_currant_wood.glb": 5744,
+  "forms/S2S_s3d_camas_accent.glb": 4288,
+  "forms/S2S_s3d_camas_leaf0.glb": 3852,
+  "forms/S2S_s3d_camas_leaf1.glb": 2988,
+  "forms/S2S_s3d_camas_leaf2.glb": 3088,
+  "forms/S2S_s3d_camas_leaf3.glb": 2880,
+  "forms/S2S_s3d_camas_wood.glb": 5732,
+  "forms/S2S_s3d_cedar_accent.glb": 4288,
+  "forms/S2S_s3d_cedar_leaf0.glb": 3308,
+  "forms/S2S_s3d_cedar_leaf1.glb": 3748,
+  "forms/S2S_s3d_cedar_leaf2.glb": 3420,
+  "forms/S2S_s3d_cedar_leaf3.glb": 2336,
+  "forms/S2S_s3d_cedar_wood.glb": 5712,
+  "forms/S2S_s3d_creeping_oxalis_accent.glb": 4308,
+  "forms/S2S_s3d_creeping_oxalis_leaf0.glb": 4304,
+  "forms/S2S_s3d_creeping_oxalis_leaf1.glb": 2572,
+  "forms/S2S_s3d_creeping_oxalis_leaf2.glb": 1920,
+  "forms/S2S_s3d_creeping_oxalis_leaf3.glb": 4088,
+  "forms/S2S_s3d_deer_fern_accent.glb": 4296,
+  "forms/S2S_s3d_deer_fern_leaf0.glb": 3208,
+  "forms/S2S_s3d_deer_fern_leaf1.glb": 3644,
+  "forms/S2S_s3d_deer_fern_leaf2.glb": 2884,
+  "forms/S2S_s3d_deer_fern_leaf3.glb": 3100,
+  "forms/S2S_s3d_douglas_fir_accent.glb": 4300,
+  "forms/S2S_s3d_douglas_fir_leaf0.glb": 3540,
+  "forms/S2S_s3d_douglas_fir_leaf1.glb": 3104,
+  "forms/S2S_s3d_douglas_fir_leaf2.glb": 3104,
+  "forms/S2S_s3d_douglas_fir_leaf3.glb": 3108,
+  "forms/S2S_s3d_douglas_fir_wood.glb": 5668,
+  "forms/S2S_s3d_holly_fern_accent.glb": 4300,
+  "forms/S2S_s3d_holly_fern_leaf0.glb": 3644,
+  "forms/S2S_s3d_holly_fern_leaf1.glb": 2560,
+  "forms/S2S_s3d_holly_fern_leaf2.glb": 3428,
+  "forms/S2S_s3d_holly_fern_leaf3.glb": 3208,
+  "forms/S2S_s3d_holly_fern_wood.glb": 5748,
+  "forms/S2S_s3d_huckleberry_accent.glb": 4300,
+  "forms/S2S_s3d_huckleberry_leaf0.glb": 3108,
+  "forms/S2S_s3d_huckleberry_leaf1.glb": 2564,
+  "forms/S2S_s3d_huckleberry_leaf2.glb": 2996,
+  "forms/S2S_s3d_huckleberry_leaf3.glb": 4192,
+  "forms/S2S_s3d_huckleberry_wood.glb": 5740,
+  "forms/S2S_s3d_japanese_maple_accent.glb": 4308,
+  "forms/S2S_s3d_japanese_maple_leaf0.glb": 3332,
+  "forms/S2S_s3d_japanese_maple_leaf1.glb": 3548,
+  "forms/S2S_s3d_japanese_maple_leaf2.glb": 3220,
+  "forms/S2S_s3d_japanese_maple_leaf3.glb": 2784,
+  "forms/S2S_s3d_japanese_maple_wood.glb": 5752,
+  "forms/S2S_s3d_oregon_grape_accent.glb": 4304,
+  "forms/S2S_s3d_oregon_grape_leaf0.glb": 2780,
+  "forms/S2S_s3d_oregon_grape_leaf1.glb": 4084,
+  "forms/S2S_s3d_oregon_grape_leaf2.glb": 3108,
+  "forms/S2S_s3d_oregon_grape_leaf3.glb": 2892,
+  "forms/S2S_s3d_oregon_grape_wood.glb": 5724,
+  "forms/S2S_s3d_paper_birch_accent.glb": 4300,
+  "forms/S2S_s3d_paper_birch_leaf0.glb": 4084,
+  "forms/S2S_s3d_paper_birch_leaf1.glb": 3324,
+  "forms/S2S_s3d_paper_birch_leaf2.glb": 2780,
+  "forms/S2S_s3d_paper_birch_leaf3.glb": 2672,
+  "forms/S2S_s3d_paper_birch_wood.glb": 5744,
+  "forms/S2S_s3d_red_maple_accent.glb": 4296,
+  "forms/S2S_s3d_red_maple_leaf0.glb": 2776,
+  "forms/S2S_s3d_red_maple_leaf1.glb": 3536,
+  "forms/S2S_s3d_red_maple_leaf2.glb": 3096,
+  "forms/S2S_s3d_red_maple_leaf3.glb": 3428,
+  "forms/S2S_s3d_red_maple_wood.glb": 5744,
+  "forms/S2S_s3d_rhododendron_accent.glb": 4304,
+  "forms/S2S_s3d_rhododendron_leaf0.glb": 4080,
+  "forms/S2S_s3d_rhododendron_leaf1.glb": 3104,
+  "forms/S2S_s3d_rhododendron_leaf2.glb": 2672,
+  "forms/S2S_s3d_rhododendron_leaf3.glb": 2996,
+  "forms/S2S_s3d_rhododendron_wood.glb": 5724,
+  "forms/S2S_s3d_salal_accent.glb": 4288,
+  "forms/S2S_s3d_salal_leaf0.glb": 3088,
+  "forms/S2S_s3d_salal_leaf1.glb": 3312,
+  "forms/S2S_s3d_salal_leaf2.glb": 3312,
+  "forms/S2S_s3d_salal_leaf3.glb": 3096,
+  "forms/S2S_s3d_salal_wood.glb": 5732,
+  "forms/S2S_s3d_sedge_clump_accent.glb": 4304,
+  "forms/S2S_s3d_sedge_clump_leaf0.glb": 2884,
+  "forms/S2S_s3d_sedge_clump_leaf1.glb": 3104,
+  "forms/S2S_s3d_sedge_clump_leaf2.glb": 3428,
+  "forms/S2S_s3d_sedge_clump_leaf3.glb": 3432,
+  "forms/S2S_s3d_sedge_clump_wood.glb": 5744,
+  "ground.bin": 3713888,
+  "plants.bin": 972920,
+  "scene.glb": 1492956
+ },
+ "totalBytes": 6598020,
+ "budgetBytes": 10000000
+}

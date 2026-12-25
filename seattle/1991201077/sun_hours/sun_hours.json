@@ -1,0 +1,107 @@
+{
+  "crs": "EPSG:2926",
+  "bounds": [
+    1268217.6079166667,
+    229195.73583333334,
+    1268983.6824999999,
+    229768.24125
+  ],
+  "corners_lonlat": [
+    [
+      -122.34259142425122,
+      47.61833016069641
+    ],
+    [
+      -122.34263694797757,
+      47.619899376305675
+    ],
+    [
+      -122.33953126465892,
+      47.61994052088215
+    ],
+    [
+      -122.33948583455864,
+      47.61837130403358
+    ]
+  ],
+  "width": 467,
+  "height": 349,
+  "pixel_m": 0.49999999999999994,
+  "units": "hours/day",
+  "vmin": 0,
+  "vmax": 15,
+  "colour_stops": [
+    [
+      0.0,
+      [
+        33,
+        30,
+        92
+      ]
+    ],
+    [
+      0.25,
+      [
+        59,
+        82,
+        139
+      ]
+    ],
+    [
+      0.5,
+      [
+        33,
+        145,
+        140
+      ]
+    ],
+    [
+      0.75,
+      [
+        94,
+        201,
+        98
+      ]
+    ],
+    [
+      1.0,
+      [
+        253,
+        231,
+        37
+      ]
+    ]
+  ],
+  "year": "2026",
+  "images": {
+    "annual": "sun_hours_annual.png",
+    "1": "sun_hours_m01.png",
+    "2": "sun_hours_m02.png",
+    "3": "sun_hours_m03.png",
+    "4": "sun_hours_m04.png",
+    "5": "sun_hours_m05.png",
+    "6": "sun_hours_m06.png",
+    "7": "sun_hours_m07.png",
+    "8": "sun_hours_m08.png",
+    "9": "sun_hours_m09.png",
+    "10": "sun_hours_m10.png",
+    "11": "sun_hours_m11.png",
+    "12": "sun_hours_m12.png"
+  },
+  "rasters": {
+    "annual": "sun_hours_annual.tif",
+    "1": "sun_hours_m01.tif",
+    "2": "sun_hours_m02.tif",
+    "3": "sun_hours_m03.tif",
+    "4": "sun_hours_m04.tif",
+    "5": "sun_hours_m05.tif",
+    "6": "sun_hours_m06.tif",
+    "7": "sun_hours_m07.tif",
+    "8": "sun_hours_m08.tif",
+    "9": "sun_hours_m09.tif",
+    "10": "sun_hours_m10.tif",
+    "11": "sun_hours_m11.tif",
+    "12": "sun_hours_m12.tif"
+  },
+  "missing_masks": []
+}

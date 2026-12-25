@@ -1,0 +1,1089 @@
+{
+ "version": 1,
+ "site": {
+  "pin": "5247800655",
+  "address": "219 2ND AVE S, Seattle, WA, 98104",
+  "style": "pnw_woodland"
+ },
+ "origin": {
+  "lon": -122.33196619527358,
+  "lat": 47.60021391150605,
+  "crs": "EPSG:2926",
+  "x": 1270705.2997916667,
+  "y": 222539.7452083333
+ },
+ "frame": {
+  "rotationDeg": 1.1158,
+  "z0": 8.281,
+  "note": "metres east, north, up of origin; scene grid turned by rotationDeg (ccw), z - z0"
+ },
+ "scene": "scene.glb",
+ "groundColour": [
+  58,
+  69,
+  40,
+  255
+ ],
+ "plants": {
+  "file": "plants.bin",
+  "count": 574,
+  "years": [
+   0,
+   3,
+   10
+  ],
+  "arrays": {
+   "position": {
+    "offset": 0,
+    "type": "f32",
+    "size": 3
+   },
+   "yaw": {
+    "offset": 6888,
+    "type": "f32",
+    "size": 1
+   },
+   "spread": {
+    "offset": 9184,
+    "type": "f32",
+    "size": 3
+   },
+   "height": {
+    "offset": 16072,
+    "type": "f32",
+    "size": 3
+   },
+   "look": {
+    "offset": 22960,
+    "type": "u16",
+    "size": 1
+   },
+   "tint": {
+    "offset": 24108,
+    "type": "u8",
+    "size": 1
+   }
+  },
+  "looks": [
+   {
+    "color": [
+     [
+      53,
+      90,
+      58
+     ],
+     [
+      47,
+      82,
+      54
+     ],
+     [
+      46,
+      79,
+      53
+     ],
+     [
+      43,
+      74,
+      51
+     ]
+    ],
+    "accent": [
+     [
+      95,
+      138,
+      74
+     ],
+     [
+      47,
+      82,
+      54
+     ],
+     [
+      46,
+      79,
+      53
+     ],
+     [
+      43,
+      74,
+      51
+     ]
+    ],
+    "foliage": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "heightFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "color": [
+     [
+      76,
+      122,
+      62
+     ],
+     [
+      63,
+      108,
+      56
+     ],
+     [
+      64,
+      106,
+      55
+     ],
+     [
+      61,
+      100,
+      53
+     ]
+    ],
+    "accent": [
+     [
+      76,
+      122,
+      62
+     ],
+     [
+      63,
+      108,
+      56
+     ],
+     [
+      64,
+      106,
+      55
+     ],
+     [
+      61,
+      100,
+      53
+     ]
+    ],
+    "foliage": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "heightFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "color": [
+     [
+      79,
+      122,
+      64
+     ],
+     [
+      69,
+      111,
+      60
+     ],
+     [
+      70,
+      108,
+      59
+     ],
+     [
+      68,
+      104,
+      58
+     ]
+    ],
+    "accent": [
+     [
+      239,
+      216,
+      214
+     ],
+     [
+      69,
+      111,
+      60
+     ],
+     [
+      43,
+      44,
+      64
+     ],
+     [
+      68,
+      104,
+      58
+     ]
+    ],
+    "foliage": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "heightFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "color": [
+     [
+      122,
+      168,
+      82
+     ],
+     [
+      106,
+      156,
+      74
+     ],
+     [
+      104,
+      150,
+      70
+     ],
+     [
+      94,
+      138,
+      68
+     ]
+    ],
+    "accent": [
+     [
+      240,
+      230,
+      234
+     ],
+     [
+      106,
+      156,
+      74
+     ],
+     [
+      104,
+      150,
+      70
+     ],
+     [
+      94,
+      138,
+      68
+     ]
+    ],
+    "foliage": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "heightFactor": [
+     1.0,
+     1.0,
+     1.0,
+     0.9
+    ]
+   },
+   {
+    "color": [
+     [
+      126,
+      160,
+      90
+     ],
+     [
+      79,
+      122,
+      68
+     ],
+     [
+      86,
+      122,
+      68
+     ],
+     [
+      75,
+      110,
+      64
+     ]
+    ],
+    "accent": [
+     [
+      126,
+      160,
+      90
+     ],
+     [
+      79,
+      122,
+      68
+     ],
+     [
+      86,
+      122,
+      68
+     ],
+     [
+      75,
+      110,
+      64
+     ]
+    ],
+    "foliage": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "heightFactor": [
+     0.8,
+     1.0,
+     1.0,
+     0.9
+    ]
+   },
+   {
+    "color": [
+     [
+      157,
+      184,
+      106
+     ],
+     [
+      94,
+      125,
+      69
+     ],
+     [
+      201,
+      138,
+      60
+     ],
+     [
+      125,
+      112,
+      100
+     ]
+    ],
+    "accent": [
+     [
+      157,
+      184,
+      106
+     ],
+     [
+      94,
+      125,
+      69
+     ],
+     [
+      201,
+      138,
+      60
+     ],
+     [
+      125,
+      112,
+      100
+     ]
+    ],
+    "foliage": [
+     0.75,
+     1.0,
+     0.7,
+     0.04
+    ],
+    "heightFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "bark": [
+   94,
+   82,
+   72
+  ],
+  "slots": [
+   {
+    "slot": 9,
+    "form": "mat",
+    "pieces": {
+     "leaf0": {
+      "file": "forms/Form09_mat_0_leaf0.glb",
+      "faces": 8
+     },
+     "leaf1": {
+      "file": "forms/Form09_mat_0_leaf1.glb",
+      "faces": 1
+     },
+     "leaf2": {
+      "file": "forms/Form09_mat_0_leaf2.glb",
+      "faces": 3
+     },
+     "leaf3": {
+      "file": "forms/Form09_mat_0_leaf3.glb",
+      "faces": 8
+     }
+    },
+    "start": 0,
+    "count": 36
+   },
+   {
+    "slot": 10,
+    "form": "mat",
+    "pieces": {
+     "leaf0": {
+      "file": "forms/Form10_mat_1_leaf0.glb",
+      "faces": 6
+     },
+     "leaf1": {
+      "file": "forms/Form10_mat_1_leaf1.glb",
+      "faces": 5
+     },
+     "leaf2": {
+      "file": "forms/Form10_mat_1_leaf2.glb",
+      "faces": 6
+     },
+     "leaf3": {
+      "file": "forms/Form10_mat_1_leaf3.glb",
+      "faces": 3
+     }
+    },
+    "start": 36,
+    "count": 38
+   },
+   {
+    "slot": 11,
+    "form": "mat",
+    "pieces": {
+     "leaf0": {
+      "file": "forms/Form11_mat_2_leaf0.glb",
+      "faces": 5
+     },
+     "leaf1": {
+      "file": "forms/Form11_mat_2_leaf1.glb",
+      "faces": 5
+     },
+     "leaf2": {
+      "file": "forms/Form11_mat_2_leaf2.glb",
+      "faces": 5
+     },
+     "leaf3": {
+      "file": "forms/Form11_mat_2_leaf3.glb",
+      "faces": 5
+     }
+    },
+    "start": 74,
+    "count": 25
+   },
+   {
+    "slot": 24,
+    "form": "s3d",
+    "pieces": {
+     "wood": {
+      "file": "forms/S2S_s3d_cedar_wood.glb",
+      "faces": 60
+     },
+     "leaf0": {
+      "file": "forms/S2S_s3d_cedar_leaf0.glb",
+      "faces": 21
+     },
+     "leaf1": {
+      "file": "forms/S2S_s3d_cedar_leaf1.glb",
+      "faces": 25
+     },
+     "leaf2": {
+      "file": "forms/S2S_s3d_cedar_leaf2.glb",
+      "faces": 22
+     },
+     "leaf3": {
+      "file": "forms/S2S_s3d_cedar_leaf3.glb",
+      "faces": 12
+     },
+     "accent": {
+      "file": "forms/S2S_s3d_cedar_accent.glb",
+      "faces": 30
+     }
+    },
+    "start": 99,
+    "count": 75
+   },
+   {
+    "slot": 25,
+    "form": "s3d_creeping",
+    "pieces": {
+     "leaf0": {
+      "file": "forms/S2S_s3d_creeping_oxalis_leaf0.glb",
+      "faces": 30
+     },
+     "leaf1": {
+      "file": "forms/S2S_s3d_creeping_oxalis_leaf1.glb",
+      "faces": 14
+     },
+     "leaf2": {
+      "file": "forms/S2S_s3d_creeping_oxalis_leaf2.glb",
+      "faces": 8
+     },
+     "leaf3": {
+      "file": "forms/S2S_s3d_creeping_oxalis_leaf3.glb",
+      "faces": 28
+     },
+     "accent": {
+      "file": "forms/S2S_s3d_creeping_oxalis_accent.glb",
+      "faces": 30
+     }
+    },
+    "start": 174,
+    "count": 91
+   },
+   {
+    "slot": 26,
+    "form": "s3d_douglas",
+    "pieces": {
+     "wood": {
+      "file": "forms/S2S_s3d_douglas_fir_wood.glb",
+      "faces": 59
+     },
+     "leaf0": {
+      "file": "forms/S2S_s3d_douglas_fir_leaf0.glb",
+      "faces": 23
+     },
+     "leaf1": {
+      "file": "forms/S2S_s3d_douglas_fir_leaf1.glb",
+      "faces": 19
+     },
+     "leaf2": {
+      "file": "forms/S2S_s3d_douglas_fir_leaf2.glb",
+      "faces": 19
+     },
+     "leaf3": {
+      "file": "forms/S2S_s3d_douglas_fir_leaf3.glb",
+      "faces": 19
+     },
+     "accent": {
+      "file": "forms/S2S_s3d_douglas_fir_accent.glb",
+      "faces": 30
+     }
+    },
+    "start": 265,
+    "count": 148
+   },
+   {
+    "slot": 27,
+    "form": "s3d_holly",
+    "pieces": {
+     "wood": {
+      "file": "forms/S2S_s3d_holly_fern_wood.glb",
+      "faces": 60
+     },
+     "leaf0": {
+      "file": "forms/S2S_s3d_holly_fern_leaf0.glb",
+      "faces": 24
+     },
+     "leaf1": {
+      "file": "forms/S2S_s3d_holly_fern_leaf1.glb",
+      "faces": 14
+     },
+     "leaf2": {
+      "file": "forms/S2S_s3d_holly_fern_leaf2.glb",
+      "faces": 22
+     },
+     "leaf3": {
+      "file": "forms/S2S_s3d_holly_fern_leaf3.glb",
+      "faces": 20
+     },
+     "accent": {
+      "file": "forms/S2S_s3d_holly_fern_accent.glb",
+      "faces": 30
+     }
+    },
+    "start": 413,
+    "count": 46
+   },
+   {
+    "slot": 28,
+    "form": "s3d_paper",
+    "pieces": {
+     "wood": {
+      "file": "forms/S2S_s3d_paper_birch_wood.glb",
+      "faces": 60
+     },
+     "leaf0": {
+      "file": "forms/S2S_s3d_paper_birch_leaf0.glb",
+      "faces": 28
+     },
+     "leaf1": {
+      "file": "forms/S2S_s3d_paper_birch_leaf1.glb",
+      "faces": 21
+     },
+     "leaf2": {
+      "file": "forms/S2S_s3d_paper_birch_leaf2.glb",
+      "faces": 16
+     },
+     "leaf3": {
+      "file": "forms/S2S_s3d_paper_birch_leaf3.glb",
+      "faces": 15
+     },
+     "accent": {
+      "file": "forms/S2S_s3d_paper_birch_accent.glb",
+      "faces": 30
+     }
+    },
+    "start": 459,
+    "count": 25
+   },
+   {
+    "slot": 29,
+    "form": "s3d_red",
+    "pieces": {
+     "wood": {
+      "file": "forms/S2S_s3d_red_maple_wood.glb",
+      "faces": 60
+     },
+     "leaf0": {
+      "file": "forms/S2S_s3d_red_maple_leaf0.glb",
+      "faces": 16
+     },
+     "leaf1": {
+      "file": "forms/S2S_s3d_red_maple_leaf1.glb",
+      "faces": 23
+     },
+     "leaf2": {
+      "file": "forms/S2S_s3d_red_maple_leaf2.glb",
+      "faces": 19
+     },
+     "leaf3": {
+      "file": "forms/S2S_s3d_red_maple_leaf3.glb",
+      "faces": 22
+     },
+     "accent": {
+      "file": "forms/S2S_s3d_red_maple_accent.glb",
+      "faces": 30
+     }
+    },
+    "start": 484,
+    "count": 53
+   },
+   {
+    "slot": 30,
+    "form": "s3d",
+    "pieces": {
+     "wood": {
+      "file": "forms/S2S_s3d_salal_wood.glb",
+      "faces": 60
+     },
+     "leaf0": {
+      "file": "forms/S2S_s3d_salal_leaf0.glb",
+      "faces": 19
+     },
+     "leaf1": {
+      "file": "forms/S2S_s3d_salal_leaf1.glb",
+      "faces": 21
+     },
+     "leaf2": {
+      "file": "forms/S2S_s3d_salal_leaf2.glb",
+      "faces": 21
+     },
+     "leaf3": {
+      "file": "forms/S2S_s3d_salal_leaf3.glb",
+      "faces": 19
+     },
+     "accent": {
+      "file": "forms/S2S_s3d_salal_accent.glb",
+      "faces": 30
+     }
+    },
+    "start": 537,
+    "count": 37
+   }
+  ]
+ },
+ "ground": {
+  "file": "ground.bin",
+  "vertices": 7440,
+  "triangles": 14536,
+  "arrays": {
+   "position": {
+    "offset": 0,
+    "type": "f32",
+    "size": 3
+   },
+   "normal": {
+    "offset": 89280,
+    "type": "f32",
+    "size": 3
+   },
+   "texCoord": {
+    "offset": 178560,
+    "type": "f32",
+    "size": 2
+   },
+   "indices": {
+    "offset": 238080,
+    "type": "u32",
+    "size": 1
+   }
+  },
+  "draped": true
+ },
+ "parcel": [
+  [
+   [
+    14.66,
+    9.73,
+    1.18
+   ],
+   [
+    12.55,
+    9.74,
+    1.13
+   ],
+   [
+    10.44,
+    9.75,
+    0.98
+   ],
+   [
+    8.33,
+    9.75,
+    0.93
+   ],
+   [
+    6.21,
+    9.76,
+    0.83
+   ],
+   [
+    4.1,
+    9.76,
+    0.72
+   ],
+   [
+    1.99,
+    9.77,
+    0.46
+   ],
+   [
+    -0.12,
+    9.78,
+    0.47
+   ],
+   [
+    -2.24,
+    9.78,
+    0.45
+   ],
+   [
+    -4.35,
+    9.79,
+    0.44
+   ],
+   [
+    -6.46,
+    9.8,
+    0.43
+   ],
+   [
+    -8.57,
+    9.8,
+    0.51
+   ],
+   [
+    -10.69,
+    9.81,
+    0.59
+   ],
+   [
+    -12.8,
+    9.82,
+    0.63
+   ],
+   [
+    -14.91,
+    9.82,
+    0.66
+   ],
+   [
+    -17.02,
+    9.83,
+    0.64
+   ],
+   [
+    -17.03,
+    7.8,
+    0.61
+   ],
+   [
+    -17.03,
+    5.77,
+    0.57
+   ],
+   [
+    -17.04,
+    3.74,
+    0.56
+   ],
+   [
+    -17.04,
+    1.7,
+    0.56
+   ],
+   [
+    -17.05,
+    -0.33,
+    0.52
+   ],
+   [
+    -17.05,
+    -2.36,
+    0.51
+   ],
+   [
+    -17.06,
+    -4.39,
+    0.52
+   ],
+   [
+    -17.06,
+    -6.42,
+    0.51
+   ],
+   [
+    -17.07,
+    -8.45,
+    0.5
+   ],
+   [
+    -14.96,
+    -8.46,
+    0.62
+   ],
+   [
+    -12.84,
+    -8.46,
+    0.73
+   ],
+   [
+    -10.73,
+    -8.47,
+    0.72
+   ],
+   [
+    -8.62,
+    -8.48,
+    0.76
+   ],
+   [
+    -6.51,
+    -8.48,
+    0.76
+   ],
+   [
+    -4.39,
+    -8.49,
+    0.79
+   ],
+   [
+    -2.28,
+    -8.5,
+    0.75
+   ],
+   [
+    -0.17,
+    -8.5,
+    0.75
+   ],
+   [
+    1.94,
+    -8.51,
+    0.78
+   ],
+   [
+    4.06,
+    -8.52,
+    0.79
+   ],
+   [
+    6.17,
+    -8.53,
+    0.82
+   ],
+   [
+    8.28,
+    -8.53,
+    0.82
+   ],
+   [
+    10.39,
+    -8.54,
+    0.86
+   ],
+   [
+    12.51,
+    -8.55,
+    1.03
+   ],
+   [
+    14.62,
+    -8.55,
+    1.23
+   ],
+   [
+    14.62,
+    -6.52,
+    1.18
+   ],
+   [
+    14.63,
+    -4.49,
+    1.25
+   ],
+   [
+    14.63,
+    -2.46,
+    1.28
+   ],
+   [
+    14.64,
+    -0.43,
+    1.25
+   ],
+   [
+    14.64,
+    1.61,
+    1.22
+   ],
+   [
+    14.65,
+    3.64,
+    1.19
+   ],
+   [
+    14.65,
+    5.67,
+    1.32
+   ],
+   [
+    14.66,
+    7.7,
+    1.24
+   ],
+   [
+    14.66,
+    9.73,
+    1.18
+   ],
+   [
+    14.66,
+    9.73,
+    1.18
+   ]
+  ]
+ ],
+ "sun": {
+  "spring": {
+   "azimuth": 194.56,
+   "elevation": 41.58
+  },
+  "summer": {
+   "azimuth": 206.18,
+   "elevation": 63.95
+  },
+  "fall": {
+   "azimuth": 199.34,
+   "elevation": 40.8
+  },
+  "winter": {
+   "azimuth": 206.52,
+   "elevation": 14.6
+  }
+ },
+ "year": 2026,
+ "seasons": [
+  "spring",
+  "summer",
+  "fall",
+  "winter"
+ ],
+ "staticFaces": {
+  "Buildings": 3768,
+  "Context": 22971,
+  "Occluders": 7731
+ },
+ "sizes": {
+  "forms/Form09_mat_0_leaf0.glb": 1880,
+  "forms/Form09_mat_0_leaf1.glb": 1140,
+  "forms/Form09_mat_0_leaf2.glb": 1360,
+  "forms/Form09_mat_0_leaf3.glb": 1900,
+  "forms/Form10_mat_1_leaf0.glb": 1684,
+  "forms/Form10_mat_1_leaf1.glb": 1576,
+  "forms/Form10_mat_1_leaf2.glb": 1684,
+  "forms/Form10_mat_1_leaf3.glb": 1360,
+  "forms/Form11_mat_2_leaf0.glb": 1576,
+  "forms/Form11_mat_2_leaf1.glb": 1576,
+  "forms/Form11_mat_2_leaf2.glb": 1572,
+  "forms/Form11_mat_2_leaf3.glb": 1572,
+  "forms/S2S_s3d_cedar_accent.glb": 4288,
+  "forms/S2S_s3d_cedar_leaf0.glb": 3308,
+  "forms/S2S_s3d_cedar_leaf1.glb": 3748,
+  "forms/S2S_s3d_cedar_leaf2.glb": 3420,
+  "forms/S2S_s3d_cedar_leaf3.glb": 2336,
+  "forms/S2S_s3d_cedar_wood.glb": 5712,
+  "forms/S2S_s3d_creeping_oxalis_accent.glb": 4308,
+  "forms/S2S_s3d_creeping_oxalis_leaf0.glb": 4304,
+  "forms/S2S_s3d_creeping_oxalis_leaf1.glb": 2572,
+  "forms/S2S_s3d_creeping_oxalis_leaf2.glb": 1920,
+  "forms/S2S_s3d_creeping_oxalis_leaf3.glb": 4088,
+  "forms/S2S_s3d_douglas_fir_accent.glb": 4300,
+  "forms/S2S_s3d_douglas_fir_leaf0.glb": 3540,
+  "forms/S2S_s3d_douglas_fir_leaf1.glb": 3104,
+  "forms/S2S_s3d_douglas_fir_leaf2.glb": 3104,
+  "forms/S2S_s3d_douglas_fir_leaf3.glb": 3108,
+  "forms/S2S_s3d_douglas_fir_wood.glb": 5668,
+  "forms/S2S_s3d_holly_fern_accent.glb": 4300,
+  "forms/S2S_s3d_holly_fern_leaf0.glb": 3644,
+  "forms/S2S_s3d_holly_fern_leaf1.glb": 2560,
+  "forms/S2S_s3d_holly_fern_leaf2.glb": 3428,
+  "forms/S2S_s3d_holly_fern_leaf3.glb": 3208,
+  "forms/S2S_s3d_holly_fern_wood.glb": 5748,
+  "forms/S2S_s3d_paper_birch_accent.glb": 4300,
+  "forms/S2S_s3d_paper_birch_leaf0.glb": 4084,
+  "forms/S2S_s3d_paper_birch_leaf1.glb": 3324,
+  "forms/S2S_s3d_paper_birch_leaf2.glb": 2780,
+  "forms/S2S_s3d_paper_birch_leaf3.glb": 2672,
+  "forms/S2S_s3d_paper_birch_wood.glb": 5744,
+  "forms/S2S_s3d_red_maple_accent.glb": 4296,
+  "forms/S2S_s3d_red_maple_leaf0.glb": 2776,
+  "forms/S2S_s3d_red_maple_leaf1.glb": 3536,
+  "forms/S2S_s3d_red_maple_leaf2.glb": 3096,
+  "forms/S2S_s3d_red_maple_leaf3.glb": 3428,
+  "forms/S2S_s3d_red_maple_wood.glb": 5744,
+  "forms/S2S_s3d_salal_accent.glb": 4288,
+  "forms/S2S_s3d_salal_leaf0.glb": 3088,
+  "forms/S2S_s3d_salal_leaf1.glb": 3312,
+  "forms/S2S_s3d_salal_leaf2.glb": 3312,
+  "forms/S2S_s3d_salal_leaf3.glb": 3096,
+  "forms/S2S_s3d_salal_wood.glb": 5732,
+  "ground.bin": 412512,
+  "plants.bin": 24684,
+  "scene.glb": 1141588
+ },
+ "totalBytes": 1751988,
+ "budgetBytes": 10000000
+}

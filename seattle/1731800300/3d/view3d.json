@@ -1,0 +1,2752 @@
+{
+ "version": 1,
+ "site": {
+  "pin": "1731800300",
+  "address": "211 W HIGHLAND DR, Seattle, WA, 98119",
+  "style": "pnw_woodland"
+ },
+ "origin": {
+  "lon": -122.35988184107534,
+  "lat": 47.62915217334015,
+  "crs": "EPSG:2926",
+  "x": 1264028.8039583333,
+  "y": 233228.70020833332
+ },
+ "frame": {
+  "rotationDeg": 1.1365,
+  "z0": 88.709,
+  "note": "metres east, north, up of origin; scene grid turned by rotationDeg (ccw), z - z0"
+ },
+ "scene": "scene.glb",
+ "groundColour": [
+  58,
+  69,
+  40,
+  255
+ ],
+ "plants": {
+  "file": "plants.bin",
+  "count": 27009,
+  "years": [
+   0,
+   3,
+   10
+  ],
+  "arrays": {
+   "position": {
+    "offset": 0,
+    "type": "f32",
+    "size": 3
+   },
+   "yaw": {
+    "offset": 324108,
+    "type": "f32",
+    "size": 1
+   },
+   "spread": {
+    "offset": 432144,
+    "type": "f32",
+    "size": 3
+   },
+   "height": {
+    "offset": 756252,
+    "type": "f32",
+    "size": 3
+   },
+   "look": {
+    "offset": 1080360,
+    "type": "u16",
+    "size": 1
+   },
+   "tint": {
+    "offset": 1134380,
+    "type": "u8",
+    "size": 1
+   }
+  },
+  "looks": [
+   {
+    "color": [
+     [
+      53,
+      90,
+      58
+     ],
+     [
+      47,
+      82,
+      54
+     ],
+     [
+      46,
+      79,
+      53
+     ],
+     [
+      43,
+      74,
+      51
+     ]
+    ],
+    "accent": [
+     [
+      95,
+      138,
+      74
+     ],
+     [
+      47,
+      82,
+      54
+     ],
+     [
+      46,
+      79,
+      53
+     ],
+     [
+      43,
+      74,
+      51
+     ]
+    ],
+    "foliage": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "heightFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "color": [
+     [
+      61,
+      95,
+      58
+     ],
+     [
+      59,
+      92,
+      56
+     ],
+     [
+      59,
+      90,
+      55
+     ],
+     [
+      57,
+      86,
+      52
+     ]
+    ],
+    "accent": [
+     [
+      217,
+      102,
+      142
+     ],
+     [
+      59,
+      92,
+      56
+     ],
+     [
+      59,
+      90,
+      55
+     ],
+     [
+      57,
+      86,
+      52
+     ]
+    ],
+    "foliage": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "heightFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "color": [
+     [
+      74,
+      110,
+      61
+     ],
+     [
+      63,
+      101,
+      56
+     ],
+     [
+      74,
+      94,
+      54
+     ],
+     [
+      106,
+      82,
+      54
+     ]
+    ],
+    "accent": [
+     [
+      232,
+      196,
+      60
+     ],
+     [
+      63,
+      101,
+      56
+     ],
+     [
+      54,
+      64,
+      106
+     ],
+     [
+      122,
+      58,
+      48
+     ]
+    ],
+    "foliage": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "heightFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "color": [
+     [
+      76,
+      110,
+      60
+     ],
+     [
+      63,
+      98,
+      55
+     ],
+     [
+      67,
+      96,
+      58
+     ],
+     [
+      69,
+      96,
+      59
+     ]
+    ],
+    "accent": [
+     [
+      232,
+      201,
+      201
+     ],
+     [
+      63,
+      98,
+      55
+     ],
+     [
+      44,
+      43,
+      62
+     ],
+     [
+      106,
+      59,
+      56
+     ]
+    ],
+    "foliage": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "heightFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "color": [
+     [
+      76,
+      122,
+      62
+     ],
+     [
+      63,
+      108,
+      56
+     ],
+     [
+      64,
+      106,
+      55
+     ],
+     [
+      61,
+      100,
+      53
+     ]
+    ],
+    "accent": [
+     [
+      76,
+      122,
+      62
+     ],
+     [
+      63,
+      108,
+      56
+     ],
+     [
+      64,
+      106,
+      55
+     ],
+     [
+      61,
+      100,
+      53
+     ]
+    ],
+    "foliage": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "heightFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "color": [
+     [
+      79,
+      111,
+      60
+     ],
+     [
+      71,
+      104,
+      58
+     ],
+     [
+      74,
+      102,
+      57
+     ],
+     [
+      90,
+      90,
+      56
+     ]
+    ],
+    "accent": [
+     [
+      239,
+      217,
+      220
+     ],
+     [
+      71,
+      104,
+      58
+     ],
+     [
+      184,
+      53,
+      47
+     ],
+     [
+      168,
+      52,
+      46
+     ]
+    ],
+    "foliage": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "heightFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "color": [
+     [
+      79,
+      122,
+      64
+     ],
+     [
+      69,
+      111,
+      60
+     ],
+     [
+      70,
+      108,
+      59
+     ],
+     [
+      68,
+      104,
+      58
+     ]
+    ],
+    "accent": [
+     [
+      239,
+      216,
+      214
+     ],
+     [
+      69,
+      111,
+      60
+     ],
+     [
+      43,
+      44,
+      64
+     ],
+     [
+      68,
+      104,
+      58
+     ]
+    ],
+    "foliage": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "heightFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "color": [
+     [
+      122,
+      168,
+      82
+     ],
+     [
+      106,
+      156,
+      74
+     ],
+     [
+      104,
+      150,
+      70
+     ],
+     [
+      94,
+      138,
+      68
+     ]
+    ],
+    "accent": [
+     [
+      240,
+      230,
+      234
+     ],
+     [
+      106,
+      156,
+      74
+     ],
+     [
+      104,
+      150,
+      70
+     ],
+     [
+      94,
+      138,
+      68
+     ]
+    ],
+    "foliage": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "heightFactor": [
+     1.0,
+     1.0,
+     1.0,
+     0.9
+    ]
+   },
+   {
+    "color": [
+     [
+      126,
+      160,
+      90
+     ],
+     [
+      79,
+      122,
+      68
+     ],
+     [
+      86,
+      122,
+      68
+     ],
+     [
+      75,
+      110,
+      64
+     ]
+    ],
+    "accent": [
+     [
+      126,
+      160,
+      90
+     ],
+     [
+      79,
+      122,
+      68
+     ],
+     [
+      86,
+      122,
+      68
+     ],
+     [
+      75,
+      110,
+      64
+     ]
+    ],
+    "foliage": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "heightFactor": [
+     0.8,
+     1.0,
+     1.0,
+     0.9
+    ]
+   },
+   {
+    "color": [
+     [
+      126,
+      161,
+      82
+     ],
+     [
+      94,
+      138,
+      68
+     ],
+     [
+      185,
+      147,
+      62
+     ],
+     [
+      110,
+      94,
+      80
+     ]
+    ],
+    "accent": [
+     [
+      210,
+      72,
+      106
+     ],
+     [
+      94,
+      138,
+      68
+     ],
+     [
+      47,
+      52,
+      82
+     ],
+     [
+      110,
+      94,
+      80
+     ]
+    ],
+    "foliage": [
+     1.0,
+     1.0,
+     0.8,
+     0.12
+    ],
+    "heightFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "color": [
+     [
+      127,
+      162,
+      82
+     ],
+     [
+      95,
+      140,
+      66
+     ],
+     [
+      110,
+      138,
+      66
+     ],
+     [
+      100,
+      128,
+      63
+     ]
+    ],
+    "accent": [
+     [
+      138,
+      168,
+      90
+     ],
+     [
+      122,
+      154,
+      80
+     ],
+     [
+      143,
+      148,
+      80
+     ],
+     [
+      125,
+      128,
+      72
+     ]
+    ],
+    "foliage": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "heightFactor": [
+     0.85,
+     1.0,
+     1.0,
+     0.9
+    ]
+   },
+   {
+    "color": [
+     [
+      134,
+      168,
+      90
+     ],
+     [
+      77,
+      122,
+      64
+     ],
+     [
+      79,
+      118,
+      64
+     ],
+     [
+      74,
+      111,
+      60
+     ]
+    ],
+    "accent": [
+     [
+      134,
+      168,
+      90
+     ],
+     [
+      77,
+      122,
+      64
+     ],
+     [
+      79,
+      118,
+      64
+     ],
+     [
+      74,
+      111,
+      60
+     ]
+    ],
+    "foliage": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "heightFactor": [
+     0.8,
+     1.0,
+     1.0,
+     0.9
+    ]
+   },
+   {
+    "color": [
+     [
+      142,
+      172,
+      96
+     ],
+     [
+      122,
+      152,
+      86
+     ],
+     [
+      160,
+      140,
+      82
+     ],
+     [
+      162,
+      144,
+      111
+     ]
+    ],
+    "accent": [
+     [
+      142,
+      172,
+      96
+     ],
+     [
+      220,
+      168,
+      66
+     ],
+     [
+      185,
+      119,
+      47
+     ],
+     [
+      74,
+      62,
+      54
+     ]
+    ],
+    "foliage": [
+     0.9,
+     1.0,
+     1.0,
+     0.6
+    ],
+    "heightFactor": [
+     0.5,
+     1.0,
+     0.95,
+     0.4
+    ]
+   },
+   {
+    "color": [
+     [
+      143,
+      174,
+      98
+     ],
+     [
+      124,
+      154,
+      88
+     ],
+     [
+      154,
+      143,
+      90
+     ],
+     [
+      160,
+      143,
+      114
+     ]
+    ],
+    "accent": [
+     [
+      143,
+      174,
+      98
+     ],
+     [
+      139,
+      112,
+      179
+     ],
+     [
+      94,
+      74,
+      82
+     ],
+     [
+      79,
+      67,
+      64
+     ]
+    ],
+    "foliage": [
+     0.9,
+     1.0,
+     1.0,
+     0.6
+    ],
+    "heightFactor": [
+     0.5,
+     1.0,
+     0.95,
+     0.4
+    ]
+   },
+   {
+    "color": [
+     [
+      152,
+      180,
+      108
+     ],
+     [
+      143,
+      168,
+      101
+     ],
+     [
+      181,
+      154,
+      90
+     ],
+     [
+      199,
+      176,
+      138
+     ]
+    ],
+    "accent": [
+     [
+      152,
+      180,
+      108
+     ],
+     [
+      200,
+      195,
+      154
+     ],
+     [
+      205,
+      182,
+      128
+     ],
+     [
+      199,
+      176,
+      138
+     ]
+    ],
+    "foliage": [
+     0.9,
+     1.0,
+     1.0,
+     0.7
+    ],
+    "heightFactor": [
+     0.7,
+     1.0,
+     1.0,
+     0.45
+    ]
+   },
+   {
+    "color": [
+     [
+      157,
+      184,
+      106
+     ],
+     [
+      94,
+      125,
+      69
+     ],
+     [
+      201,
+      138,
+      60
+     ],
+     [
+      125,
+      112,
+      100
+     ]
+    ],
+    "accent": [
+     [
+      157,
+      184,
+      106
+     ],
+     [
+      94,
+      125,
+      69
+     ],
+     [
+      201,
+      138,
+      60
+     ],
+     [
+      125,
+      112,
+      100
+     ]
+    ],
+    "foliage": [
+     0.75,
+     1.0,
+     0.7,
+     0.04
+    ],
+    "heightFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "color": [
+     [
+      179,
+      199,
+      124
+     ],
+     [
+      111,
+      144,
+      80
+     ],
+     [
+      196,
+      85,
+      58
+     ],
+     [
+      125,
+      110,
+      98
+     ]
+    ],
+    "accent": [
+     [
+      239,
+      230,
+      220
+     ],
+     [
+      111,
+      144,
+      80
+     ],
+     [
+      196,
+      85,
+      58
+     ],
+     [
+      125,
+      110,
+      98
+     ]
+    ],
+    "foliage": [
+     0.85,
+     1.0,
+     0.75,
+     0.03
+    ],
+    "heightFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "bark": [
+   94,
+   82,
+   72
+  ],
+  "slots": [
+   {
+    "slot": 6,
+    "form": "tuft",
+    "pieces": {
+     "leaf0": {
+      "file": "forms/Form06_tuft_0_leaf0.glb",
+      "faces": 1
+     },
+     "leaf1": {
+      "file": "forms/Form06_tuft_0_leaf1.glb",
+      "faces": 5
+     },
+     "leaf2": {
+      "file": "forms/Form06_tuft_0_leaf2.glb",
+      "faces": 5
+     },
+     "leaf3": {
+      "file": "forms/Form06_tuft_0_leaf3.glb",
+      "faces": 3
+     },
+     "accent": {
+      "file": "forms/Form06_tuft_0_accent.glb",
+      "faces": 8
+     }
+    },
+    "start": 0,
+    "count": 2377
+   },
+   {
+    "slot": 7,
+    "form": "tuft",
+    "pieces": {
+     "leaf0": {
+      "file": "forms/Form07_tuft_1_leaf0.glb",
+      "faces": 2
+     },
+     "leaf1": {
+      "file": "forms/Form07_tuft_1_leaf1.glb",
+      "faces": 3
+     },
+     "leaf2": {
+      "file": "forms/Form07_tuft_1_leaf2.glb",
+      "faces": 8
+     },
+     "leaf3": {
+      "file": "forms/Form07_tuft_1_leaf3.glb",
+      "faces": 1
+     },
+     "accent": {
+      "file": "forms/Form07_tuft_1_accent.glb",
+      "faces": 8
+     }
+    },
+    "start": 2377,
+    "count": 2416
+   },
+   {
+    "slot": 8,
+    "form": "tuft",
+    "pieces": {
+     "leaf0": {
+      "file": "forms/Form08_tuft_2_leaf0.glb",
+      "faces": 4
+     },
+     "leaf1": {
+      "file": "forms/Form08_tuft_2_leaf1.glb",
+      "faces": 3
+     },
+     "leaf2": {
+      "file": "forms/Form08_tuft_2_leaf2.glb",
+      "faces": 2
+     },
+     "leaf3": {
+      "file": "forms/Form08_tuft_2_leaf3.glb",
+      "faces": 5
+     },
+     "accent": {
+      "file": "forms/Form08_tuft_2_accent.glb",
+      "faces": 8
+     }
+    },
+    "start": 4793,
+    "count": 2412
+   },
+   {
+    "slot": 9,
+    "form": "mat",
+    "pieces": {
+     "leaf0": {
+      "file": "forms/Form09_mat_0_leaf0.glb",
+      "faces": 8
+     },
+     "leaf1": {
+      "file": "forms/Form09_mat_0_leaf1.glb",
+      "faces": 1
+     },
+     "leaf2": {
+      "file": "forms/Form09_mat_0_leaf2.glb",
+      "faces": 3
+     },
+     "leaf3": {
+      "file": "forms/Form09_mat_0_leaf3.glb",
+      "faces": 8
+     }
+    },
+    "start": 7205,
+    "count": 111
+   },
+   {
+    "slot": 10,
+    "form": "mat",
+    "pieces": {
+     "leaf0": {
+      "file": "forms/Form10_mat_1_leaf0.glb",
+      "faces": 6
+     },
+     "leaf1": {
+      "file": "forms/Form10_mat_1_leaf1.glb",
+      "faces": 5
+     },
+     "leaf2": {
+      "file": "forms/Form10_mat_1_leaf2.glb",
+      "faces": 6
+     },
+     "leaf3": {
+      "file": "forms/Form10_mat_1_leaf3.glb",
+      "faces": 3
+     }
+    },
+    "start": 7316,
+    "count": 106
+   },
+   {
+    "slot": 11,
+    "form": "mat",
+    "pieces": {
+     "leaf0": {
+      "file": "forms/Form11_mat_2_leaf0.glb",
+      "faces": 5
+     },
+     "leaf1": {
+      "file": "forms/Form11_mat_2_leaf1.glb",
+      "faces": 5
+     },
+     "leaf2": {
+      "file": "forms/Form11_mat_2_leaf2.glb",
+      "faces": 5
+     },
+     "leaf3": {
+      "file": "forms/Form11_mat_2_leaf3.glb",
+      "faces": 5
+     }
+    },
+    "start": 7422,
+    "count": 114
+   },
+   {
+    "slot": 12,
+    "form": "flower",
+    "pieces": {
+     "leaf0": {
+      "file": "forms/Form12_flower_0_leaf0.glb",
+      "faces": 1
+     },
+     "leaf1": {
+      "file": "forms/Form12_flower_0_leaf1.glb",
+      "faces": 3
+     },
+     "leaf2": {
+      "file": "forms/Form12_flower_0_leaf2.glb",
+      "faces": 4
+     },
+     "leaf3": {
+      "file": "forms/Form12_flower_0_leaf3.glb",
+      "faces": 2
+     },
+     "accent": {
+      "file": "forms/Form12_flower_0_accent.glb",
+      "faces": 10
+     }
+    },
+    "start": 7536,
+    "count": 1651
+   },
+   {
+    "slot": 13,
+    "form": "flower",
+    "pieces": {
+     "leaf0": {
+      "file": "forms/Form13_flower_1_leaf0.glb",
+      "faces": 2
+     },
+     "leaf1": {
+      "file": "forms/Form13_flower_1_leaf1.glb",
+      "faces": 1
+     },
+     "leaf2": {
+      "file": "forms/Form13_flower_1_leaf2.glb",
+      "faces": 4
+     },
+     "leaf3": {
+      "file": "forms/Form13_flower_1_leaf3.glb",
+      "faces": 3
+     },
+     "accent": {
+      "file": "forms/Form13_flower_1_accent.glb",
+      "faces": 10
+     }
+    },
+    "start": 9187,
+    "count": 1688
+   },
+   {
+    "slot": 14,
+    "form": "flower",
+    "pieces": {
+     "leaf0": {
+      "file": "forms/Form14_flower_2_leaf0.glb",
+      "faces": 2
+     },
+     "leaf1": {
+      "file": "forms/Form14_flower_2_leaf1.glb",
+      "faces": 4
+     },
+     "leaf2": {
+      "file": "forms/Form14_flower_2_leaf2.glb",
+      "faces": 3
+     },
+     "leaf3": {
+      "file": "forms/Form14_flower_2_leaf3.glb",
+      "faces": 1
+     },
+     "accent": {
+      "file": "forms/Form14_flower_2_accent.glb",
+      "faces": 10
+     }
+    },
+    "start": 10875,
+    "count": 1727
+   },
+   {
+    "slot": 24,
+    "form": "s3d",
+    "pieces": {
+     "wood": {
+      "file": "forms/S2S_s3d_bearberry_wood.glb",
+      "faces": 60
+     },
+     "leaf0": {
+      "file": "forms/S2S_s3d_bearberry_leaf0.glb",
+      "faces": 16
+     },
+     "leaf1": {
+      "file": "forms/S2S_s3d_bearberry_leaf1.glb",
+      "faces": 25
+     },
+     "leaf2": {
+      "file": "forms/S2S_s3d_bearberry_leaf2.glb",
+      "faces": 24
+     },
+     "leaf3": {
+      "file": "forms/S2S_s3d_bearberry_leaf3.glb",
+      "faces": 15
+     },
+     "accent": {
+      "file": "forms/S2S_s3d_bearberry_accent.glb",
+      "faces": 30
+     }
+    },
+    "start": 12602,
+    "count": 3768
+   },
+   {
+    "slot": 25,
+    "form": "s3d_black",
+    "pieces": {
+     "wood": {
+      "file": "forms/S2S_s3d_black_currant_wood.glb",
+      "faces": 60
+     },
+     "leaf0": {
+      "file": "forms/S2S_s3d_black_currant_leaf0.glb",
+      "faces": 18
+     },
+     "leaf1": {
+      "file": "forms/S2S_s3d_black_currant_leaf1.glb",
+      "faces": 19
+     },
+     "leaf2": {
+      "file": "forms/S2S_s3d_black_currant_leaf2.glb",
+      "faces": 20
+     },
+     "leaf3": {
+      "file": "forms/S2S_s3d_black_currant_leaf3.glb",
+      "faces": 23
+     },
+     "accent": {
+      "file": "forms/S2S_s3d_black_currant_accent.glb",
+      "faces": 30
+     }
+    },
+    "start": 16370,
+    "count": 515
+   },
+   {
+    "slot": 26,
+    "form": "s3d",
+    "pieces": {
+     "wood": {
+      "file": "forms/S2S_s3d_camas_wood.glb",
+      "faces": 60
+     },
+     "leaf0": {
+      "file": "forms/S2S_s3d_camas_leaf0.glb",
+      "faces": 26
+     },
+     "leaf1": {
+      "file": "forms/S2S_s3d_camas_leaf1.glb",
+      "faces": 18
+     },
+     "leaf2": {
+      "file": "forms/S2S_s3d_camas_leaf2.glb",
+      "faces": 19
+     },
+     "leaf3": {
+      "file": "forms/S2S_s3d_camas_leaf3.glb",
+      "faces": 17
+     },
+     "accent": {
+      "file": "forms/S2S_s3d_camas_accent.glb",
+      "faces": 30
+     }
+    },
+    "start": 16885,
+    "count": 4768
+   },
+   {
+    "slot": 27,
+    "form": "s3d",
+    "pieces": {
+     "wood": {
+      "file": "forms/S2S_s3d_cedar_wood.glb",
+      "faces": 60
+     },
+     "leaf0": {
+      "file": "forms/S2S_s3d_cedar_leaf0.glb",
+      "faces": 21
+     },
+     "leaf1": {
+      "file": "forms/S2S_s3d_cedar_leaf1.glb",
+      "faces": 25
+     },
+     "leaf2": {
+      "file": "forms/S2S_s3d_cedar_leaf2.glb",
+      "faces": 22
+     },
+     "leaf3": {
+      "file": "forms/S2S_s3d_cedar_leaf3.glb",
+      "faces": 12
+     },
+     "accent": {
+      "file": "forms/S2S_s3d_cedar_accent.glb",
+      "faces": 30
+     }
+    },
+    "start": 21653,
+    "count": 151
+   },
+   {
+    "slot": 28,
+    "form": "s3d_creeping",
+    "pieces": {
+     "leaf0": {
+      "file": "forms/S2S_s3d_creeping_oxalis_leaf0.glb",
+      "faces": 30
+     },
+     "leaf1": {
+      "file": "forms/S2S_s3d_creeping_oxalis_leaf1.glb",
+      "faces": 14
+     },
+     "leaf2": {
+      "file": "forms/S2S_s3d_creeping_oxalis_leaf2.glb",
+      "faces": 8
+     },
+     "leaf3": {
+      "file": "forms/S2S_s3d_creeping_oxalis_leaf3.glb",
+      "faces": 28
+     },
+     "accent": {
+      "file": "forms/S2S_s3d_creeping_oxalis_accent.glb",
+      "faces": 30
+     }
+    },
+    "start": 21804,
+    "count": 282
+   },
+   {
+    "slot": 29,
+    "form": "s3d_deer",
+    "pieces": {
+     "leaf0": {
+      "file": "forms/S2S_s3d_deer_fern_leaf0.glb",
+      "faces": 20
+     },
+     "leaf1": {
+      "file": "forms/S2S_s3d_deer_fern_leaf1.glb",
+      "faces": 24
+     },
+     "leaf2": {
+      "file": "forms/S2S_s3d_deer_fern_leaf2.glb",
+      "faces": 17
+     },
+     "leaf3": {
+      "file": "forms/S2S_s3d_deer_fern_leaf3.glb",
+      "faces": 19
+     },
+     "accent": {
+      "file": "forms/S2S_s3d_deer_fern_accent.glb",
+      "faces": 30
+     }
+    },
+    "start": 22086,
+    "count": 270
+   },
+   {
+    "slot": 30,
+    "form": "s3d_douglas",
+    "pieces": {
+     "wood": {
+      "file": "forms/S2S_s3d_douglas_fir_wood.glb",
+      "faces": 59
+     },
+     "leaf0": {
+      "file": "forms/S2S_s3d_douglas_fir_leaf0.glb",
+      "faces": 23
+     },
+     "leaf1": {
+      "file": "forms/S2S_s3d_douglas_fir_leaf1.glb",
+      "faces": 19
+     },
+     "leaf2": {
+      "file": "forms/S2S_s3d_douglas_fir_leaf2.glb",
+      "faces": 19
+     },
+     "leaf3": {
+      "file": "forms/S2S_s3d_douglas_fir_leaf3.glb",
+      "faces": 19
+     },
+     "accent": {
+      "file": "forms/S2S_s3d_douglas_fir_accent.glb",
+      "faces": 30
+     }
+    },
+    "start": 22356,
+    "count": 337
+   },
+   {
+    "slot": 31,
+    "form": "s3d_holly",
+    "pieces": {
+     "wood": {
+      "file": "forms/S2S_s3d_holly_fern_wood.glb",
+      "faces": 60
+     },
+     "leaf0": {
+      "file": "forms/S2S_s3d_holly_fern_leaf0.glb",
+      "faces": 24
+     },
+     "leaf1": {
+      "file": "forms/S2S_s3d_holly_fern_leaf1.glb",
+      "faces": 14
+     },
+     "leaf2": {
+      "file": "forms/S2S_s3d_holly_fern_leaf2.glb",
+      "faces": 22
+     },
+     "leaf3": {
+      "file": "forms/S2S_s3d_holly_fern_leaf3.glb",
+      "faces": 20
+     },
+     "accent": {
+      "file": "forms/S2S_s3d_holly_fern_accent.glb",
+      "faces": 30
+     }
+    },
+    "start": 22693,
+    "count": 188
+   },
+   {
+    "slot": 32,
+    "form": "s3d",
+    "pieces": {
+     "wood": {
+      "file": "forms/S2S_s3d_huckleberry_wood.glb",
+      "faces": 60
+     },
+     "leaf0": {
+      "file": "forms/S2S_s3d_huckleberry_leaf0.glb",
+      "faces": 19
+     },
+     "leaf1": {
+      "file": "forms/S2S_s3d_huckleberry_leaf1.glb",
+      "faces": 14
+     },
+     "leaf2": {
+      "file": "forms/S2S_s3d_huckleberry_leaf2.glb",
+      "faces": 18
+     },
+     "leaf3": {
+      "file": "forms/S2S_s3d_huckleberry_leaf3.glb",
+      "faces": 29
+     },
+     "accent": {
+      "file": "forms/S2S_s3d_huckleberry_accent.glb",
+      "faces": 30
+     }
+    },
+    "start": 22881,
+    "count": 7
+   },
+   {
+    "slot": 33,
+    "form": "s3d_japanese",
+    "pieces": {
+     "wood": {
+      "file": "forms/S2S_s3d_japanese_maple_wood.glb",
+      "faces": 60
+     },
+     "leaf0": {
+      "file": "forms/S2S_s3d_japanese_maple_leaf0.glb",
+      "faces": 21
+     },
+     "leaf1": {
+      "file": "forms/S2S_s3d_japanese_maple_leaf1.glb",
+      "faces": 23
+     },
+     "leaf2": {
+      "file": "forms/S2S_s3d_japanese_maple_leaf2.glb",
+      "faces": 20
+     },
+     "leaf3": {
+      "file": "forms/S2S_s3d_japanese_maple_leaf3.glb",
+      "faces": 16
+     },
+     "accent": {
+      "file": "forms/S2S_s3d_japanese_maple_accent.glb",
+      "faces": 30
+     }
+    },
+    "start": 22888,
+    "count": 8
+   },
+   {
+    "slot": 34,
+    "form": "s3d_oregon",
+    "pieces": {
+     "wood": {
+      "file": "forms/S2S_s3d_oregon_grape_wood.glb",
+      "faces": 60
+     },
+     "leaf0": {
+      "file": "forms/S2S_s3d_oregon_grape_leaf0.glb",
+      "faces": 16
+     },
+     "leaf1": {
+      "file": "forms/S2S_s3d_oregon_grape_leaf1.glb",
+      "faces": 28
+     },
+     "leaf2": {
+      "file": "forms/S2S_s3d_oregon_grape_leaf2.glb",
+      "faces": 19
+     },
+     "leaf3": {
+      "file": "forms/S2S_s3d_oregon_grape_leaf3.glb",
+      "faces": 17
+     },
+     "accent": {
+      "file": "forms/S2S_s3d_oregon_grape_accent.glb",
+      "faces": 30
+     }
+    },
+    "start": 22896,
+    "count": 1839
+   },
+   {
+    "slot": 35,
+    "form": "s3d_paper",
+    "pieces": {
+     "wood": {
+      "file": "forms/S2S_s3d_paper_birch_wood.glb",
+      "faces": 60
+     },
+     "leaf0": {
+      "file": "forms/S2S_s3d_paper_birch_leaf0.glb",
+      "faces": 28
+     },
+     "leaf1": {
+      "file": "forms/S2S_s3d_paper_birch_leaf1.glb",
+      "faces": 21
+     },
+     "leaf2": {
+      "file": "forms/S2S_s3d_paper_birch_leaf2.glb",
+      "faces": 16
+     },
+     "leaf3": {
+      "file": "forms/S2S_s3d_paper_birch_leaf3.glb",
+      "faces": 15
+     },
+     "accent": {
+      "file": "forms/S2S_s3d_paper_birch_accent.glb",
+      "faces": 30
+     }
+    },
+    "start": 24735,
+    "count": 258
+   },
+   {
+    "slot": 36,
+    "form": "s3d_red",
+    "pieces": {
+     "wood": {
+      "file": "forms/S2S_s3d_red_maple_wood.glb",
+      "faces": 60
+     },
+     "leaf0": {
+      "file": "forms/S2S_s3d_red_maple_leaf0.glb",
+      "faces": 16
+     },
+     "leaf1": {
+      "file": "forms/S2S_s3d_red_maple_leaf1.glb",
+      "faces": 23
+     },
+     "leaf2": {
+      "file": "forms/S2S_s3d_red_maple_leaf2.glb",
+      "faces": 19
+     },
+     "leaf3": {
+      "file": "forms/S2S_s3d_red_maple_leaf3.glb",
+      "faces": 22
+     },
+     "accent": {
+      "file": "forms/S2S_s3d_red_maple_accent.glb",
+      "faces": 30
+     }
+    },
+    "start": 24993,
+    "count": 480
+   },
+   {
+    "slot": 37,
+    "form": "s3d",
+    "pieces": {
+     "wood": {
+      "file": "forms/S2S_s3d_rhododendron_wood.glb",
+      "faces": 60
+     },
+     "leaf0": {
+      "file": "forms/S2S_s3d_rhododendron_leaf0.glb",
+      "faces": 28
+     },
+     "leaf1": {
+      "file": "forms/S2S_s3d_rhododendron_leaf1.glb",
+      "faces": 19
+     },
+     "leaf2": {
+      "file": "forms/S2S_s3d_rhododendron_leaf2.glb",
+      "faces": 15
+     },
+     "leaf3": {
+      "file": "forms/S2S_s3d_rhododendron_leaf3.glb",
+      "faces": 18
+     },
+     "accent": {
+      "file": "forms/S2S_s3d_rhododendron_accent.glb",
+      "faces": 30
+     }
+    },
+    "start": 25473,
+    "count": 39
+   },
+   {
+    "slot": 38,
+    "form": "s3d",
+    "pieces": {
+     "wood": {
+      "file": "forms/S2S_s3d_salal_wood.glb",
+      "faces": 60
+     },
+     "leaf0": {
+      "file": "forms/S2S_s3d_salal_leaf0.glb",
+      "faces": 19
+     },
+     "leaf1": {
+      "file": "forms/S2S_s3d_salal_leaf1.glb",
+      "faces": 21
+     },
+     "leaf2": {
+      "file": "forms/S2S_s3d_salal_leaf2.glb",
+      "faces": 21
+     },
+     "leaf3": {
+      "file": "forms/S2S_s3d_salal_leaf3.glb",
+      "faces": 19
+     },
+     "accent": {
+      "file": "forms/S2S_s3d_salal_accent.glb",
+      "faces": 30
+     }
+    },
+    "start": 25512,
+    "count": 343
+   },
+   {
+    "slot": 39,
+    "form": "s3d_sedge",
+    "pieces": {
+     "wood": {
+      "file": "forms/S2S_s3d_sedge_clump_wood.glb",
+      "faces": 60
+     },
+     "leaf0": {
+      "file": "forms/S2S_s3d_sedge_clump_leaf0.glb",
+      "faces": 17
+     },
+     "leaf1": {
+      "file": "forms/S2S_s3d_sedge_clump_leaf1.glb",
+      "faces": 19
+     },
+     "leaf2": {
+      "file": "forms/S2S_s3d_sedge_clump_leaf2.glb",
+      "faces": 22
+     },
+     "leaf3": {
+      "file": "forms/S2S_s3d_sedge_clump_leaf3.glb",
+      "faces": 22
+     },
+     "accent": {
+      "file": "forms/S2S_s3d_sedge_clump_accent.glb",
+      "faces": 30
+     }
+    },
+    "start": 25855,
+    "count": 1154
+   }
+  ]
+ },
+ "ground": {
+  "file": "ground.bin",
+  "vertices": 19599,
+  "triangles": 38640,
+  "arrays": {
+   "position": {
+    "offset": 0,
+    "type": "f32",
+    "size": 3
+   },
+   "normal": {
+    "offset": 235188,
+    "type": "f32",
+    "size": 3
+   },
+   "texCoord": {
+    "offset": 470376,
+    "type": "f32",
+    "size": 2
+   },
+   "indices": {
+    "offset": 627168,
+    "type": "u32",
+    "size": 1
+   }
+  },
+  "draped": true
+ },
+ "parcel": [
+  [
+   [
+    -0.89,
+    38.54,
+    15.34
+   ],
+   [
+    -2.94,
+    38.55,
+    15.37
+   ],
+   [
+    -5.0,
+    38.56,
+    15.35
+   ],
+   [
+    -7.05,
+    38.57,
+    15.36
+   ],
+   [
+    -9.1,
+    38.58,
+    15.38
+   ],
+   [
+    -11.15,
+    38.59,
+    15.42
+   ],
+   [
+    -13.21,
+    38.6,
+    15.44
+   ],
+   [
+    -15.26,
+    38.61,
+    15.47
+   ],
+   [
+    -17.31,
+    38.62,
+    15.53
+   ],
+   [
+    -19.37,
+    38.63,
+    15.58
+   ],
+   [
+    -21.42,
+    38.64,
+    15.61
+   ],
+   [
+    -23.47,
+    38.65,
+    15.64
+   ],
+   [
+    -25.53,
+    38.66,
+    15.65
+   ],
+   [
+    -27.58,
+    38.67,
+    15.69
+   ],
+   [
+    -29.63,
+    38.68,
+    15.7
+   ],
+   [
+    -31.68,
+    38.69,
+    15.74
+   ],
+   [
+    -33.74,
+    38.7,
+    15.76
+   ],
+   [
+    -35.79,
+    38.71,
+    15.79
+   ],
+   [
+    -37.84,
+    38.72,
+    15.8
+   ],
+   [
+    -39.9,
+    38.73,
+    15.82
+   ],
+   [
+    -39.91,
+    36.56,
+    15.85
+   ],
+   [
+    -39.93,
+    34.38,
+    15.91
+   ],
+   [
+    -39.95,
+    32.2,
+    15.94
+   ],
+   [
+    -39.97,
+    30.03,
+    16.0
+   ],
+   [
+    -39.98,
+    27.85,
+    15.85
+   ],
+   [
+    -40.0,
+    25.67,
+    15.44
+   ],
+   [
+    -40.02,
+    23.5,
+    14.81
+   ],
+   [
+    -40.04,
+    21.32,
+    14.41
+   ],
+   [
+    -40.05,
+    19.14,
+    13.59
+   ],
+   [
+    -40.07,
+    16.97,
+    12.47
+   ],
+   [
+    -40.09,
+    14.79,
+    11.53
+   ],
+   [
+    -40.11,
+    12.61,
+    10.65
+   ],
+   [
+    -40.13,
+    10.44,
+    9.81
+   ],
+   [
+    -40.14,
+    8.26,
+    9.1
+   ],
+   [
+    -40.16,
+    6.08,
+    8.54
+   ],
+   [
+    -40.18,
+    3.91,
+    7.81
+   ],
+   [
+    -40.2,
+    1.73,
+    7.26
+   ],
+   [
+    -40.21,
+    -0.45,
+    6.86
+   ],
+   [
+    -40.23,
+    -2.62,
+    6.28
+   ],
+   [
+    -40.25,
+    -4.8,
+    5.73
+   ],
+   [
+    -40.27,
+    -6.97,
+    5.43
+   ],
+   [
+    -40.28,
+    -9.15,
+    4.71
+   ],
+   [
+    -40.3,
+    -11.33,
+    4.31
+   ],
+   [
+    -40.32,
+    -13.5,
+    3.95
+   ],
+   [
+    -40.34,
+    -15.68,
+    3.31
+   ],
+   [
+    -40.36,
+    -17.86,
+    2.89
+   ],
+   [
+    -40.37,
+    -20.03,
+    2.54
+   ],
+   [
+    -40.39,
+    -22.21,
+    2.02
+   ],
+   [
+    -40.41,
+    -24.39,
+    1.19
+   ],
+   [
+    -40.43,
+    -26.56,
+    -0.31
+   ],
+   [
+    -40.44,
+    -28.74,
+    -0.44
+   ],
+   [
+    -40.46,
+    -30.92,
+    -0.41
+   ],
+   [
+    -40.48,
+    -33.09,
+    -0.35
+   ],
+   [
+    -40.5,
+    -35.27,
+    -0.39
+   ],
+   [
+    -40.52,
+    -37.45,
+    -1.38
+   ],
+   [
+    -38.34,
+    -37.46,
+    -0.5
+   ],
+   [
+    -36.16,
+    -37.47,
+    -0.83
+   ],
+   [
+    -33.98,
+    -37.49,
+    -1.67
+   ],
+   [
+    -31.81,
+    -37.5,
+    -1.16
+   ],
+   [
+    -29.63,
+    -37.52,
+    -1.05
+   ],
+   [
+    -27.45,
+    -37.53,
+    -1.13
+   ],
+   [
+    -25.28,
+    -37.54,
+    -2.13
+   ],
+   [
+    -23.11,
+    -37.56,
+    -2.59
+   ],
+   [
+    -20.95,
+    -37.57,
+    -2.74
+   ],
+   [
+    -18.78,
+    -37.59,
+    -3.06
+   ],
+   [
+    -16.62,
+    -37.6,
+    -3.3
+   ],
+   [
+    -14.45,
+    -37.61,
+    -3.33
+   ],
+   [
+    -12.29,
+    -37.63,
+    -3.42
+   ],
+   [
+    -10.12,
+    -37.64,
+    -3.5
+   ],
+   [
+    -7.96,
+    -37.66,
+    -3.55
+   ],
+   [
+    -5.8,
+    -37.67,
+    -3.62
+   ],
+   [
+    -3.63,
+    -37.68,
+    -3.67
+   ],
+   [
+    -1.47,
+    -37.7,
+    -3.71
+   ],
+   [
+    0.61,
+    -37.71,
+    -3.77
+   ],
+   [
+    2.69,
+    -37.73,
+    -3.81
+   ],
+   [
+    4.76,
+    -37.74,
+    -3.85
+   ],
+   [
+    6.84,
+    -37.75,
+    -3.86
+   ],
+   [
+    8.91,
+    -37.77,
+    -3.86
+   ],
+   [
+    10.99,
+    -37.78,
+    -3.8
+   ],
+   [
+    13.07,
+    -37.79,
+    -3.77
+   ],
+   [
+    15.14,
+    -37.81,
+    -3.91
+   ],
+   [
+    17.22,
+    -37.82,
+    -3.97
+   ],
+   [
+    19.3,
+    -37.83,
+    -3.97
+   ],
+   [
+    19.31,
+    -35.65,
+    -3.58
+   ],
+   [
+    19.33,
+    -33.47,
+    -3.25
+   ],
+   [
+    19.34,
+    -31.3,
+    -2.96
+   ],
+   [
+    19.36,
+    -29.12,
+    -2.77
+   ],
+   [
+    19.37,
+    -26.94,
+    -2.53
+   ],
+   [
+    19.39,
+    -24.76,
+    -2.44
+   ],
+   [
+    19.4,
+    -22.58,
+    -2.46
+   ],
+   [
+    19.42,
+    -20.4,
+    -2.36
+   ],
+   [
+    19.43,
+    -18.22,
+    -2.42
+   ],
+   [
+    19.45,
+    -16.04,
+    -2.38
+   ],
+   [
+    19.46,
+    -13.86,
+    -2.17
+   ],
+   [
+    19.48,
+    -11.68,
+    -1.87
+   ],
+   [
+    19.49,
+    -9.51,
+    -1.35
+   ],
+   [
+    19.51,
+    -7.33,
+    -0.77
+   ],
+   [
+    19.52,
+    -5.15,
+    -0.6
+   ],
+   [
+    19.54,
+    -2.97,
+    -0.07
+   ],
+   [
+    19.55,
+    -0.79,
+    0.22
+   ],
+   [
+    19.57,
+    1.39,
+    1.13
+   ],
+   [
+    19.58,
+    3.57,
+    2.19
+   ],
+   [
+    19.6,
+    5.75,
+    3.35
+   ],
+   [
+    19.61,
+    7.93,
+    4.41
+   ],
+   [
+    21.65,
+    7.92,
+    4.64
+   ],
+   [
+    23.68,
+    7.91,
+    4.72
+   ],
+   [
+    25.71,
+    7.89,
+    4.56
+   ],
+   [
+    27.74,
+    7.88,
+    4.06
+   ],
+   [
+    29.77,
+    7.87,
+    4.0
+   ],
+   [
+    31.81,
+    7.86,
+    4.85
+   ],
+   [
+    33.84,
+    7.85,
+    5.16
+   ],
+   [
+    35.87,
+    7.84,
+    5.7
+   ],
+   [
+    37.9,
+    7.83,
+    5.46
+   ],
+   [
+    37.92,
+    10.01,
+    6.37
+   ],
+   [
+    37.93,
+    12.19,
+    6.83
+   ],
+   [
+    37.95,
+    14.37,
+    7.79
+   ],
+   [
+    37.96,
+    16.55,
+    8.59
+   ],
+   [
+    37.98,
+    18.73,
+    9.91
+   ],
+   [
+    37.99,
+    20.91,
+    11.46
+   ],
+   [
+    38.01,
+    23.09,
+    12.79
+   ],
+   [
+    38.02,
+    25.27,
+    14.12
+   ],
+   [
+    38.04,
+    27.45,
+    14.91
+   ],
+   [
+    38.05,
+    29.63,
+    14.92
+   ],
+   [
+    38.07,
+    31.81,
+    14.94
+   ],
+   [
+    38.08,
+    33.99,
+    14.89
+   ],
+   [
+    38.1,
+    36.17,
+    14.85
+   ],
+   [
+    38.11,
+    38.35,
+    14.79
+   ],
+   [
+    36.06,
+    38.36,
+    14.83
+   ],
+   [
+    34.01,
+    38.37,
+    14.86
+   ],
+   [
+    31.96,
+    38.38,
+    14.88
+   ],
+   [
+    29.9,
+    38.39,
+    14.89
+   ],
+   [
+    27.85,
+    38.4,
+    14.87
+   ],
+   [
+    25.8,
+    38.41,
+    14.87
+   ],
+   [
+    23.74,
+    38.42,
+    14.86
+   ],
+   [
+    21.69,
+    38.43,
+    14.93
+   ],
+   [
+    19.64,
+    38.44,
+    14.94
+   ],
+   [
+    17.59,
+    38.45,
+    14.94
+   ],
+   [
+    15.53,
+    38.46,
+    14.94
+   ],
+   [
+    13.48,
+    38.47,
+    14.97
+   ],
+   [
+    11.43,
+    38.48,
+    15.04
+   ],
+   [
+    9.37,
+    38.49,
+    15.08
+   ],
+   [
+    7.32,
+    38.5,
+    15.11
+   ],
+   [
+    5.27,
+    38.51,
+    15.16
+   ],
+   [
+    3.22,
+    38.52,
+    15.19
+   ],
+   [
+    1.16,
+    38.53,
+    15.27
+   ],
+   [
+    -0.89,
+    38.54,
+    15.34
+   ],
+   [
+    -0.89,
+    38.54,
+    15.34
+   ]
+  ]
+ ],
+ "sun": {
+  "spring": {
+   "azimuth": 194.51,
+   "elevation": 41.55
+  },
+  "summer": {
+   "azimuth": 206.1,
+   "elevation": 63.93
+  },
+  "fall": {
+   "azimuth": 199.29,
+   "elevation": 40.78
+  },
+  "winter": {
+   "azimuth": 206.49,
+   "elevation": 14.58
+  }
+ },
+ "year": 2026,
+ "seasons": [
+  "spring",
+  "summer",
+  "fall",
+  "winter"
+ ],
+ "staticFaces": {
+  "Buildings": 13522,
+  "Cedar": 6,
+  "Context": 26438,
+  "Gravel": 414,
+  "Occluders": 3247,
+  "Rock000_river_boulder": 535,
+  "Rock001_river_boulder": 535,
+  "Stones": 336
+ },
+ "sizes": {
+  "forms/Form06_tuft_0_accent.glb": 1904,
+  "forms/Form06_tuft_0_leaf0.glb": 1140,
+  "forms/Form06_tuft_0_leaf1.glb": 1580,
+  "forms/Form06_tuft_0_leaf2.glb": 1580,
+  "forms/Form06_tuft_0_leaf3.glb": 1364,
+  "forms/Form07_tuft_1_accent.glb": 1904,
+  "forms/Form07_tuft_1_leaf0.glb": 1252,
+  "forms/Form07_tuft_1_leaf1.glb": 1360,
+  "forms/Form07_tuft_1_leaf2.glb": 1900,
+  "forms/Form07_tuft_1_leaf3.glb": 1140,
+  "forms/Form08_tuft_2_accent.glb": 1904,
+  "forms/Form08_tuft_2_leaf0.glb": 1472,
+  "forms/Form08_tuft_2_leaf1.glb": 1364,
+  "forms/Form08_tuft_2_leaf2.glb": 1252,
+  "forms/Form08_tuft_2_leaf3.glb": 1580,
+  "forms/Form09_mat_0_leaf0.glb": 1880,
+  "forms/Form09_mat_0_leaf1.glb": 1140,
+  "forms/Form09_mat_0_leaf2.glb": 1360,
+  "forms/Form09_mat_0_leaf3.glb": 1900,
+  "forms/Form10_mat_1_leaf0.glb": 1684,
+  "forms/Form10_mat_1_leaf1.glb": 1576,
+  "forms/Form10_mat_1_leaf2.glb": 1684,
+  "forms/Form10_mat_1_leaf3.glb": 1360,
+  "forms/Form11_mat_2_leaf0.glb": 1576,
+  "forms/Form11_mat_2_leaf1.glb": 1576,
+  "forms/Form11_mat_2_leaf2.glb": 1572,
+  "forms/Form11_mat_2_leaf3.glb": 1572,
+  "forms/Form12_flower_0_accent.glb": 2124,
+  "forms/Form12_flower_0_leaf0.glb": 1144,
+  "forms/Form12_flower_0_leaf1.glb": 1368,
+  "forms/Form12_flower_0_leaf2.glb": 1472,
+  "forms/Form12_flower_0_leaf3.glb": 1256,
+  "forms/Form13_flower_1_accent.glb": 2124,
+  "forms/Form13_flower_1_leaf0.glb": 1252,
+  "forms/Form13_flower_1_leaf1.glb": 1144,
+  "forms/Form13_flower_1_leaf2.glb": 1472,
+  "forms/Form13_flower_1_leaf3.glb": 1368,
+  "forms/Form14_flower_2_accent.glb": 2124,
+  "forms/Form14_flower_2_leaf0.glb": 1252,
+  "forms/Form14_flower_2_leaf1.glb": 1472,
+  "forms/Form14_flower_2_leaf2.glb": 1364,
+  "forms/Form14_flower_2_leaf3.glb": 1148,
+  "forms/S2S_s3d_bearberry_accent.glb": 4296,
+  "forms/S2S_s3d_bearberry_leaf0.glb": 2776,
+  "forms/S2S_s3d_bearberry_leaf1.glb": 3756,
+  "forms/S2S_s3d_bearberry_leaf2.glb": 3644,
+  "forms/S2S_s3d_bearberry_leaf3.glb": 2668,
+  "forms/S2S_s3d_bearberry_wood.glb": 5740,
+  "forms/S2S_s3d_black_currant_accent.glb": 4304,
+  "forms/S2S_s3d_black_currant_leaf0.glb": 3000,
+  "forms/S2S_s3d_black_currant_leaf1.glb": 3112,
+  "forms/S2S_s3d_black_currant_leaf2.glb": 3216,
+  "forms/S2S_s3d_black_currant_leaf3.glb": 3544,
+  "forms/S2S_s3d_black_currant_wood.glb": 5744,
+  "forms/S2S_s3d_camas_accent.glb": 4288,
+  "forms/S2S_s3d_camas_leaf0.glb": 3852,
+  "forms/S2S_s3d_camas_leaf1.glb": 2988,
+  "forms/S2S_s3d_camas_leaf2.glb": 3088,
+  "forms/S2S_s3d_camas_leaf3.glb": 2880,
+  "forms/S2S_s3d_camas_wood.glb": 5732,
+  "forms/S2S_s3d_cedar_accent.glb": 4288,
+  "forms/S2S_s3d_cedar_leaf0.glb": 3308,
+  "forms/S2S_s3d_cedar_leaf1.glb": 3748,
+  "forms/S2S_s3d_cedar_leaf2.glb": 3420,
+  "forms/S2S_s3d_cedar_leaf3.glb": 2336,
+  "forms/S2S_s3d_cedar_wood.glb": 5712,
+  "forms/S2S_s3d_creeping_oxalis_accent.glb": 4308,
+  "forms/S2S_s3d_creeping_oxalis_leaf0.glb": 4304,
+  "forms/S2S_s3d_creeping_oxalis_leaf1.glb": 2572,
+  "forms/S2S_s3d_creeping_oxalis_leaf2.glb": 1920,
+  "forms/S2S_s3d_creeping_oxalis_leaf3.glb": 4088,
+  "forms/S2S_s3d_deer_fern_accent.glb": 4296,
+  "forms/S2S_s3d_deer_fern_leaf0.glb": 3208,
+  "forms/S2S_s3d_deer_fern_leaf1.glb": 3644,
+  "forms/S2S_s3d_deer_fern_leaf2.glb": 2884,
+  "forms/S2S_s3d_deer_fern_leaf3.glb": 3100,
+  "forms/S2S_s3d_douglas_fir_accent.glb": 4300,
+  "forms/S2S_s3d_douglas_fir_leaf0.glb": 3540,
+  "forms/S2S_s3d_douglas_fir_leaf1.glb": 3104,
+  "forms/S2S_s3d_douglas_fir_leaf2.glb": 3104,
+  "forms/S2S_s3d_douglas_fir_leaf3.glb": 3108,
+  "forms/S2S_s3d_douglas_fir_wood.glb": 5668,
+  "forms/S2S_s3d_holly_fern_accent.glb": 4300,
+  "forms/S2S_s3d_holly_fern_leaf0.glb": 3644,
+  "forms/S2S_s3d_holly_fern_leaf1.glb": 2560,
+  "forms/S2S_s3d_holly_fern_leaf2.glb": 3428,
+  "forms/S2S_s3d_holly_fern_leaf3.glb": 3208,
+  "forms/S2S_s3d_holly_fern_wood.glb": 5748,
+  "forms/S2S_s3d_huckleberry_accent.glb": 4300,
+  "forms/S2S_s3d_huckleberry_leaf0.glb": 3108,
+  "forms/S2S_s3d_huckleberry_leaf1.glb": 2564,
+  "forms/S2S_s3d_huckleberry_leaf2.glb": 2996,
+  "forms/S2S_s3d_huckleberry_leaf3.glb": 4192,
+  "forms/S2S_s3d_huckleberry_wood.glb": 5740,
+  "forms/S2S_s3d_japanese_maple_accent.glb": 4308,
+  "forms/S2S_s3d_japanese_maple_leaf0.glb": 3332,
+  "forms/S2S_s3d_japanese_maple_leaf1.glb": 3548,
+  "forms/S2S_s3d_japanese_maple_leaf2.glb": 3220,
+  "forms/S2S_s3d_japanese_maple_leaf3.glb": 2784,
+  "forms/S2S_s3d_japanese_maple_wood.glb": 5752,
+  "forms/S2S_s3d_oregon_grape_accent.glb": 4304,
+  "forms/S2S_s3d_oregon_grape_leaf0.glb": 2780,
+  "forms/S2S_s3d_oregon_grape_leaf1.glb": 4084,
+  "forms/S2S_s3d_oregon_grape_leaf2.glb": 3108,
+  "forms/S2S_s3d_oregon_grape_leaf3.glb": 2892,
+  "forms/S2S_s3d_oregon_grape_wood.glb": 5724,
+  "forms/S2S_s3d_paper_birch_accent.glb": 4300,
+  "forms/S2S_s3d_paper_birch_leaf0.glb": 4084,
+  "forms/S2S_s3d_paper_birch_leaf1.glb": 3324,
+  "forms/S2S_s3d_paper_birch_leaf2.glb": 2780,
+  "forms/S2S_s3d_paper_birch_leaf3.glb": 2672,
+  "forms/S2S_s3d_paper_birch_wood.glb": 5744,
+  "forms/S2S_s3d_red_maple_accent.glb": 4296,
+  "forms/S2S_s3d_red_maple_leaf0.glb": 2776,
+  "forms/S2S_s3d_red_maple_leaf1.glb": 3536,
+  "forms/S2S_s3d_red_maple_leaf2.glb": 3096,
+  "forms/S2S_s3d_red_maple_leaf3.glb": 3428,
+  "forms/S2S_s3d_red_maple_wood.glb": 5744,
+  "forms/S2S_s3d_rhododendron_accent.glb": 4304,
+  "forms/S2S_s3d_rhododendron_leaf0.glb": 4080,
+  "forms/S2S_s3d_rhododendron_leaf1.glb": 3104,
+  "forms/S2S_s3d_rhododendron_leaf2.glb": 2672,
+  "forms/S2S_s3d_rhododendron_leaf3.glb": 2996,
+  "forms/S2S_s3d_rhododendron_wood.glb": 5724,
+  "forms/S2S_s3d_salal_accent.glb": 4288,
+  "forms/S2S_s3d_salal_leaf0.glb": 3088,
+  "forms/S2S_s3d_salal_leaf1.glb": 3312,
+  "forms/S2S_s3d_salal_leaf2.glb": 3312,
+  "forms/S2S_s3d_salal_leaf3.glb": 3096,
+  "forms/S2S_s3d_salal_wood.glb": 5732,
+  "forms/S2S_s3d_sedge_clump_accent.glb": 4304,
+  "forms/S2S_s3d_sedge_clump_leaf0.glb": 2884,
+  "forms/S2S_s3d_sedge_clump_leaf1.glb": 3104,
+  "forms/S2S_s3d_sedge_clump_leaf2.glb": 3428,
+  "forms/S2S_s3d_sedge_clump_leaf3.glb": 3432,
+  "forms/S2S_s3d_sedge_clump_wood.glb": 5744,
+  "ground.bin": 1090848,
+  "plants.bin": 1161392,
+  "scene.glb": 1953260
+ },
+ "totalBytes": 4623756,
+ "budgetBytes": 10000000
+}

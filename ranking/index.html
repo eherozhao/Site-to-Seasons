@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<base href="../">
+<title>Site to Seasons: sites ranked by sun</title>
+<link rel="stylesheet" href="theme.css">
+<script src="theme.js"></script>
+<style>
+:root { --ink: var(--s2s-ink, #22262a); --muted: var(--s2s-muted, #5d6670); --line: var(--s2s-line, #dde2e6);
+        --bg: var(--s2s-bg, #f6f7f5); --card: var(--s2s-card, #fff); --link: var(--s2s-link, #24588f);
+        --full: #e8b84a; --part: #cfd88e; --shade: #7f9a9a; --field: var(--s2s-surface, #fff); --map: #070a0e; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+       color: var(--ink); background: var(--bg); }
+header { padding: 18px 24px 8px; }
+h1 { font-size: 22px; margin: 0 0 4px; }
+.sub { color: var(--muted); margin: 0; font-size: 17px; }
+.totals { display: flex; flex-wrap: wrap; gap: 10px; padding: 10px 24px; }
+.tile { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; min-width: 110px; }
+.tile b { display: block; font-size: 20px; }
+.tile span { color: var(--muted); font-size: 12px; }
+.filters { padding: 4px 24px 10px; display: flex; gap: 6px; flex-wrap: wrap; }
+.filters button { font: inherit; border: 1px solid var(--line); background: var(--card); border-radius: 16px;
+                  padding: 4px 12px; cursor: pointer; }
+.filters button { color: var(--ink); }
+.filters button[aria-pressed="true"] { background: var(--s2s-accent, var(--ink)); color: var(--s2s-accent-ink, #fff); border-color: var(--s2s-accent, var(--ink)); }
+table { border-collapse: collapse; width: calc(100% - 48px); margin: 0 24px 24px; background: var(--card);
+        border: 1px solid var(--line); }
+th, td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: middle; }
+th { font-size: 12px; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: .03em; }
+td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+img.thumb { width: 96px; height: 72px; object-fit: cover; border-radius: 4px; border: 1px solid var(--line);
+            display: block; background: var(--s2s-img-bg, #eee); }
+img.render { width: 160px; height: 90px; }
+.none { color: var(--muted); font-size: 12px; }
+.verdict { font-weight: 600; white-space: nowrap; }
+.verdict.full { color: var(--full); } .verdict.part { color: var(--part); } .verdict.shade { color: #9cb8b8; }
+:root[data-theme="light"] .verdict.full { color: #9a6a00; } :root[data-theme="light"] .verdict.part { color: #5d7020; }
+:root[data-theme="light"] .verdict.shade { color: #3f5f60; }
+.bar { display: flex; width: 140px; height: 10px; border-radius: 5px; overflow: hidden; background: var(--s2s-img-bg, #eee); }
+.bar i { display: block; height: 100%; }
+.bar .f { background: var(--full); } .bar .p { background: var(--part); } .bar .s { background: var(--shade); }
+.shares { font-size: 12px; color: var(--muted); margin-top: 3px; white-space: nowrap; }
+.city { font-size: 12px; color: var(--muted); }
+.place { font-size: 13px; color: var(--ink); margin-top: 1px; }
+.small { font-size: 11px; color: var(--muted); margin-top: 2px; }
+.nogarden { display: block; width: 160px; font-size: 12px; color: var(--muted); font-style: italic; }
+.warn { color: var(--s2s-warn, #a33); font-size: 12px; font-weight: 600; }
+.lot { display: inline-block; margin-left: 6px; padding: 1px 7px; border-radius: 9px; font-size: 11px; font-weight: 600;
+  vertical-align: 1px; background: #eef0e6; color: #4d5a2c; border: 1px solid #d6dbc4; }
+.lot.tight { background: #f6ede0; color: #7a5420; border-color: #e6d2b3; }
+.state.SUCCEEDED { color: var(--s2s-good, #2f7a3a); } .state.FAILED, .state.CANCELED { color: var(--s2s-warn, #a33); }
+.dropped { margin: 0 24px 24px; color: var(--muted); }
+.dropped li { margin: 2px 0; }
+a { color: var(--link); }
+.live { margin: 4px 24px 14px; padding: 12px 14px; background: var(--card); border: 1px solid var(--line);
+        border-radius: 8px; }
+.live form { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.live input[type=text] { font: inherit; flex: 1 1 320px; min-width: 220px; padding: 7px 10px; border: 1px solid var(--line);
+                         border-radius: 6px; background: var(--s2s-surface, #fff); color: var(--ink); }
+.live select, .live button { font: inherit; padding: 7px 10px; border: 1px solid var(--line); border-radius: 6px;
+                             background: var(--s2s-surface, #fff); color: var(--ink); }
+.live button[type=submit] { background: var(--s2s-accent, var(--ink)); color: var(--s2s-accent-ink, #fff); border-color: var(--s2s-accent, var(--ink)); cursor: pointer; }
+.live button:disabled, .live input:disabled, .live select:disabled { opacity: .55; cursor: default; }
+.live .msg { margin: 8px 0 0; font-size: 13px; color: var(--muted); }
+.live .msg.err { color: var(--s2s-warn, #a33); }
+.live ol { margin: 6px 0 0; padding-left: 20px; font-size: 13px; }
+.live ol li { margin: 2px 0; }
+.live .hint-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 6px 0 0; }
+.live .hint { margin: 0; font-size: 13px; color: var(--muted); }
+.live .warn-line { margin: 6px 0 0; font-size: 13px; color: var(--s2s-accent, #8a5a00); }
+.live .warn-line button, .live .suggest button { font-size: 13px; padding: 2px 8px; margin-left: 6px; cursor: pointer; }
+.live .help-btn { font-size: 13px; padding: 3px 10px; cursor: pointer; }
+.live .help { margin: 8px 0 0; padding: 8px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--s2s-surface, #fbfbf9);
+              font-size: 13px; }
+.live .help p { margin: 0 0 4px; } .live .help ul { margin: 2px 0 6px; padding-left: 20px; }
+.live .help code { font: 13px ui-monospace, SFMono-Regular, Menlo, monospace; }
+.live .suggest { margin: 6px 0 0; padding-left: 20px; font-size: 13px; }
+.live .suggest li { margin: 3px 0; }
+.live .notice { color: var(--s2s-good, #2f7a3a); }
+/* The fly-over (kepler.gl look), the compact ranked list beside it, the dark theme */
+header { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
+.top-actions { display: flex; gap: 8px; flex: none; padding-top: 2px; }
+.top-actions a, .top-actions button { font: inherit; font-size: 13px; color: var(--ink); background: var(--card);
+  border: 1px solid var(--line); border-radius: 8px; padding: 5px 11px; cursor: pointer; text-decoration: none; }
+.tagline { color: var(--muted); margin: 0 0 2px; font-size: 13px; }
+.flyover { display: grid; grid-template-columns: minmax(0, 1fr) 330px; gap: 12px; margin: 0 24px 14px; }
+.fly-map { position: relative; height: min(62vh, 640px); min-height: 420px; border-radius: 12px; overflow: hidden;
+  background: radial-gradient(900px 500px at 50% 110%, rgba(241,146,14,.10), transparent 70%), var(--map);
+  border: 1px solid var(--line); }
+#flyover-map { position: absolute; inset: 0; }
+.fly-still { width: 100%; height: 100%; display: block; } .fly-still .city { fill: #9aa7b4; font: 600 13px system-ui; letter-spacing: .06em; text-transform: uppercase; }
+.fly-labels { position: absolute; left: 0; right: 0; top: 10px; display: flex; pointer-events: none; z-index: 2; }
+.fly-labels span { text-align: center; font-weight: 650; font-size: 13px; letter-spacing: .06em; text-transform: uppercase;
+  color: rgba(232,237,242,.8); text-shadow: 0 1px 4px #000; }
+.fly-split { position: absolute; top: 0; bottom: 0; width: 1px; background: rgba(255,255,255,.08); z-index: 2; pointer-events: none; }
+.fly-legend { position: absolute; left: 12px; bottom: 12px; z-index: 2; background: rgba(14,19,26,.86); color: #e8edf2;
+  border: 1px solid rgba(255,255,255,.12); border-radius: 8px; padding: 8px 10px; font-size: 12px; }
+.fly-legend .ramp { width: 180px; height: 8px; border-radius: 4px; margin: 4px 0 2px;
+  background: linear-gradient(90deg, rgb(90,24,70), rgb(144,12,63), rgb(199,0,57), rgb(227,97,28), rgb(241,146,14), rgb(255,195,0)); }
+.fly-legend .ends { display: flex; justify-content: space-between; color: #9aa7b4; }
+.fly-note { position: absolute; right: 12px; bottom: 12px; z-index: 2; color: #9aa7b4; font-size: 12px; margin: 0; }
+.fly-list { background: var(--card); border: 1px solid var(--line); border-radius: 12px; height: min(62vh, 640px); min-height: 420px;
+  overflow: auto; padding: 8px 0; }
+.fly-list h2 { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 2px 14px 6px; }
+.fly-list ol { list-style: none; margin: 0; padding: 0; }
+.fly-list li a { display: grid; grid-template-columns: 26px minmax(0,1fr) auto; gap: 8px; align-items: center; padding: 6px 14px;
+  color: var(--ink); text-decoration: none; font-size: 13px; }
+.fly-list li a:hover, .fly-list li a:focus-visible { background: rgba(255,195,0,.12); outline: none; }
+.fly-list .n { color: var(--muted); font-variant-numeric: tabular-nums; }
+.fly-list .t { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.fly-list .t small { display: block; color: var(--muted); font-size: 11px; }
+.fly-list .h { font-variant-numeric: tabular-nums; font-weight: 650; }
+[data-theme="dark"] .filters button[aria-pressed="true"] { background: var(--full); color: #14110a; border-color: var(--full); }
+[data-theme="dark"] .live button[type=submit] { background: var(--full); color: #14110a; border-color: var(--full); }
+[data-theme="dark"] .bar { background: rgba(255,255,255,.08); }
+[data-theme="dark"] img.thumb { background: #1a222c; }
+[data-theme="dark"] .verdict.full { color: #ffc300; } [data-theme="dark"] .verdict.part { color: #c3cf6a; }
+[data-theme="dark"] .verdict.shade { color: #8fb3b8; }
+[data-theme="dark"] .lot { background: rgba(195,207,106,.14); color: #d7e09a; border-color: rgba(195,207,106,.35); }
+[data-theme="dark"] .lot.tight { background: rgba(241,146,14,.14); color: #ffd9a0; border-color: rgba(241,146,14,.4); }
+@media (max-width: 1100px) { .flyover { grid-template-columns: 1fr; } .fly-list { height: auto; max-height: 360px; min-height: 0; } }
+</style>
+</head>
+<body class="s2s-scheme">
+<nav class="s2s-nav" aria-label="Site to Seasons pages"><a class="s2s-brand" href="index.html">Site to Seasons</a><a href="ranking/index.html" aria-current="page">Ranking</a><span class="s2s-spacer"></span><button type="button" class="s2s-theme" data-s2s-theme-toggle>Light</button></nav>
+<header>
+<div>
+<p class="tagline">from a street address, a sun-led planting plan, rendered through the year.</p>
+<h1>5 sites ranked by sun</h1>
+<p class="sub">Median hours of direct sun a day over the growing season (April to September) on each parcel,
+with the neighbours' trees and buildings. Full sun is 6 h or more, part sun 3 to 6 h, shade under 3 h.
+Seattle.</p>
+</div>
+<div class="top-actions"></div>
+</header>
+
+<section class="flyover" id="flyover" aria-label="Sites on the map">
+<div class="fly-map"><div id="flyover-map" role="img" aria-label="Each site as a column: height and colour are its growing-season sun hours"></div>
+<div class="fly-labels" id="flyover-labels"></div>
+<div class="fly-legend"><b>Growing-season sun</b><div class="ramp"></div><div class="ends"><span>4.3 h</span><span>9.5 h a day</span></div></div>
+<p class="fly-note" id="flyover-note">Drag to turn · click a column to fly in</p></div>
+<nav class="fly-list" aria-label="Ranked by sun"><h2>Ranked by sun</h2><ol><li><a href="seattle/1731800300/index.html" data-fly="seattle/1731800300"><span class="n">1</span><span class="t">Kerry Park<small>Queen Anne, Seattle</small></span><span class="h">9.5 h</span></a></li><li><a href="seattle/1249700185/index.html" data-fly="seattle/1249700185"><span class="n">2</span><span class="t">Gas Works Park<small>Wallingford, Seattle</small></span><span class="h">6.3 h</span></a></li><li><a href="seattle/0660000220/index.html" data-fly="seattle/0660000220"><span class="n">3</span><span class="t">Amazon Spheres<small>Denny Triangle, Seattle</small></span><span class="h">4.7 h</span></a></li><li><a href="seattle/5247800655/index.html" data-fly="seattle/5247800655"><span class="n">4</span><span class="t">Waterfall Garden Park<small>Pioneer Square, Seattle</small></span><span class="h">4.7 h</span></a></li><li><a href="seattle/1991201077/index.html" data-fly="seattle/1991201077"><span class="n">5</span><span class="t">Denny Park<small>South Lake Union, Seattle</small></span><span class="h">4.3 h</span></a></li></ol></nav>
+</section>
+<script type="application/json" id="flyover-data">{"sites": [{"dir": "seattle/1731800300", "city": "seattle", "cityName": "Seattle", "title": "Kerry Park", "place": "Queen Anne, Seattle", "lon": -122.359947, "lat": 47.629173, "sun": 9.5, "verdict": "Full sun", "rank": 1, "viewer": "seattle/1731800300/index.html"}, {"dir": "seattle/1249700185", "city": "seattle", "cityName": "Seattle", "title": "Gas Works Park", "place": "Wallingford, Seattle", "lon": -122.336054, "lat": 47.646354, "sun": 6.33, "verdict": "Full sun", "rank": 2, "viewer": "seattle/1249700185/index.html"}, {"dir": "seattle/0660000220", "city": "seattle", "cityName": "Seattle", "title": "Amazon Spheres", "place": "Denny Triangle, Seattle", "lon": -122.339393, "lat": 47.615843, "sun": 4.67, "verdict": "Part sun", "rank": 3, "viewer": "seattle/0660000220/index.html"}, {"dir": "seattle/5247800655", "city": "seattle", "cityName": "Seattle", "title": "Waterfall Garden Park", "place": "Pioneer Square, Seattle", "lon": -122.331967, "lat": 47.600214, "sun": 4.67, "verdict": "Part sun", "rank": 4, "viewer": "seattle/5247800655/index.html"}, {"dir": "seattle/1991201077", "city": "seattle", "cityName": "Seattle", "title": "Denny Park", "place": "South Lake Union, Seattle", "lon": -122.341049, "lat": 47.61913, "sun": 4.33, "verdict": "Part sun", "rank": 5, "viewer": "seattle/1991201077/index.html"}]}</script>
+<div class="filters" role="group" aria-label="Filter by city"><button data-city="all" aria-pressed="true">All cities</button><button data-city="seattle" aria-pressed="false">Seattle</button></div>
+<table>
+<thead><tr><th>#</th><th>Site</th><th>Verdict</th><th>Median sun</th><th>Shares</th><th>Style</th><th>Annual sun</th><th>Summer, year 10</th><th>Run</th><th></th></tr></thead>
+<tbody>
+<tr data-city="seattle"><td class="num">1</td><td><b>Kerry Park</b><div class="place">Queen Anne, Seattle</div><div class="small">211 W Highland Dr · the skyline viewpoint · parcel 1731800300 · 5,114 m²</div></td><td><span class="verdict full">Full sun</span></td><td class="num">9.5 h</td><td><div class="bar" title="full 82%, part 11%, shade 7%"><i class="f" style="width:82%"></i><i class="p" style="width:11%"></i><i class="s" style="width:7%"></i></div><div class="shares">full 82% · part 11% · shade 7%</div></td><td>pnw_woodland</td><td><img class="thumb" src="seattle/1731800300/sun_hours/sun_hours_annual.png" alt="annual sun hours"></td><td><img class="thumb render" src="seattle/1731800300/render/render_summer_y10.jpg" alt="summer, year 10"></td><td><span class="state SUCCEEDED">SUCCEEDED</span><div class="city">194 tasks</div></td><td><a href="seattle/1731800300/index.html">open viewer</a></td></tr>
+<tr data-city="seattle"><td class="num">2</td><td><b>Gas Works Park</b><div class="place">Wallingford, Seattle</div><div class="small">2101 N Northlake Way · the park&#x27;s parcel on N Northlake Way · parcel 1249700185 · 6,063 m²</div></td><td><span class="verdict full">Full sun</span></td><td class="num">6.3 h</td><td><div class="bar" title="full 52%, part 18%, shade 30%"><i class="f" style="width:52%"></i><i class="p" style="width:18%"></i><i class="s" style="width:30%"></i></div><div class="shares">full 52% · part 18% · shade 30%</div></td><td>pnw_woodland</td><td><img class="thumb" src="seattle/1249700185/sun_hours/sun_hours_annual.png" alt="annual sun hours"></td><td><img class="thumb render" src="seattle/1249700185/render/render_summer_y10.jpg" alt="summer, year 10"></td><td><span class="state SUCCEEDED">SUCCEEDED</span><div class="city">194 tasks</div></td><td><a href="seattle/1249700185/index.html">open viewer</a></td></tr>
+<tr data-city="seattle"><td class="num">3</td><td><b>Amazon Spheres</b><div class="place">Denny Triangle, Seattle</div><div class="small">2111 7th Ave · the example parcel · parcel 0660000220 · 1,808 m²</div></td><td><span class="verdict part">Part sun</span></td><td class="num">4.7 h</td><td><div class="bar" title="full 25%, part 39%, shade 36%"><i class="f" style="width:25%"></i><i class="p" style="width:39%"></i><i class="s" style="width:36%"></i></div><div class="shares">full 25% · part 39% · shade 36%</div></td><td>pnw_woodland</td><td><img class="thumb" src="seattle/0660000220/sun_hours/sun_hours_annual.png" alt="annual sun hours"></td><td><img class="thumb render" src="seattle/0660000220/render/render_summer_y10.jpg" alt="summer, year 10"></td><td><span class="state SUCCEEDED">SUCCEEDED</span><div class="city">194 tasks</div></td><td><a href="seattle/0660000220/index.html">open viewer</a></td></tr>
+<tr data-city="seattle"><td class="num">4</td><td><b>Waterfall Garden Park</b> <span class="lot little_garden" title="Only 40 m² is open ground: expect a small courtyard planting.">Small garden</span><div class="place">Pioneer Square, Seattle</div><div class="small">219 2nd Ave S · a pocket park with a waterfall · parcel 5247800655 · 579 m²</div></td><td><span class="verdict part">Part sun</span></td><td class="num">4.7 h</td><td><div class="bar" title="full 30%, part 37%, shade 33%"><i class="f" style="width:30%"></i><i class="p" style="width:37%"></i><i class="s" style="width:33%"></i></div><div class="shares">full 30% · part 37% · shade 33%</div></td><td>pnw_woodland</td><td><img class="thumb" src="seattle/5247800655/sun_hours/sun_hours_annual.png" alt="annual sun hours"></td><td><img class="thumb render" src="seattle/5247800655/render/render_summer_y10.jpg" alt="summer, year 10"></td><td><span class="state SUCCEEDED">SUCCEEDED</span><div class="city">194 tasks</div></td><td><a href="seattle/5247800655/index.html">open viewer</a></td></tr>
+<tr data-city="seattle"><td class="num">5</td><td><b>Denny Park</b><div class="place">South Lake Union, Seattle</div><div class="small">100 Dexter Ave N · Seattle&#x27;s oldest park · parcel 1991201077 · 18,723 m²</div></td><td><span class="verdict part">Part sun</span></td><td class="num">4.3 h</td><td><div class="bar" title="full 40%, part 21%, shade 40%"><i class="f" style="width:40%"></i><i class="p" style="width:21%"></i><i class="s" style="width:40%"></i></div><div class="shares">full 40% · part 21% · shade 40%</div></td><td>pnw_woodland</td><td><img class="thumb" src="seattle/1991201077/sun_hours/sun_hours_annual.png" alt="annual sun hours"></td><td><img class="thumb render" src="seattle/1991201077/render/render_summer_y10.jpg" alt="summer, year 10"></td><td><span class="state SUCCEEDED">SUCCEEDED</span><div class="city">194 tasks</div></td><td><a href="seattle/1991201077/index.html">open viewer</a></td></tr>
+</tbody>
+</table>
+
+
+<script>
+(function () {
+  var rows = document.querySelectorAll("tbody tr");
+  var buttons = document.querySelectorAll(".filters button");
+  buttons.forEach(function (b) {
+    b.addEventListener("click", function () {
+      var city = b.getAttribute("data-city");
+      buttons.forEach(function (o) { o.setAttribute("aria-pressed", String(o === b)); });
+      rows.forEach(function (r) {
+        r.hidden = !(city === "all" || r.getAttribute("data-city") === city);
+      });
+    });
+  });
+})();
+
+// The address bar. Only s2s.serve answers /api/; opened from disk or
+// from a plain http.server the form stays off and says how to start it.
+// The city list is the source of the city, a placeholder and a hint
+// show the format, S2SAddress (s2s/address_bar.js) warns while typing, and a
+// miss offers addresses to pick.
+(function () {
+  var form = document.getElementById("address-form");
+  if (!form) return;
+  var A = window.S2SAddress;
+  var msg = document.getElementById("live-msg");
+  var list = document.getElementById("live-queue");
+  var warn = document.getElementById("address-warn");
+  var sugg = document.getElementById("live-suggest");
+  var helpBtn = document.getElementById("address-help-btn");
+  var help = document.getElementById("address-help");
+  var fields = form.querySelectorAll("input, select, button");
+  var watching = null;
+  var seenDone = null;
+  var CITY_KEY = "s2s.city";
+  function say(text, err) { msg.textContent = text; msg.className = "msg" + (err ? " err" : ""); }
+  function enable(on) { fields.forEach(function (f) { f.disabled = !on; }); }
+  function placeholder() {
+    var opt = form.city.options[form.city.selectedIndex];
+    form.address.placeholder = (opt && opt.getAttribute("data-example")) || "219 2nd Ave S";
+  }
+  function lint() {
+    var r = A.check(form.address.value);
+    warn.textContent = r.warning;
+    warn.hidden = !r.warning;
+    if (r.fix) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.textContent = "Use " + r.fix;
+      b.addEventListener("click", function () { form.address.value = r.fix; lint(); form.address.focus(); });
+      warn.appendChild(b);
+    }
+    return r;
+  }
+  function clearSuggestions() { sugg.textContent = ""; sugg.hidden = true; }
+  function suggestions(r) {
+    clearSuggestions();
+    (r.suggestions || []).forEach(function (s) {
+      var li = document.createElement("li");
+      if (s.use) {
+        var b = document.createElement("button");
+        b.type = "button";
+        b.textContent = "Use it: " + s.address;
+        b.addEventListener("click", function () {
+          form.address.value = s.address;
+          if (s.city) form.city.value = s.city;
+          placeholder();
+          lint();
+          send();
+        });
+        li.appendChild(b);
+      } else {
+        li.textContent = s.address + " (not the address you typed)";
+      }
+      sugg.appendChild(li);
+    });
+    sugg.hidden = !sugg.firstChild;
+  }
+  try {
+    var last = window.localStorage && localStorage.getItem(CITY_KEY);
+    if (last && form.city.querySelector('option[value="' + last + '"]')) form.city.value = last;
+  } catch (e) { /* storage off: Seattle stays */ }
+  placeholder();
+  form.city.addEventListener("change", placeholder);
+  form.address.addEventListener("input", lint);
+  helpBtn.addEventListener("click", function () {
+    var open = helpBtn.getAttribute("aria-expanded") !== "true";
+    helpBtn.setAttribute("aria-expanded", String(open));
+    help.hidden = !open;
+  });
+  help.addEventListener("keydown", function (ev) {
+    if (ev.key === "Escape") { helpBtn.setAttribute("aria-expanded", "false"); help.hidden = true; helpBtn.focus(); }
+  });
+  function api(path, body) {
+    var opts = { cache: "no-store", headers: {} };
+    if (body !== undefined) {
+      opts.method = "POST";
+      opts.headers["Content-Type"] = "application/json";
+      opts.body = JSON.stringify(body);
+    }
+    return fetch(path, opts).then(function (r) {
+      return r.json().then(function (d) { if (!r.ok) throw new Error(d.error || ("HTTP " + r.status)); return d; });
+    });
+  }
+  function line(r) {
+    var li = document.createElement("li");
+    li.textContent = r.address + ": " + r.label;
+    if (r.viewer) {
+      var a = document.createElement("a");
+      a.href = r.viewer;
+      a.textContent = " open";
+      li.appendChild(a);
+    }
+    return li;
+  }
+  function show(st) {
+    list.textContent = "";
+    var rows = [];
+    if (st.current) rows.push(st.current);
+    rows = rows.concat(st.preparing || [], st.queue || []);
+    rows.forEach(function (r) { list.appendChild(line(r)); });
+    var done = (st.recent || []).filter(function (r) { return r.state === "done" && !r.reused; }).length;
+    if (seenDone === null) seenDone = done;
+    if (done > seenDone && !watching && document.activeElement !== form.address) location.reload();
+  }
+  function poll() {
+    api("/api/status").then(function (st) { show(st); }).catch(function () {});
+  }
+  function follow(id) {
+    watching = id;
+    api("/api/requests/" + encodeURIComponent(id)).then(function (r) {
+      say((r.notice ? r.notice + " " : "") + r.label, r.state === "failed" || r.state === "rejected");
+      if (r.state === "rejected") suggestions(r);
+      if (r.viewer && r.state !== "rejected") { location.href = r.viewer; return; }
+      if (["done", "failed", "canceled", "rejected"].indexOf(r.state) >= 0) { watching = null; enable(true); return; }
+      setTimeout(function () { follow(id); }, 1500);
+    }).catch(function (e) { watching = null; enable(true); say(e.message, true); });
+  }
+  function send() {
+    var address = A.tidy(form.address.value);
+    clearSuggestions();
+    if (!address) { say("Type an address first: the house number and street, e.g. " + form.address.placeholder + ".", true); return; }
+    var r = lint();
+    if (r.block || !A.ready(address)) {
+      say(r.warning || "Type the house number and street, e.g. " + form.address.placeholder + ".", true);
+      return;
+    }
+    try { if (window.localStorage) localStorage.setItem(CITY_KEY, form.city.value); } catch (e) { /* ignore */ }
+    enable(false);
+    say("Sending…");
+    api("/api/generate", { address: address, city: form.city.value })
+      .then(function (r) { say(r.label); follow(r.id); })
+      .catch(function (e) { enable(true); say(e.message, true); });
+  }
+  form.addEventListener("submit", function (ev) { ev.preventDefault(); send(); });
+  api("/api/status").then(function (st) {
+    enable(true);
+    say(st.renderer === "ready" ? "Pick the city, type the house number and street; the plan appears in about a minute, the sun maps and renders later."
+                            : "This server can't find Blender; only the plan will be built.");
+    show(st);
+    setInterval(poll, 5000);
+  }).catch(function () {
+    enable(false);
+    say("To add an address, start the local server: python -m s2s.serve, then open http://127.0.0.1:8010/");
+  });
+})();
+</script>
+<script src="vendor/deck.gl-9.4.2.min.js"></script>
+<script src="demo_lib.js"></script>
+<script src="flyover.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Site to Seasons</title>
+<link rel="stylesheet" href="theme.css">
+<script src="theme.js"></script>
+<style>
+body.home { margin: 0; min-height: 100vh; display: flex; flex-direction: column; background: var(--s2s-bg); color: var(--s2s-ink);
+  font: var(--s2s-size-m)/1.5 var(--s2s-font); overflow: hidden; }
+.hero { position: relative; flex: 1; min-height: calc(100vh - var(--s2s-bar-h)); }
+.hero .f { position: absolute; inset: 0; margin: 0; opacity: 0;
+  animation: show 16s linear infinite; }
+.hero .f img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.hero .f figcaption { position: absolute; right: 24px; bottom: 18px; font-size: var(--s2s-size-s); color: #fff;
+  background: rgba(0, 0, 0, .45); padding: 4px 12px; border-radius: 999px; }
+@keyframes show { 0% { opacity: 0; } 3.75% { opacity: 1; } 25.00% { opacity: 1; }
+  28.75% { opacity: 0; } 100% { opacity: 0; } }
+.hero::after { content: ""; position: absolute; inset: 0;
+  background: linear-gradient(90deg, rgba(8, 11, 16, .88) 0%, rgba(8, 11, 16, .55) 45%, rgba(8, 11, 16, 0) 75%); }
+.copy { position: absolute; z-index: 2; left: 6vw; top: 50%; transform: translateY(-50%); max-width: 40em; color: #fff; }
+.copy h1 { font-size: clamp(36px, 4.6vw, 64px); line-height: 1.08; margin: 0 0 18px; letter-spacing: -0.02em; }
+.copy h1 span { display: block; color: #ffd36a; }
+.copy p { font-size: clamp(17px, 1.4vw, 22px); color: rgba(255, 255, 255, .82); margin: 0 0 28px; }
+.b { display: inline-block; margin: 0 10px 10px 0; padding: 14px 26px; border-radius: 999px; text-decoration: none;
+  font-weight: 650; font-size: var(--s2s-size-l); color: #fff; border: 1px solid rgba(255, 255, 255, .35);
+  background: rgba(255, 255, 255, .06); transition: transform .2s, background .2s; }
+.b.primary { background: #f0b84a; color: #16130b; border-color: #f0b84a; box-shadow: 0 0 30px rgba(240, 184, 74, .35); }
+.b:hover, .b:focus-visible { transform: translateY(-2px); outline: none; }
+@media (prefers-reduced-motion: reduce) {
+  .hero .f { animation: none; }
+  .hero .f:nth-child(2) { opacity: 1; }
+}
+</style>
+</head>
+<body class="home s2s-scheme">
+<nav class="s2s-nav" aria-label="Site to Seasons pages"><a class="s2s-brand" href="index.html">Site to Seasons</a><a href="ranking/index.html">Ranking</a><span class="s2s-spacer"></span><button type="button" class="s2s-theme" data-s2s-theme-toggle>Light</button></nav>
+<main class="hero">
+<figure class="f" style="animation-delay:-16s"><img src="seattle/1731800300/render/render_spring_y10.jpg" alt=""><figcaption>Kerry Park · Spring, Mar 20 · year 10</figcaption></figure><figure class="f" style="animation-delay:-12s"><img src="seattle/1731800300/render/render_summer_y10.jpg" alt=""><figcaption>Kerry Park · Summer, Jun 21 · year 10</figcaption></figure><figure class="f" style="animation-delay:-8s"><img src="seattle/1731800300/render/render_fall_y10.jpg" alt=""><figcaption>Kerry Park · Fall, Sep 22 · year 10</figcaption></figure><figure class="f" style="animation-delay:-4s"><img src="seattle/1731800300/render/render_winter_y10.jpg" alt=""><figcaption>Kerry Park · Winter, Dec 21 · year 10</figcaption></figure>
+<div class="copy">
+<h1>Site to Seasons<span>from a street address, a sun-led planting plan, rendered through the year.</span></h1>
+<p>5 real parcels in 1 city.</p>
+<p class="actions"><a class="b primary" href="ranking/index.html">Explore the sites</a></p>
+</div>
+</main>
+</body>
+</html>

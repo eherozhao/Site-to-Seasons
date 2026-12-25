@@ -1,0 +1,26 @@
+/* The planting card's 3D and Video tabs (view3d.js). Only a site
+   with a 3D view or a video shows them. */
+.view-tabs { margin-top: 10px; max-width: 320px; }
+.view-tabs-note { margin: 6px 0 0; font-size: 0.85rem; color: var(--muted); }
+.view-tabs button[aria-selected="true"] { background: var(--accent); color: var(--accent-ink); box-shadow: 0 1px 3px rgba(23, 32, 28, 0.12); }
+.view3d-frame, .video-frame { position: relative; margin-top: 14px; aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden;
+  background: linear-gradient(#a7c1d6, #e3eaec 70%); }
+.view3d-frame[hidden], .video-frame[hidden], .render-frame[hidden] { display: none; }
+.view3d-canvas { position: absolute; inset: 0; touch-action: none; }
+.view3d-canvas[hidden] { display: none; }
+.view3d-loading { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); margin: 0; padding: 8px 14px;
+  border-radius: 999px; background: rgba(255, 255, 255, 0.9); color: var(--ink); font-size: 0.9rem; box-shadow: var(--shadow); }
+.view3d-loading[hidden] { display: none; }
+.view3d-controls { position: absolute; right: 10px; top: 10px; left: 10px; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px; }
+.view3d-controls[hidden] { display: none; }
+.view3d-controls .btn { box-shadow: var(--shadow); }
+.view3d-controls .btn[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.view3d-help { position: absolute; left: 10px; bottom: 6px; margin: 0; font-size: 0.75rem; color: var(--ink);
+  background: rgba(255, 255, 255, 0.75); padding: 2px 8px; border-radius: 6px; }
+.view3d-help[hidden] { display: none; }
+.view3d-note { position: absolute; inset: auto 12px 12px 12px; margin: 0; padding: 10px 12px; background: rgba(255, 255, 255, 0.92);
+  border-radius: 8px; color: var(--ink); }
+.view3d-frame[data-fallback] { aspect-ratio: auto; background: none; }
+.view3d-frame[data-fallback] .view3d-note { position: static; padding: 0; background: none; color: var(--muted); }
+.video-frame video { width: 100%; height: 100%; object-fit: cover; display: block; background: #000; }
+.view3d-frame:fullscreen { aspect-ratio: auto; border-radius: 0; }
