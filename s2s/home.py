@@ -14,7 +14,7 @@ HERO_SITE = "seattle/1731800300"  # Kerry Park
 SEASONS = (("spring", "Spring", "Mar 20"), ("summer", "Summer", "Jun 21"), ("fall", "Fall", "Sep 22"),
            ("winter", "Winter", "Dec 21"))
 SECONDS = 4  # each season on screen
-TAGLINE = "Site to Seasons: from any address, a sun-led planting plan, rendered through the year."
+TAGLINE = "Site to Seasons: from a street address, a sun-led planting plan, rendered through the year."
 
 
 def _e(v) -> str:
@@ -95,7 +95,7 @@ body.home {{ margin: 0; min-height: 100vh; display: flex; flex-direction: column
 <main class="hero">
 {layers}
 <div class="copy">
-<h1>Site to Seasons<span>from any address, a sun-led planting plan, rendered through the year.</span></h1>
+<h1>Site to Seasons<span>from a street address, a sun-led planting plan, rendered through the year.</span></h1>
 <p>{_e(cloud)}</p>
 <p class="actions">{"".join(buttons)}</p>
 </div>

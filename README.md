@@ -3,15 +3,20 @@
 **[See the live site](https://eherozhao.github.io/Site-to-Seasons/)**: five
 Seattle sites with sun maps, planting plans, seasonal renders and 3D views.
 
-Type a street address in Seattle, Austin or Vancouver BC. Site to Seasons finds
-the parcel, builds its terrain from public LiDAR, works out how much sun every
-half metre of ground gets, draws a planting plan led by that sun, and renders
-the garden through four seasons at years 0, 3 and 10.
+Site to Seasons turns a street address into a planting plan. It finds the
+parcel, builds its terrain from public LiDAR, works out how much sun every half
+metre of ground gets, draws a planting plan led by that sun, and renders the
+garden through four seasons at years 0, 3 and 10.
+
+The live site shows five finished Seattle examples. To try your own address, run
+the code on your machine (see [Set up](#set-up)). Seattle is the tested city;
+the code also has data sources for Austin and Vancouver BC, but those are
+experimental.
 
 It answers two questions about a real piece of ground: *will it be too shady?*
 and *what will it look like when it fills in?*
 
-Everything runs on your own machine. The input data is public and needs no API
+The code runs on your own machine. The input data is public and needs no API
 keys.
 
 ## How it works

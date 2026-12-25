@@ -541,7 +541,7 @@ def page(index: dict, pages: list[dict] | None = None, sites_dir: Path | None = 
 {sub.nav_html(pages, "ranking")}
 <header>
 <div>
-<p class="tagline">{"" if pages else "Site to Seasons: "}from any address, a sun-led planting plan, rendered through the year.</p>
+<p class="tagline">{"" if pages else "Site to Seasons: "}from a street address, a sun-led planting plan, rendered through the year.</p>
 <h1>{"" if pages else "Site to Seasons: "}{t.get("sites", 0)} sites ranked by sun</h1>
 <p class="sub">Median hours of direct sun a day over the growing season (April to September) on each parcel,
 with the neighbours' trees and buildings. Full sun is 6 h or more, part sun 3 to 6 h, shade under 3 h.

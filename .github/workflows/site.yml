@@ -1,5 +1,6 @@
 # Build the example Seattle sites and save the website to the gh-pages branch.
-# Runs when this file changes, or by hand from the Actions tab.
+# Runs when this file changes, or by hand from the Actions tab. Other changes,
+# such as page text, show on the site after the next run.
 name: Build the example site
 
 on:
