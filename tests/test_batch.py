@@ -703,3 +703,16 @@ def test_stage_moves_unlisted_site_dirs_out_of_output(tmp_path):
     assert not (sites / "seattle/0000000001").exists() and not (sites / "vancouver/000000002").exists()
     assert (tmp_path / batch.UNLISTED / "seattle/0000000001/lib.js").read_text() == "old"
     assert batch.prune_unlisted(state, tmp_path) == []
+
+
+@pytest.mark.parametrize("address", ["2111 7th Ave, Seattle", "100 Dexter Ave N, Seattle"])
+def test_a_fixed_site_without_its_files_is_looked_up(tmp_path, address):
+    """A fresh clone has no data/raw/: the fixed sites are downloaded too."""
+    asked = []
+
+    def look(*a):
+        asked.append(a[0])
+        raise batch.BatchError("no network")
+
+    e = batch.prepare_site(batch.SiteLine("seattle", address), {"sites": {}}, tmp_path, log=QUIET, look=look)
+    assert asked == [address] and e["status"] == "dropped" and "no network" in e["reason"]

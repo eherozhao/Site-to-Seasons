@@ -448,6 +448,7 @@
     const ticks = lg.querySelector(".ticks");
     ticks.textContent = "";
     for (let h = meta.vmin; h <= meta.vmax; h += 3) {
+      if (h !== meta.vmax && meta.vmax - h <= 3) continue; // room for the last label, which has the unit
       ticks.appendChild(el("span", h === meta.vmax ? h + " h/day" : String(h), { style: "left:" + pct(h) }));
     }
   }

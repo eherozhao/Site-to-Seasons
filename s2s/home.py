@@ -52,7 +52,8 @@ def page(index: dict, nav: list[dict], sites_dir: Path, ext: str = "png") -> str
         for i, (src, label, date) in enumerate(frames))
     buttons = [f'<a class="b primary" href="{_e(hrefs.get("ranking", "ranking/index.html"))}">Explore the sites</a>',
                (f'<a class="b" href="{_e(hrefs["view3d"])}">3D demo</a>' if "view3d" in hrefs else "")]
-    cloud = (f'{site_count(index)} real parcels in {t.get("cities", 0)} cities.')
+    n, c = site_count(index), t.get("cities", 0)
+    cloud = f'{n} real parcel{"" if n == 1 else "s"} in {c} {"city" if c == 1 else "cities"}.'
     return f"""<!doctype html>
 <html lang="en" data-theme="dark">
 <head>

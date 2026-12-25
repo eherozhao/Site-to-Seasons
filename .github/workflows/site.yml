@@ -65,10 +65,11 @@ jobs:
         env:
           ADDRESS: ${{ matrix.site.address }}
         run: |
-          python -m s2s.batch run --only "$ADDRESS" --samples 32 --percent 75
+          python -m s2s.batch run --only "$ADDRESS" --samples 32 --percent 75 || echo "the batch stopped early"
           python - <<'PY'
-          import json, os, sys
-          sites = json.load(open("build/batch/state.json"))["sites"]
+          import json, os, pathlib, sys
+          state = pathlib.Path("build/batch/state.json")
+          sites = json.loads(state.read_text())["sites"] if state.is_file() else {}
           e = next((v for k, v in sites.items() if os.environ["ADDRESS"].lower() in k.lower()), {})
           note = f"{e.get('status')}: {e.get('reason') or 'ok'} (parcel {e.get('area_m2')} m2, plantable {e.get('plantable_m2')} m2)"
           ok = e.get("status") in ("succeeded", "no_garden")

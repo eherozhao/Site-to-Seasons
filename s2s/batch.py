@@ -266,13 +266,13 @@ class TooLarge(BatchError):
 
 def resolve_site(s: SiteLine, root: Path, look=None, write=None):
     """The cached Site for ``s``, looking it up (network) when it is not
-    cached yet. Raises lookup.LookupFailed or BatchError with the reason to
+    cached yet, or is a fixed site whose files were never downloaded. Raises lookup.LookupFailed or BatchError with the reason to
     drop it."""
     from s2s import lookup, site
 
     try:
         found = site.resolve(s.address, root=root)
-        if (found.city or "seattle").lower() == s.city:
+        if (found.city or "seattle").lower() == s.city and (root / found.parcel_path).is_file():
             return found
     except site.UnsupportedAddress:
         pass
